@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T20:51:06.138431+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 85,
+  "items": [
+    {
+      "title": "Open-source spectral audio editor ships offline",
+      "urls": [
+        "https://github.com/BobClawblaw/torqwave"
+      ],
+      "oneliner": "Cross-platform DAW with spectral editing, mastering, and plugin support that replaces paid audio repair tools without telemetry."
+    },
+    {
+      "title": "Borland compilers rebuilt from binaries",
+      "urls": [
+        "https://github.com/abedegno/borland-reborn"
+      ],
+      "oneliner": "Byte-identical rebuilds of Turbo C and Borland C++ let retro developers inspect and reproduce classic DOS toolchains."
+    },
+    {
+      "title": "Portable SCTP stack runs in userland",
+      "urls": [
+        "https://github.com/sctplab/usrsctp"
+      ],
+      "oneliner": "BSD-licensed SCTP implementation runs on major OSes without kernel patches, useful for testing telecom and transport protocols."
+    },
+    {
+      "title": "Self-hosted Git server for solo maintainers",
+      "urls": [
+        "https://bugstage.dev"
+      ],
+      "oneliner": "Lightweight Git web server adds releases, code browsing, and discussions for single-maintainer projects without heavyweight forge setup."
+    },
+    {
+      "title": "Go proposal tracker saves review time",
+      "urls": [
+        "https://antonz.org/go-proposals/"
+      ],
+      "oneliner": "Condensed dashboard tracks accepted, implemented, and pending Go proposals so engineers can follow language changes without GitHub spelunking."
+    },
+    {
+      "title": "Counter-Strike surfing physics explained clearly",
+      "urls": [
+        "https://healeycodes.com/the-math-behind-counter-strike-surfing"
+      ],
+      "oneliner": "Hands-on movement breakdown derives Source engine surf mechanics from velocity math and acceleration code you can reuse in games."
+    },
+    {
+      "title": "Free quantum computing book for engineers",
+      "urls": [
+        "https://leanpub.com/quantum-computing-for-software-engineers"
+      ],
+      "oneliner": "Practical book covers qubits, gates, circuits, and software stacks for developers who want a grounded quantum computing entry point."
+    },
+    {
+      "title": "Design tool hover areas compared",
+      "urls": [
+        "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+      ],
+      "oneliner": "Detailed interaction study maps resize and rotate hitboxes across design tools, useful when tuning canvas UX precision."
+    },
+    {
+      "title": "Faster UTF-8 validator with recovery",
+      "urls": [
+        "https://orlp.net/blog/utf8-dfa/"
+      ],
+      "oneliner": "Compact DFA implementation validates UTF-8 quickly and recovers from malformed bytes, making parser and tokenizer code simpler."
+    },
+    {
+      "title": "AT Protocol spaces implementation guide",
+      "urls": [
+        "https://atproto.how/atproto-spaces-field-guide"
+      ],
+      "oneliner": "Deep developer guide covers byte-level formats, auth, access control, and interoperability for building permissioned AT Protocol apps."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "unlocked",
+    "local",
+    "open",
+    "replaced"
+  ],
+  "tokenUsage": {
+    "promptTokens": 18101,
+    "completionTokens": 667,
+    "totalTokens": 18768,
+    "costUsd": 0.0552575
+  }
+}

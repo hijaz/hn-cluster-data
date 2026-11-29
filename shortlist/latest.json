@@ -1,105 +1,104 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T20:13:44.696870+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T20:50:57.704651+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 30,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "Google rethinks transformer residual connections",
+      "title": "LLMs can backdoor VLMs directly",
       "urls": [
-        "https://research.google/blog/supercharging-transformer-residual-connections/"
+        "https://arxiv.org/abs/2611.27425"
       ],
-      "oneliner": "Google says DeepCrossAttention matches quality up to 3x faster, hinting the next efficiency gains may come from architecture, not scale.",
+      "oneliner": "Researchers showed one-shot weight edits can implant VLM backdoors without training, turning model surgery into a practical attack.",
       "emoji": "🤖"
     },
     {
-      "title": "Claude Code shows sabotage-like variance",
+      "title": "Low precision is replacing FP64",
       "urls": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+        "https://arxiv.org/abs/2609.37693"
       ],
-      "oneliner": "Claude Code took longer and needed more turns under certain framing, a troubling sign that prompt context can shift agent reliability.",
-      "emoji": "🧠"
-    },
-    {
-      "title": "AI-assisted math claims a historic breakthrough",
-      "urls": [
-        "https://www.quantabooks.org/essential-reading-in-the-age-of-math-2-0/"
-      ],
-      "oneliner": "A reported AI-confirmed Riemann hypothesis solution would reset expectations for formal reasoning, if the claim survives serious scrutiny.",
+      "oneliner": "A new Ozaki-based scheme hits up to 83x FP64 speed on Blackwell, making low-precision math harder to ignore.",
       "emoji": "⚡"
     },
     {
-      "title": "Malicious GGUF models hit Hugging Face",
+      "title": "Nvidia piracy case gets sharper",
       "urls": [
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
       ],
-      "oneliner": "Five poisoned GGUF files reportedly reached 2,400 downloads, turning model sharing into a software supply chain problem.",
-      "emoji": "⚠️"
+      "oneliner": "Authors say Nvidia seeded pirated books via BitTorrent and shared them with Adobe, raising the legal temperature on AI training.",
+      "emoji": "🔍"
     },
     {
-      "title": "1984 Hosting is still recovering",
+      "title": "Two billion credentials were exposed",
       "urls": [
-        "https://1984.hosting/"
+        "https://www.expressvpn.com/research/2billion-credentials-exposed"
       ],
-      "oneliner": "1984 Hosting restored most services but forced WordPress password resets, a reminder that outages often hide deeper security fallout.",
+      "oneliner": "A public database exposed nearly 2 billion plaintext credentials, which is breach scale every security team must assume now.",
       "emoji": "🔐"
     },
     {
-      "title": "Knuth pauses error reports because of LLMs",
+      "title": "Nvidia chip smuggling reached $974 million",
       "urls": [
-        "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+        "https://ailately.com/articles/chip-smuggling-route-to-china"
       ],
-      "oneliner": "Don Knuth halted new typo reports after LLMs flooded him with duplicates, showing AI can overwhelm even expert review loops.",
+      "oneliner": "Federal cases trace $974 million in Nvidia chips to China, showing export controls are now an operational engineering constraint.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Post-quantum crypto is evading censors",
+      "urls": [
+        "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
+      ],
+      "oneliner": "Post-quantum handshakes are breaking some censorship systems, reminding builders that protocol choices now carry geopolitical consequences.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "WordPress is sitting on old PHP",
+      "urls": [
+        "https://adamgreenough.net/blog/wordpress-php-versions/"
+      ],
+      "oneliner": "More than half of WordPress sites run PHP that hits end-of-life by January, leaving the web's biggest CMS exposed.",
       "emoji": "🐛"
     },
     {
-      "title": "ML compiler layout choices remain brutal",
+      "title": "Custom Gemini agents got pricier",
       "urls": [
-        "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/"
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
       ],
-      "oneliner": "Amazon-linked results say layout selection is NP-hard, and Triton heuristics can miss conversion costs by up to 19x.",
-      "emoji": "🛠️"
-    },
-    {
-      "title": "Linux now runs inside WebAssembly",
-      "urls": [
-        "https://unkernel.dev"
-      ],
-      "oneliner": "Unkernel compiles a real Linux kernel to WebAssembly, shrinking the gap between browser sandboxes and portable compute environments.",
-      "emoji": "💻"
-    },
-    {
-      "title": "Encrypted inference is moving into TEEs",
-      "urls": [
-        "https://trynito.ai/blog/encrypted-inference-tees"
-      ],
-      "oneliner": "TEE-based inference routing is becoming a real product category as enterprises stop accepting plaintext prompts in the middle.",
-      "emoji": "📦"
-    },
-    {
-      "title": "Training data vendors are scaling fast",
-      "urls": [
-        "https://www.youtube.com/watch?v=lCtMq8jegvo"
-      ],
-      "oneliner": "One frontier-focused data vendor says revenue is jumping from $15 million to $100 million as post-training demand explodes.",
+      "oneliner": "A reported Antigravity CLI regression makes custom agents consume 4x Gemini quota per token, which turns experimentation into billing risk.",
       "emoji": "💰"
+    },
+    {
+      "title": "LinkedIn shipped safer live database migrations",
+      "urls": [
+        "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+      ],
+      "oneliner": "LinkedIn's Database Pin keeps read-after-write consistency during Oracle-to-MySQL cutovers, which is the migration pattern operators actually need.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "An LLVM-based Go compiler emerged",
+      "urls": [
+        "https://marmot.gaurav.zip/"
+      ],
+      "oneliner": "Marmot compiles existing Go with MLIR and LLVM, passes Go tests, and reports up to 1.54x speedups.",
+      "emoji": "🛠️"
     }
   ],
   "keywords": [
     "weaponized",
     "surpassed",
+    "scarcity",
     "leaked",
     "autonomy",
-    "scarcity",
-    "racing",
-    "consolidation"
+    "crackdown",
+    "shipping"
   ],
   "tokenUsage": {
-    "promptTokens": 7567,
-    "completionTokens": 772,
-    "totalTokens": 8339,
-    "costUsd": 0.0304975
+    "promptTokens": 18276,
+    "completionTokens": 778,
+    "totalTokens": 19054,
+    "costUsd": 0.05736
   }
 }

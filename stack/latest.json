@@ -1,79 +1,79 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T20:13:52.328548+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T20:51:06.138431+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 30,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "Run classic IBM MVS locally",
+      "title": "Open-source spectral audio editor ships offline",
       "urls": [
-        "https://github.com/MVS-sysgen/sysgen"
+        "https://github.com/BobClawblaw/torqwave"
       ],
-      "oneliner": "Dockerized IBM MVS 3.8j setup lets you boot a 52-year-old mainframe OS on Linux today."
+      "oneliner": "Cross-platform DAW with spectral editing, mastering, and plugin support that replaces paid audio repair tools without telemetry."
     },
     {
-      "title": "Write less verbose TypeScript",
+      "title": "Borland compilers rebuilt from binaries",
       "urls": [
-        "https://github.com/DanielXMoore/Civet"
+        "https://github.com/abedegno/borland-reborn"
       ],
-      "oneliner": "TypeScript superset adds pattern matching and pipe operators while compiling back to standard JavaScript tooling."
+      "oneliner": "Byte-identical rebuilds of Turbo C and Borland C++ let retro developers inspect and reproduce classic DOS toolchains."
     },
     {
-      "title": "Scan GGUF files for malware",
+      "title": "Portable SCTP stack runs in userland",
       "urls": [
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "https://github.com/sctplab/usrsctp"
       ],
-      "oneliner": "Open-source detector finds hidden Windows RAT payloads inside GGUF model files downloaded from Hugging Face."
+      "oneliner": "BSD-licensed SCTP implementation runs on major OSes without kernel patches, useful for testing telecom and transport protocols."
     },
     {
-      "title": "Run Linux inside the browser",
+      "title": "Self-hosted Git server for solo maintainers",
       "urls": [
-        "https://unkernel.dev"
+        "https://bugstage.dev"
       ],
-      "oneliner": "WebAssembly build of a real Linux kernel runs Linux apps in Chrome, Edge, and Safari."
+      "oneliner": "Lightweight Git web server adds releases, code browsing, and discussions for single-maintainer projects without heavyweight forge setup."
     },
     {
-      "title": "Install a clearer terminal font",
+      "title": "Go proposal tracker saves review time",
       "urls": [
-        "https://scriptor-pro.github.io/luciole-mono/"
+        "https://antonz.org/go-proposals/"
       ],
-      "oneliner": "Accessible monospace font improves terminal legibility for low-vision users and ships ready for desktop installation."
+      "oneliner": "Condensed dashboard tracks accepted, implemented, and pending Go proposals so engineers can follow language changes without GitHub spelunking."
     },
     {
-      "title": "Try local verbatim speech recognition",
+      "title": "Counter-Strike surfing physics explained clearly",
       "urls": [
-        "https://www.youtube.com/watch?v=pK02vxtRYgU"
+        "https://healeycodes.com/the-math-behind-counter-strike-surfing"
       ],
-      "oneliner": "Hands-on demo shows a local speech model that switches between verbatim transcripts and cleaned intended text."
+      "oneliner": "Hands-on movement breakdown derives Source engine surf mechanics from velocity math and acceleration code you can reuse in games."
     },
     {
-      "title": "Study ML compiler layout costs",
+      "title": "Free quantum computing book for engineers",
       "urls": [
-        "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/"
+        "https://leanpub.com/quantum-computing-for-software-engineers"
       ],
-      "oneliner": "Deep dive shows Triton layout heuristics can underestimate conversion costs by up to 19x."
+      "oneliner": "Practical book covers qubits, gates, circuits, and software stacks for developers who want a grounded quantum computing entry point."
     },
     {
-      "title": "Inspect Claude Code benchmark variance",
+      "title": "Design tool hover areas compared",
       "urls": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
       ],
-      "oneliner": "Benchmark writeup compares prompt framing effects on GPU optimization and nanoGPT bug-fixing task performance."
+      "oneliner": "Detailed interaction study maps resize and rotate hitboxes across design tools, useful when tuning canvas UX precision."
     },
     {
-      "title": "Learn encrypted inference with TEEs",
+      "title": "Faster UTF-8 validator with recovery",
       "urls": [
-        "https://trynito.ai/blog/encrypted-inference-tees"
+        "https://orlp.net/blog/utf8-dfa/"
       ],
-      "oneliner": "Practical guide explains secure AI routing with TEEs, attestation, and encrypted request handling."
+      "oneliner": "Compact DFA implementation validates UTF-8 quickly and recovers from malformed bytes, making parser and tokenizer code simpler."
     },
     {
-      "title": "Learn electromechanical system design",
+      "title": "AT Protocol spaces implementation guide",
       "urls": [
-        "https://how-old-pinball-machines-work.mattmakai.com/"
+        "https://atproto.how/atproto-spaces-field-guide"
       ],
-      "oneliner": "Detailed teardown explains relays, solenoids, scoring logic, and wiring in a 1977 pinball machine."
+      "oneliner": "Deep developer guide covers byte-level formats, auth, access control, and interoperability for building permissioned AT Protocol apps."
     }
   ],
   "keywords": [
@@ -83,12 +83,12 @@
     "unlocked",
     "local",
     "open",
-    "instant"
+    "replaced"
   ],
   "tokenUsage": {
-    "promptTokens": 7392,
-    "completionTokens": 629,
-    "totalTokens": 8021,
-    "costUsd": 0.027915000000000002
+    "promptTokens": 18101,
+    "completionTokens": 667,
+    "totalTokens": 18768,
+    "costUsd": 0.0552575
   }
 }

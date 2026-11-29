@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T20:50:57.704651+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 85,
+  "items": [
+    {
+      "title": "LLMs can backdoor VLMs directly",
+      "urls": [
+        "https://arxiv.org/abs/2611.27425"
+      ],
+      "oneliner": "Researchers showed one-shot weight edits can implant VLM backdoors without training, turning model surgery into a practical attack.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Low precision is replacing FP64",
+      "urls": [
+        "https://arxiv.org/abs/2609.37693"
+      ],
+      "oneliner": "A new Ozaki-based scheme hits up to 83x FP64 speed on Blackwell, making low-precision math harder to ignore.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Nvidia piracy case gets sharper",
+      "urls": [
+        "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+      ],
+      "oneliner": "Authors say Nvidia seeded pirated books via BitTorrent and shared them with Adobe, raising the legal temperature on AI training.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Two billion credentials were exposed",
+      "urls": [
+        "https://www.expressvpn.com/research/2billion-credentials-exposed"
+      ],
+      "oneliner": "A public database exposed nearly 2 billion plaintext credentials, which is breach scale every security team must assume now.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Nvidia chip smuggling reached $974 million",
+      "urls": [
+        "https://ailately.com/articles/chip-smuggling-route-to-china"
+      ],
+      "oneliner": "Federal cases trace $974 million in Nvidia chips to China, showing export controls are now an operational engineering constraint.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Post-quantum crypto is evading censors",
+      "urls": [
+        "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
+      ],
+      "oneliner": "Post-quantum handshakes are breaking some censorship systems, reminding builders that protocol choices now carry geopolitical consequences.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "WordPress is sitting on old PHP",
+      "urls": [
+        "https://adamgreenough.net/blog/wordpress-php-versions/"
+      ],
+      "oneliner": "More than half of WordPress sites run PHP that hits end-of-life by January, leaving the web's biggest CMS exposed.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Custom Gemini agents got pricier",
+      "urls": [
+        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      ],
+      "oneliner": "A reported Antigravity CLI regression makes custom agents consume 4x Gemini quota per token, which turns experimentation into billing risk.",
+      "emoji": "💰"
+    },
+    {
+      "title": "LinkedIn shipped safer live database migrations",
+      "urls": [
+        "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+      ],
+      "oneliner": "LinkedIn's Database Pin keeps read-after-write consistency during Oracle-to-MySQL cutovers, which is the migration pattern operators actually need.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "An LLVM-based Go compiler emerged",
+      "urls": [
+        "https://marmot.gaurav.zip/"
+      ],
+      "oneliner": "Marmot compiles existing Go with MLIR and LLVM, passes Go tests, and reports up to 1.54x speedups.",
+      "emoji": "🛠️"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "scarcity",
+    "leaked",
+    "autonomy",
+    "crackdown",
+    "shipping"
+  ],
+  "tokenUsage": {
+    "promptTokens": 18276,
+    "completionTokens": 778,
+    "totalTokens": 19054,
+    "costUsd": 0.05736
+  }
+}
