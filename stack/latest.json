@@ -1,94 +1,94 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T20:51:06.138431+00:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:13:00.599678+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 85,
+  "totalItemsConsidered": 91,
   "items": [
     {
-      "title": "Open-source spectral audio editor ships offline",
+      "title": "Rust Nvidia driver replaces proprietary stack",
       "urls": [
-        "https://github.com/BobClawblaw/torqwave"
+        "https://github.com/QuixiAI/nvdriver"
       ],
-      "oneliner": "Cross-platform DAW with spectral editing, mastering, and plugin support that replaces paid audio repair tools without telemetry."
+      "oneliner": "Clean-room Rust Linux driver runs unmodified Nvidia apps and unlocks features like GPUDirect RDMA and Resizable BAR1."
     },
     {
-      "title": "Borland compilers rebuilt from binaries",
+      "title": "USB root exploit includes mitigation script",
       "urls": [
-        "https://github.com/abedegno/borland-reborn"
+        "https://usb2shell.com/"
       ],
-      "oneliner": "Byte-identical rebuilds of Turbo C and Borland C++ let retro developers inspect and reproduce classic DOS toolchains."
+      "oneliner": "Hands-on Linux USB exploit writeup includes a checker script and exact kernel versions to patch immediately."
     },
     {
-      "title": "Portable SCTP stack runs in userland",
+      "title": "Swift toolkit controls Fujifilm cameras",
       "urls": [
-        "https://github.com/sctplab/usrsctp"
+        "https://github.com/maam00/fujikit"
       ],
-      "oneliner": "BSD-licensed SCTP implementation runs on major OSes without kernel patches, useful for testing telecom and transport protocols."
+      "oneliner": "Swift SDK and CLI let you back up film simulations, change settings live, and pull images wirelessly."
     },
     {
-      "title": "Self-hosted Git server for solo maintainers",
+      "title": "Open-source DAW runs on every desktop",
       "urls": [
-        "https://bugstage.dev"
+        "https://devicedaw.github.io/"
       ],
-      "oneliner": "Lightweight Git web server adds releases, code browsing, and discussions for single-maintainer projects without heavyweight forge setup."
+      "oneliner": "Free cross-platform DAW ships 44 instruments and effects, plus plugin support for recording, arranging, and mixing."
     },
     {
-      "title": "Go proposal tracker saves review time",
+      "title": "iPod Nano boots lightweight iOS",
       "urls": [
-        "https://antonz.org/go-proposals/"
+        "https://github.com/nfzerox/iOSOniPodNano"
       ],
-      "oneliner": "Condensed dashboard tracks accepted, implemented, and pending Go proposals so engineers can follow language changes without GitHub spelunking."
+      "oneliner": "This repo turns a 7th gen iPod Nano into a tiny iOS device with multitouch and GPU acceleration."
     },
     {
-      "title": "Counter-Strike surfing physics explained clearly",
+      "title": "Interactive FAT16 filesystem explainer teaches internals",
       "urls": [
-        "https://healeycodes.com/the-math-behind-counter-strike-surfing"
+        "https://fat16.asciitweezers.com/"
       ],
-      "oneliner": "Hands-on movement breakdown derives Source engine surf mechanics from velocity math and acceleration code you can reuse in games."
+      "oneliner": "Interactive walkthrough makes cluster maps, partition limits, and on-disk layout click faster than reading filesystem docs."
     },
     {
-      "title": "Free quantum computing book for engineers",
+      "title": "Kernel throttling debug story with fixes",
       "urls": [
-        "https://leanpub.com/quantum-computing-for-software-engineers"
+        "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
       ],
-      "oneliner": "Practical book covers qubits, gates, circuits, and software stacks for developers who want a grounded quantum computing entry point."
+      "oneliner": "Deep nginx and Linux kernel investigation shows how cache misses triggered hidden TCP throttling in production."
     },
     {
-      "title": "Design tool hover areas compared",
+      "title": "Touch ID can replace sudo passwords",
       "urls": [
-        "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+        "https://modulovalue.com/blog/touch-id-for-sudo/"
       ],
-      "oneliner": "Detailed interaction study maps resize and rotate hitboxes across design tools, useful when tuning canvas UX precision."
+      "oneliner": "Short macOS guide shows the exact PAM change to approve sudo with Touch ID instead of typing passwords."
     },
     {
-      "title": "Faster UTF-8 validator with recovery",
+      "title": "CMU lectures are free to watch",
       "urls": [
-        "https://orlp.net/blog/utf8-dfa/"
+        "https://www.cs.cmu.edu/learn/index"
       ],
-      "oneliner": "Compact DFA implementation validates UTF-8 quickly and recovers from malformed bytes, making parser and tokenizer code simpler."
+      "oneliner": "Free full-length CMU computer science lectures give engineers graduate-level refreshers without hunting through scattered playlists."
     },
     {
-      "title": "AT Protocol spaces implementation guide",
+      "title": "Git 2.54 makes rebasing less painful",
       "urls": [
-        "https://atproto.how/atproto-spaces-field-guide"
+        "https://andrewlock.net/new-features-in-git-2-54-easier-rebasing-hooks-and-statistcs"
       ],
-      "oneliner": "Deep developer guide covers byte-level formats, auth, access control, and interoperability for building permissioned AT Protocol apps."
+      "oneliner": "Practical Git 2.54 walkthrough shows simpler history editing, hooks updates, and stats commands worth adding today."
     }
   ],
   "keywords": [
     "shipped",
-    "offline",
+    "free",
     "blazing",
-    "unlocked",
     "local",
     "open",
-    "replaced"
+    "instant",
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 18101,
-    "completionTokens": 667,
-    "totalTokens": 18768,
-    "costUsd": 0.0552575
+    "promptTokens": 17676,
+    "completionTokens": 658,
+    "totalTokens": 18334,
+    "costUsd": 0.05406
   }
 }

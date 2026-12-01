@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:12:48.267563+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 91,
+  "items": [
+    {
+      "title": "Anthropic shook post-quantum cryptography assumptions",
+      "urls": [
+        "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "https://scottaaronson.blog/?p=10405",
+        "https://twitter.com/justalexoki/status/2127397764250456277",
+        "https://cirg.org/statements/1/?dedupe="
+      ],
+      "oneliner": "Anthropic's lattice paper weakens confidence in RingLWE and ModuleLWE, forcing security teams to revisit post-quantum migration plans.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Anthropic shipped Mythos into GovCloud",
+      "urls": [
+        "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+      ],
+      "oneliner": "Anthropic says Mythos found 129,000 vulnerabilities for Booz Allen, making AI-assisted triage harder for defenders to ignore.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Homomorphic Llama reached usable speed",
+      "urls": [
+        "https://bel.belfortlabs.com/"
+      ],
+      "oneliner": "BEL ran encrypted Llama 3.1 8B at 1.7 tokens per second, putting private inference closer to practical deployment.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "An LLM wrote most model weights",
+      "urls": [
+        "https://weights-as-code.pages.dev/"
+      ],
+      "oneliner": "This 103M-parameter model initializes 97 percent of weights as code, hinting at a cheaper path than pure gradient descent.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "A USB plug-in can root Linux",
+      "urls": [
+        "https://usb2shell.com/"
+      ],
+      "oneliner": "CVE-2026-98232 gives root from a malicious USB storage device on Linux 6.5+, turning physical access into instant compromise.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Immutable roots of trust got audited",
+      "urls": [
+        "https://danielmangum.com/posts/how-immutable-rot/"
+      ],
+      "oneliner": "Daniel Mangum shows immutable roots of trust depend on silicon details, not slogans, which changes how hardware teams threat-model boot security.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Linux kernel throttling hit real traffic",
+      "urls": [
+        "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+      ],
+      "oneliner": "CDN77 traced mysterious nginx slowdowns to hidden Linux TCP throttling, a reminder that kernel behavior still wrecks production performance.",
+      "emoji": "💻"
+    },
+    {
+      "title": "A Rust Nvidia driver is emerging",
+      "urls": [
+        "https://github.com/QuixiAI/nvdriver"
+      ],
+      "oneliner": "Nvdriver brings a clean-room Rust Linux driver for Nvidia GPUs, which could finally widen control beyond the proprietary stack.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "DeepMind said AI accelerates AI research",
+      "urls": [
+        "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+      ],
+      "oneliner": "DeepMind says AI is now speeding up its own model development, confirming recursive productivity gains are already operational.",
+      "emoji": "📊"
+    },
+    {
+      "title": "Belgium halted Google's data center build",
+      "urls": [
+        "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+      ],
+      "oneliner": "Belgium ordered Google to stop a data center project over permits, showing AI infrastructure now runs into local political limits.",
+      "emoji": "🏭"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "surpassed",
+    "unsettled"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17851,
+    "completionTokens": 802,
+    "totalTokens": 18653,
+    "costUsd": 0.0566575
+  }
+}

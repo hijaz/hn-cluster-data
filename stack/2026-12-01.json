@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T02:13:00.599678+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 91,
+  "items": [
+    {
+      "title": "Rust Nvidia driver replaces proprietary stack",
+      "urls": [
+        "https://github.com/QuixiAI/nvdriver"
+      ],
+      "oneliner": "Clean-room Rust Linux driver runs unmodified Nvidia apps and unlocks features like GPUDirect RDMA and Resizable BAR1."
+    },
+    {
+      "title": "USB root exploit includes mitigation script",
+      "urls": [
+        "https://usb2shell.com/"
+      ],
+      "oneliner": "Hands-on Linux USB exploit writeup includes a checker script and exact kernel versions to patch immediately."
+    },
+    {
+      "title": "Swift toolkit controls Fujifilm cameras",
+      "urls": [
+        "https://github.com/maam00/fujikit"
+      ],
+      "oneliner": "Swift SDK and CLI let you back up film simulations, change settings live, and pull images wirelessly."
+    },
+    {
+      "title": "Open-source DAW runs on every desktop",
+      "urls": [
+        "https://devicedaw.github.io/"
+      ],
+      "oneliner": "Free cross-platform DAW ships 44 instruments and effects, plus plugin support for recording, arranging, and mixing."
+    },
+    {
+      "title": "iPod Nano boots lightweight iOS",
+      "urls": [
+        "https://github.com/nfzerox/iOSOniPodNano"
+      ],
+      "oneliner": "This repo turns a 7th gen iPod Nano into a tiny iOS device with multitouch and GPU acceleration."
+    },
+    {
+      "title": "Interactive FAT16 filesystem explainer teaches internals",
+      "urls": [
+        "https://fat16.asciitweezers.com/"
+      ],
+      "oneliner": "Interactive walkthrough makes cluster maps, partition limits, and on-disk layout click faster than reading filesystem docs."
+    },
+    {
+      "title": "Kernel throttling debug story with fixes",
+      "urls": [
+        "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+      ],
+      "oneliner": "Deep nginx and Linux kernel investigation shows how cache misses triggered hidden TCP throttling in production."
+    },
+    {
+      "title": "Touch ID can replace sudo passwords",
+      "urls": [
+        "https://modulovalue.com/blog/touch-id-for-sudo/"
+      ],
+      "oneliner": "Short macOS guide shows the exact PAM change to approve sudo with Touch ID instead of typing passwords."
+    },
+    {
+      "title": "CMU lectures are free to watch",
+      "urls": [
+        "https://www.cs.cmu.edu/learn/index"
+      ],
+      "oneliner": "Free full-length CMU computer science lectures give engineers graduate-level refreshers without hunting through scattered playlists."
+    },
+    {
+      "title": "Git 2.54 makes rebasing less painful",
+      "urls": [
+        "https://andrewlock.net/new-features-in-git-2-54-easier-rebasing-hooks-and-statistcs"
+      ],
+      "oneliner": "Practical Git 2.54 walkthrough shows simpler history editing, hooks updates, and stats commands worth adding today."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "free",
+    "blazing",
+    "local",
+    "open",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17676,
+    "completionTokens": 658,
+    "totalTokens": 18334,
+    "costUsd": 0.05406
+  }
+}
