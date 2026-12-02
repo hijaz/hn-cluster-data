@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:13:00.599678+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:17:20.374732+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 91,
+  "totalItemsConsidered": 98,
   "items": [
     {
-      "title": "Rust Nvidia driver replaces proprietary stack",
+      "title": "Rust type checker for Python",
       "urls": [
-        "https://github.com/QuixiAI/nvdriver"
+        "https://astral.sh/blog/ty-1.0"
       ],
-      "oneliner": "Clean-room Rust Linux driver runs unmodified Nvidia apps and unlocks features like GPUDirect RDMA and Resizable BAR1."
+      "oneliner": "Rust-based Python type checker reports 24x median speedups over mypy and Pyright with lower memory use."
     },
     {
-      "title": "USB root exploit includes mitigation script",
+      "title": "TinyGo adds major embedded upgrades",
       "urls": [
-        "https://usb2shell.com/"
+        "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
       ],
-      "oneliner": "Hands-on Linux USB exploit writeup includes a checker script and exact kernel versions to patch immediately."
+      "oneliner": "TinyGo 0.45.0 ships 560-plus commits, faster builds, better escape analysis, and new ESP32-P4 support."
     },
     {
-      "title": "Swift toolkit controls Fujifilm cameras",
+      "title": "Patch model behavior without retraining",
       "urls": [
-        "https://github.com/maam00/fujikit"
+        "https://github.com/Vinay-Umrethe/heretic"
       ],
-      "oneliner": "Swift SDK and CLI let you back up film simulations, change settings live, and pull images wirelessly."
+      "oneliner": "This repo edits LLM behavior with lightweight math-based patches instead of full fine-tuning or retraining."
     },
     {
-      "title": "Open-source DAW runs on every desktop",
+      "title": "Hands-on sysadmin labs unlock daily",
       "urls": [
-        "https://devicedaw.github.io/"
+        "https://sadservers.com/advent2026"
       ],
-      "oneliner": "Free cross-platform DAW ships 44 instruments and effects, plus plugin support for recording, arranging, and mixing."
+      "oneliner": "Free Linux troubleshooting labs simulate real outages in 15-minute sessions for sysadmins and DevOps engineers."
     },
     {
-      "title": "iPod Nano boots lightweight iOS",
+      "title": "Classic debugger GUI gets refreshed",
       "urls": [
-        "https://github.com/nfzerox/iOSOniPodNano"
+        "https://sourceware.org/pipermail/gdb/2026-December/052392.html"
       ],
-      "oneliner": "This repo turns a 7th gen iPod Nano into a tiny iOS device with multitouch and GPU acceleration."
+      "oneliner": "DDD 3.5.0 adds a modernized GUI, tabbed source views, syntax highlighting, and AppImage installs."
     },
     {
-      "title": "Interactive FAT16 filesystem explainer teaches internals",
+      "title": "Post-quantum migration guide for age",
       "urls": [
-        "https://fat16.asciitweezers.com/"
+        "https://age-encryption.org/pq-warning"
       ],
-      "oneliner": "Interactive walkthrough makes cluster maps, partition limits, and on-disk layout click faster than reading filesystem docs."
+      "oneliner": "Practical commands show how to detect legacy age keys and re-encrypt files with post-quantum protection."
     },
     {
-      "title": "Kernel throttling debug story with fixes",
+      "title": "Trace recursive DNS in browser",
       "urls": [
-        "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+        "https://dunin.dundns.eu/"
       ],
-      "oneliner": "Deep nginx and Linux kernel investigation shows how cache misses triggered hidden TCP throttling in production."
+      "oneliner": "Browser-based DNS debugger visualizes recursive lookups, CNAME chains, DNSSEC failures, and resolver flags."
     },
     {
-      "title": "Touch ID can replace sudo passwords",
+      "title": "Build DSLs with TypeScript tooling",
       "urls": [
-        "https://modulovalue.com/blog/touch-id-for-sudo/"
+        "https://langium.org/"
       ],
-      "oneliner": "Short macOS guide shows the exact PAM change to approve sudo with Touch ID instead of typing passwords."
+      "oneliner": "Open source language workbench generates parsers, CLIs, and LSP support for custom DSLs in TypeScript."
     },
     {
-      "title": "CMU lectures are free to watch",
+      "title": "TCP over handheld radios",
       "urls": [
-        "https://www.cs.cmu.edu/learn/index"
+        "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/"
       ],
-      "oneliner": "Free full-length CMU computer science lectures give engineers graduate-level refreshers without hunting through scattered playlists."
+      "oneliner": "Open radio networking project carries IP packets over 70 cm links and reached 162 km in testing."
     },
     {
-      "title": "Git 2.54 makes rebasing less painful",
+      "title": "Minimal dark mode for Hacker News",
       "urls": [
-        "https://andrewlock.net/new-features-in-git-2-54-easier-rebasing-hooks-and-statistcs"
+        "https://antonz.org/hn-dark-mode/"
       ],
-      "oneliner": "Practical Git 2.54 walkthrough shows simpler history editing, hooks updates, and stats commands worth adding today."
+      "oneliner": "Copy-paste CSS gives Hacker News a usable dark mode with Stylus and no custom frontend."
     }
   ],
   "keywords": [
     "shipped",
-    "free",
     "blazing",
     "local",
     "open",
     "instant",
+    "embedded",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 17676,
-    "completionTokens": 658,
-    "totalTokens": 18334,
-    "costUsd": 0.05406
+    "promptTokens": 20254,
+    "completionTokens": 655,
+    "totalTokens": 20909,
+    "costUsd": 0.06046
   }
 }

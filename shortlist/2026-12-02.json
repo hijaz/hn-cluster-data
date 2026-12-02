@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:17:12.192368+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 98,
+  "items": [
+    {
+      "title": "Amazon launched an open enterprise reasoning model",
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo"
+      ],
+      "oneliner": "Amazon says open-weights Ergo rivals proprietary coding models, giving enterprises a cheaper path to on-prem agent stacks.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Google released CellGemma for drug response prediction",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions"
+      ],
+      "oneliner": "Google's CellGemma was trained on 564 million cell states, pushing foundation models deeper into practical biotech workflows.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Caveling sped up a small reasoning model",
+      "urls": [
+        "https://caveman.so/news/introducing-caveling-2-mini"
+      ],
+      "oneliner": "Caveling-2-Mini claims 1.71x faster responses while preserving accuracy, which is exactly the optimization open model teams need.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Apple's App Store trust problem worsened",
+      "urls": [
+        "https://pxlnv.com/linklog/ultramob-spyware/",
+        "https://pxlnv.com/linklog/fake-meta-ads-manager-apps/",
+        "https://pxlnv.com/linklog/app-store-infestation/"
+      ],
+      "oneliner": "Government spyware and fake Meta apps sat in Apple's App Store for months, turning review and ads into attack surfaces.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "WebP redaction can leak sensitive pixels",
+      "urls": [
+        "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html"
+      ],
+      "oneliner": "Lossy WebP redactions can leak information across the whole image, so security teams should stop treating blur as sanitization.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Age warned users to migrate keys",
+      "urls": [
+        "https://age-encryption.org/pq-warning"
+      ],
+      "oneliner": "Age now warns against legacy X25519 keys, signaling post-quantum migration is becoming an engineering task, not a research topic.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Astral shipped a fast Python type checker",
+      "urls": [
+        "https://astral.sh/blog/ty-1.0"
+      ],
+      "oneliner": "Astral says Ty 1.0 delivers 24x median speedups and 73% lower memory, making Python typing less painful at scale.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "S3 can stream multipart uploads mid-flight",
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
+      ],
+      "oneliner": "AWS S3 now exposes in-progress multipart parts, which means ingestion pipelines can start AI processing before uploads finish.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Laravel arrived in Rust with bold performance claims",
+      "urls": [
+        "https://laravel.com/blog/introducing-laravel-for-rust"
+      ],
+      "oneliner": "Laravel for Rust entered beta claiming 18x faster performance than PHP, a notable bet on familiar DX plus systems efficiency.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Prompt cache TTLs are now a cost lever",
+      "urls": [
+        "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      ],
+      "oneliner": "Claude's 5-minute cache added 23.1% billing overhead in one analysis, proving agent economics hinge on infrastructure details.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 20429,
+    "completionTokens": 804,
+    "totalTokens": 21233,
+    "costUsd": 0.06313250000000001
+  }
+}

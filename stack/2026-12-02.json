@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:17:20.374732+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 98,
+  "items": [
+    {
+      "title": "Rust type checker for Python",
+      "urls": [
+        "https://astral.sh/blog/ty-1.0"
+      ],
+      "oneliner": "Rust-based Python type checker reports 24x median speedups over mypy and Pyright with lower memory use."
+    },
+    {
+      "title": "TinyGo adds major embedded upgrades",
+      "urls": [
+        "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+      ],
+      "oneliner": "TinyGo 0.45.0 ships 560-plus commits, faster builds, better escape analysis, and new ESP32-P4 support."
+    },
+    {
+      "title": "Patch model behavior without retraining",
+      "urls": [
+        "https://github.com/Vinay-Umrethe/heretic"
+      ],
+      "oneliner": "This repo edits LLM behavior with lightweight math-based patches instead of full fine-tuning or retraining."
+    },
+    {
+      "title": "Hands-on sysadmin labs unlock daily",
+      "urls": [
+        "https://sadservers.com/advent2026"
+      ],
+      "oneliner": "Free Linux troubleshooting labs simulate real outages in 15-minute sessions for sysadmins and DevOps engineers."
+    },
+    {
+      "title": "Classic debugger GUI gets refreshed",
+      "urls": [
+        "https://sourceware.org/pipermail/gdb/2026-December/052392.html"
+      ],
+      "oneliner": "DDD 3.5.0 adds a modernized GUI, tabbed source views, syntax highlighting, and AppImage installs."
+    },
+    {
+      "title": "Post-quantum migration guide for age",
+      "urls": [
+        "https://age-encryption.org/pq-warning"
+      ],
+      "oneliner": "Practical commands show how to detect legacy age keys and re-encrypt files with post-quantum protection."
+    },
+    {
+      "title": "Trace recursive DNS in browser",
+      "urls": [
+        "https://dunin.dundns.eu/"
+      ],
+      "oneliner": "Browser-based DNS debugger visualizes recursive lookups, CNAME chains, DNSSEC failures, and resolver flags."
+    },
+    {
+      "title": "Build DSLs with TypeScript tooling",
+      "urls": [
+        "https://langium.org/"
+      ],
+      "oneliner": "Open source language workbench generates parsers, CLIs, and LSP support for custom DSLs in TypeScript."
+    },
+    {
+      "title": "TCP over handheld radios",
+      "urls": [
+        "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/"
+      ],
+      "oneliner": "Open radio networking project carries IP packets over 70 cm links and reached 162 km in testing."
+    },
+    {
+      "title": "Minimal dark mode for Hacker News",
+      "urls": [
+        "https://antonz.org/hn-dark-mode/"
+      ],
+      "oneliner": "Copy-paste CSS gives Hacker News a usable dark mode with Stylus and no custom frontend."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "local",
+    "open",
+    "instant",
+    "embedded",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 20254,
+    "completionTokens": 655,
+    "totalTokens": 20909,
+    "costUsd": 0.06046
+  }
+}

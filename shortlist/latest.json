@@ -1,107 +1,108 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:12:48.267563+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:17:12.192368+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 91,
+  "totalItemsConsidered": 98,
   "items": [
     {
-      "title": "Anthropic shook post-quantum cryptography assumptions",
+      "title": "Amazon launched an open enterprise reasoning model",
       "urls": [
-        "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-        "https://scottaaronson.blog/?p=10405",
-        "https://twitter.com/justalexoki/status/2127397764250456277",
-        "https://cirg.org/statements/1/?dedupe="
+        "https://www.aboutamazon.com/amazon-ergo"
       ],
-      "oneliner": "Anthropic's lattice paper weakens confidence in RingLWE and ModuleLWE, forcing security teams to revisit post-quantum migration plans.",
+      "oneliner": "Amazon says open-weights Ergo rivals proprietary coding models, giving enterprises a cheaper path to on-prem agent stacks.",
       "emoji": "🤖"
     },
     {
-      "title": "Anthropic shipped Mythos into GovCloud",
+      "title": "Google released CellGemma for drug response prediction",
       "urls": [
-        "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions"
       ],
-      "oneliner": "Anthropic says Mythos found 129,000 vulnerabilities for Booz Allen, making AI-assisted triage harder for defenders to ignore.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "Homomorphic Llama reached usable speed",
-      "urls": [
-        "https://bel.belfortlabs.com/"
-      ],
-      "oneliner": "BEL ran encrypted Llama 3.1 8B at 1.7 tokens per second, putting private inference closer to practical deployment.",
+      "oneliner": "Google's CellGemma was trained on 564 million cell states, pushing foundation models deeper into practical biotech workflows.",
       "emoji": "🧠"
     },
     {
-      "title": "An LLM wrote most model weights",
+      "title": "Caveling sped up a small reasoning model",
       "urls": [
-        "https://weights-as-code.pages.dev/"
+        "https://caveman.so/news/introducing-caveling-2-mini"
       ],
-      "oneliner": "This 103M-parameter model initializes 97 percent of weights as code, hinting at a cheaper path than pure gradient descent.",
+      "oneliner": "Caveling-2-Mini claims 1.71x faster responses while preserving accuracy, which is exactly the optimization open model teams need.",
       "emoji": "⚡"
     },
     {
-      "title": "A USB plug-in can root Linux",
+      "title": "Apple's App Store trust problem worsened",
       "urls": [
-        "https://usb2shell.com/"
+        "https://pxlnv.com/linklog/ultramob-spyware/",
+        "https://pxlnv.com/linklog/fake-meta-ads-manager-apps/",
+        "https://pxlnv.com/linklog/app-store-infestation/"
       ],
-      "oneliner": "CVE-2026-98232 gives root from a malicious USB storage device on Linux 6.5+, turning physical access into instant compromise.",
+      "oneliner": "Government spyware and fake Meta apps sat in Apple's App Store for months, turning review and ads into attack surfaces.",
       "emoji": "⚠️"
     },
     {
-      "title": "Immutable roots of trust got audited",
+      "title": "WebP redaction can leak sensitive pixels",
       "urls": [
-        "https://danielmangum.com/posts/how-immutable-rot/"
+        "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html"
       ],
-      "oneliner": "Daniel Mangum shows immutable roots of trust depend on silicon details, not slogans, which changes how hardware teams threat-model boot security.",
+      "oneliner": "Lossy WebP redactions can leak information across the whole image, so security teams should stop treating blur as sanitization.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Age warned users to migrate keys",
+      "urls": [
+        "https://age-encryption.org/pq-warning"
+      ],
+      "oneliner": "Age now warns against legacy X25519 keys, signaling post-quantum migration is becoming an engineering task, not a research topic.",
       "emoji": "🐛"
     },
     {
-      "title": "Linux kernel throttling hit real traffic",
+      "title": "Astral shipped a fast Python type checker",
       "urls": [
-        "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
+        "https://astral.sh/blog/ty-1.0"
       ],
-      "oneliner": "CDN77 traced mysterious nginx slowdowns to hidden Linux TCP throttling, a reminder that kernel behavior still wrecks production performance.",
-      "emoji": "💻"
-    },
-    {
-      "title": "A Rust Nvidia driver is emerging",
-      "urls": [
-        "https://github.com/QuixiAI/nvdriver"
-      ],
-      "oneliner": "Nvdriver brings a clean-room Rust Linux driver for Nvidia GPUs, which could finally widen control beyond the proprietary stack.",
+      "oneliner": "Astral says Ty 1.0 delivers 24x median speedups and 73% lower memory, making Python typing less painful at scale.",
       "emoji": "🛠️"
     },
     {
-      "title": "DeepMind said AI accelerates AI research",
+      "title": "S3 can stream multipart uploads mid-flight",
       "urls": [
-        "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
       ],
-      "oneliner": "DeepMind says AI is now speeding up its own model development, confirming recursive productivity gains are already operational.",
-      "emoji": "📊"
+      "oneliner": "AWS S3 now exposes in-progress multipart parts, which means ingestion pipelines can start AI processing before uploads finish.",
+      "emoji": "💻"
     },
     {
-      "title": "Belgium halted Google's data center build",
+      "title": "Laravel arrived in Rust with bold performance claims",
       "urls": [
-        "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+        "https://laravel.com/blog/introducing-laravel-for-rust"
       ],
-      "oneliner": "Belgium ordered Google to stop a data center project over permits, showing AI infrastructure now runs into local political limits.",
-      "emoji": "🏭"
+      "oneliner": "Laravel for Rust entered beta claiming 18x faster performance than PHP, a notable bet on familiar DX plus systems efficiency.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Prompt cache TTLs are now a cost lever",
+      "urls": [
+        "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      ],
+      "oneliner": "Claude's 5-minute cache added 23.1% billing overhead in one analysis, proving agent economics hinge on infrastructure details.",
+      "emoji": "💰"
     }
   ],
   "keywords": [
     "cracked",
-    "racing",
+    "surpassed",
     "weaponized",
     "autonomy",
     "scarcity",
-    "surpassed",
-    "unsettled"
+    "leaked",
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 17851,
-    "completionTokens": 802,
-    "totalTokens": 18653,
-    "costUsd": 0.0566575
+    "promptTokens": 20429,
+    "completionTokens": 804,
+    "totalTokens": 21233,
+    "costUsd": 0.06313250000000001
   }
 }
