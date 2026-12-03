@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T11:17:20.374732+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:39:31.453709+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 98,
+  "totalItemsConsidered": 91,
   "items": [
     {
-      "title": "Rust type checker for Python",
+      "title": "Fast decompressor for read-heavy workloads",
       "urls": [
-        "https://astral.sh/blog/ty-1.0"
+        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
       ],
-      "oneliner": "Rust-based Python type checker reports 24x median speedups over mypy and Pyright with lower memory use."
+      "oneliner": "LZ compressor with up to 3x faster decompression than zstd and competitive ratios for write-once, read-many datasets."
     },
     {
-      "title": "TinyGo adds major embedded upgrades",
+      "title": "Rust WordPress runtime replacement",
       "urls": [
-        "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+        "https://github.com/hyscaler/HyScribe"
       ],
-      "oneliner": "TinyGo 0.45.0 ships 560-plus commits, faster builds, better escape analysis, and new ESP32-P4 support."
+      "oneliner": "Serve an existing WordPress site from Rust without PHP by pointing at the same database and wp-content."
     },
     {
-      "title": "Patch model behavior without retraining",
+      "title": "Monte Carlo board game balancer",
       "urls": [
-        "https://github.com/Vinay-Umrethe/heretic"
+        "https://github.com/someben/dungeon-bang"
       ],
-      "oneliner": "This repo edits LLM behavior with lightweight math-based patches instead of full fine-tuning or retraining."
+      "oneliner": "Simulates 24,000 Dungeon! games to test house rules and push class win rates toward an even 25%."
     },
     {
-      "title": "Hands-on sysadmin labs unlock daily",
+      "title": "Thought decoding adapter for Qwen",
       "urls": [
-        "https://sadservers.com/advent2026"
+        "https://ruxytrace.com/research/thought-transfer/"
       ],
-      "oneliner": "Free Linux troubleshooting labs simulate real outages in 15-minute sessions for sysadmins and DevOps engineers."
+      "oneliner": "Research code and architecture for mapping implanted brain signals into Qwen prompts and silent speech transcriptions."
     },
     {
-      "title": "Classic debugger GUI gets refreshed",
+      "title": "Out-of-order x86 CPU on FPGA",
       "urls": [
-        "https://sourceware.org/pipermail/gdb/2026-December/052392.html"
+        "https://nand2mario.github.io/posts/2026/z86/"
       ],
-      "oneliner": "DDD 3.5.0 adds a modernized GUI, tabbed source views, syntax highlighting, and AppImage installs."
+      "oneliner": "Deep implementation walkthrough for an open x86 core that runs DOS and Windows 95 on FPGA."
     },
     {
-      "title": "Post-quantum migration guide for age",
+      "title": "Cranelift 128-bit atomics walkthrough",
       "urls": [
-        "https://age-encryption.org/pq-warning"
+        "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/"
       ],
-      "oneliner": "Practical commands show how to detect legacy age keys and re-encrypt files with post-quantum protection."
+      "oneliner": "Detailed backend guide to adding AArch64 128-bit atomics in Cranelift, including CAS, RMW, and Rust patching hurdles."
     },
     {
-      "title": "Trace recursive DNS in browser",
+      "title": "Practical NixOS specialisations guide",
       "urls": [
-        "https://dunin.dundns.eu/"
+        "https://nobe4.fr/posts/nixos-specialisations/"
       ],
-      "oneliner": "Browser-based DNS debugger visualizes recursive lookups, CNAME chains, DNSSEC failures, and resolver flags."
+      "oneliner": "Hands-on NixOS tutorial for switching one machine between task-specific configurations without duplicating your base system."
     },
     {
-      "title": "Build DSLs with TypeScript tooling",
+      "title": "Manual ZFS pool setup guide",
       "urls": [
-        "https://langium.org/"
+        "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/"
       ],
-      "oneliner": "Open source language workbench generates parsers, CLIs, and LSP support for custom DSLs in TypeScript."
+      "oneliner": "Step-by-step walkthrough for building a ZFS pool from mismatched drives when Proxmox cannot do it for you."
     },
     {
-      "title": "TCP over handheld radios",
+      "title": "Encrypted terminal sharing for collaboration",
       "urls": [
-        "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/"
+        "https://meejah.ca/blog/peer-programming"
       ],
-      "oneliner": "Open radio networking project carries IP packets over 70 cm links and reached 162 km in testing."
+      "oneliner": "End-to-end encrypted terminal sharing built on Magic Wormhole for lightweight remote coding sessions without full screen sharing."
     },
     {
-      "title": "Minimal dark mode for Hacker News",
+      "title": "Floor plans compiled from code",
       "urls": [
-        "https://antonz.org/hn-dark-mode/"
+        "https://playground.archlang.uk/"
       ],
-      "oneliner": "Copy-paste CSS gives Hacker News a usable dark mode with Stylus and no custom frontend."
+      "oneliner": "Code-first floor plan tool that compiles layouts to SVG, DXF, and PDF while surfacing dimensioning mistakes early."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
-    "local",
+    "offline",
     "open",
+    "local",
     "instant",
-    "embedded",
-    "unlocked"
+    "replaced"
   ],
   "tokenUsage": {
-    "promptTokens": 20254,
-    "completionTokens": 655,
-    "totalTokens": 20909,
-    "costUsd": 0.06046
+    "promptTokens": 19144,
+    "completionTokens": 666,
+    "totalTokens": 19810,
+    "costUsd": 0.05785
   }
 }

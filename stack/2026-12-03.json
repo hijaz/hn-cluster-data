@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:39:31.453709+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 91,
+  "items": [
+    {
+      "title": "Fast decompressor for read-heavy workloads",
+      "urls": [
+        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+      ],
+      "oneliner": "LZ compressor with up to 3x faster decompression than zstd and competitive ratios for write-once, read-many datasets."
+    },
+    {
+      "title": "Rust WordPress runtime replacement",
+      "urls": [
+        "https://github.com/hyscaler/HyScribe"
+      ],
+      "oneliner": "Serve an existing WordPress site from Rust without PHP by pointing at the same database and wp-content."
+    },
+    {
+      "title": "Monte Carlo board game balancer",
+      "urls": [
+        "https://github.com/someben/dungeon-bang"
+      ],
+      "oneliner": "Simulates 24,000 Dungeon! games to test house rules and push class win rates toward an even 25%."
+    },
+    {
+      "title": "Thought decoding adapter for Qwen",
+      "urls": [
+        "https://ruxytrace.com/research/thought-transfer/"
+      ],
+      "oneliner": "Research code and architecture for mapping implanted brain signals into Qwen prompts and silent speech transcriptions."
+    },
+    {
+      "title": "Out-of-order x86 CPU on FPGA",
+      "urls": [
+        "https://nand2mario.github.io/posts/2026/z86/"
+      ],
+      "oneliner": "Deep implementation walkthrough for an open x86 core that runs DOS and Windows 95 on FPGA."
+    },
+    {
+      "title": "Cranelift 128-bit atomics walkthrough",
+      "urls": [
+        "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/"
+      ],
+      "oneliner": "Detailed backend guide to adding AArch64 128-bit atomics in Cranelift, including CAS, RMW, and Rust patching hurdles."
+    },
+    {
+      "title": "Practical NixOS specialisations guide",
+      "urls": [
+        "https://nobe4.fr/posts/nixos-specialisations/"
+      ],
+      "oneliner": "Hands-on NixOS tutorial for switching one machine between task-specific configurations without duplicating your base system."
+    },
+    {
+      "title": "Manual ZFS pool setup guide",
+      "urls": [
+        "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/"
+      ],
+      "oneliner": "Step-by-step walkthrough for building a ZFS pool from mismatched drives when Proxmox cannot do it for you."
+    },
+    {
+      "title": "Encrypted terminal sharing for collaboration",
+      "urls": [
+        "https://meejah.ca/blog/peer-programming"
+      ],
+      "oneliner": "End-to-end encrypted terminal sharing built on Magic Wormhole for lightweight remote coding sessions without full screen sharing."
+    },
+    {
+      "title": "Floor plans compiled from code",
+      "urls": [
+        "https://playground.archlang.uk/"
+      ],
+      "oneliner": "Code-first floor plan tool that compiles layouts to SVG, DXF, and PDF while surfacing dimensioning mistakes early."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "local",
+    "instant",
+    "replaced"
+  ],
+  "tokenUsage": {
+    "promptTokens": 19144,
+    "completionTokens": 666,
+    "totalTokens": 19810,
+    "costUsd": 0.05785
+  }
+}

@@ -1,108 +1,112 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T11:17:12.192368+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:39:21.494135+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 98,
+  "totalItemsConsidered": 91,
   "items": [
     {
-      "title": "Amazon launched an open enterprise reasoning model",
+      "title": "The NSA forced the PQC timeline",
       "urls": [
-        "https://www.aboutamazon.com/amazon-ergo"
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://words.filippo.io/nsa-advisory/",
+        "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+        "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption"
       ],
-      "oneliner": "Amazon says open-weights Ergo rivals proprietary coding models, giving enterprises a cheaper path to on-prem agent stacks.",
-      "emoji": "🤖"
-    },
-    {
-      "title": "Google released CellGemma for drug response prediction",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-        "https://deepmind.google/models/gemma/cellgemma/",
-        "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions"
-      ],
-      "oneliner": "Google's CellGemma was trained on 564 million cell states, pushing foundation models deeper into practical biotech workflows.",
-      "emoji": "🧠"
-    },
-    {
-      "title": "Caveling sped up a small reasoning model",
-      "urls": [
-        "https://caveman.so/news/introducing-caveling-2-mini"
-      ],
-      "oneliner": "Caveling-2-Mini claims 1.71x faster responses while preserving accuracy, which is exactly the optimization open model teams need.",
-      "emoji": "⚡"
-    },
-    {
-      "title": "Apple's App Store trust problem worsened",
-      "urls": [
-        "https://pxlnv.com/linklog/ultramob-spyware/",
-        "https://pxlnv.com/linklog/fake-meta-ads-manager-apps/",
-        "https://pxlnv.com/linklog/app-store-infestation/"
-      ],
-      "oneliner": "Government spyware and fake Meta apps sat in Apple's App Store for months, turning review and ads into attack surfaces.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "WebP redaction can leak sensitive pixels",
-      "urls": [
-        "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html"
-      ],
-      "oneliner": "Lossy WebP redactions can leak information across the whole image, so security teams should stop treating blur as sanitization.",
+      "oneliner": "The NSA says migrate to post-quantum crypto now, which turns cryptographic agility from roadmap item into immediate engineering work.",
       "emoji": "🔐"
     },
     {
-      "title": "Age warned users to migrate keys",
+      "title": "Researchers piped thoughts into Qwen",
       "urls": [
-        "https://age-encryption.org/pq-warning"
+        "https://ruxytrace.com/research/thought-transfer/"
       ],
-      "oneliner": "Age now warns against legacy X25519 keys, signaling post-quantum migration is becoming an engineering task, not a research topic.",
+      "oneliner": "A brain to Qwen adapter decoded silent speech from implanted electrodes, making privacy and interface questions suddenly less theoretical.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Agent harnesses got an eBPF model",
+      "urls": [
+        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+      ],
+      "oneliner": "UT Austin's ext lets agents write their own execution policies, then verifies them before loading, which is the right control plane.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "SHA-256 lost another reduced-round milestone",
+      "urls": [
+        "https://eprint.iacr.org/2026/2913"
+      ],
+      "oneliner": "Researchers produced the first 38-step SHA-256 collision, a reminder that cryptanalysis keeps advancing even when production hashes remain intact.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "OpenAI and Cisco shipped patch-gap shielding",
+      "urls": [
+        "https://www.youtube.com/watch?v=HeTa5N4ZRjQ"
+      ],
+      "oneliner": "Shirudo uses eBPF to block exploit behavior before patches land, which is exactly how Linux defense should work now.",
       "emoji": "🐛"
     },
     {
-      "title": "Astral shipped a fast Python type checker",
+      "title": "Intuit claims usable AI vulnerability hunting",
       "urls": [
-        "https://astral.sh/blog/ty-1.0"
+        "https://www.youtube.com/watch?v=QJC_-z-UkeU"
       ],
-      "oneliner": "Astral says Ty 1.0 delivers 24x median speedups and 73% lower memory, making Python typing less painful at scale.",
-      "emoji": "🛠️"
+      "oneliner": "Intuit says NightFalcon hit 87% true positives, which is high enough to make AI-assisted AppSec operationally credible.",
+      "emoji": "🔍"
     },
     {
-      "title": "S3 can stream multipart uploads mid-flight",
+      "title": "xAI's power bill now has a methane plume",
       "urls": [
-        "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
+        "https://blog.datadesk.eco/p/xai-data-centre-methane"
       ],
-      "oneliner": "AWS S3 now exposes in-progress multipart parts, which means ingestion pipelines can start AI processing before uploads finish.",
-      "emoji": "💻"
+      "oneliner": "A 3.4-mile methane cloud tied to gas feeding xAI's data center made AI infrastructure's environmental externalities impossible to ignore.",
+      "emoji": "🏭"
     },
     {
-      "title": "Laravel arrived in Rust with bold performance claims",
+      "title": "A new compressor targets read-heavy systems",
       "urls": [
-        "https://laravel.com/blog/introducing-laravel-for-rust"
+        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
       ],
-      "oneliner": "Laravel for Rust entered beta claiming 18x faster performance than PHP, a notable bet on familiar DX plus systems efficiency.",
+      "oneliner": "misa77 claims up to 3x faster decompression than zstd, which matters anywhere latency beats write-time efficiency.",
       "emoji": "📦"
     },
     {
-      "title": "Prompt cache TTLs are now a cost lever",
+      "title": "NixOS shipped another massive release",
       "urls": [
-        "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        "https://nixos.org/blog/announcements/2026/nixos-2611/"
       ],
-      "oneliner": "Claude's 5-minute cache added 23.1% billing overhead in one analysis, proving agent economics hinge on infrastructure details.",
+      "oneliner": "NixOS 26.11 landed with 74,000 commits from 3,348 contributors, reinforcing reproducible infrastructure as a serious engineering advantage.",
+      "emoji": "💻"
+    },
+    {
+      "title": "npm crossed a trillion monthly downloads",
+      "urls": [
+        "https://jonchurch.com/npm-global-trend/"
+      ],
+      "oneliner": "npm passed 1 trillion monthly downloads in September, which quantifies just how concentrated modern software supply chains have become.",
       "emoji": "💰"
     }
   ],
   "keywords": [
     "cracked",
-    "surpassed",
+    "racing",
     "weaponized",
+    "surpassed",
     "autonomy",
     "scarcity",
-    "leaked",
-    "consolidation"
+    "leaked"
   ],
   "tokenUsage": {
-    "promptTokens": 20429,
-    "completionTokens": 804,
-    "totalTokens": 21233,
-    "costUsd": 0.06313250000000001
+    "promptTokens": 19319,
+    "completionTokens": 816,
+    "totalTokens": 20135,
+    "costUsd": 0.0605375
   }
 }

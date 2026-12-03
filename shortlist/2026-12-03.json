@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T15:39:21.494135+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 91,
+  "items": [
+    {
+      "title": "The NSA forced the PQC timeline",
+      "urls": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://words.filippo.io/nsa-advisory/",
+        "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "https://blog.cloudflare.com/project-quantum-leap/",
+        "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+        "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption"
+      ],
+      "oneliner": "The NSA says migrate to post-quantum crypto now, which turns cryptographic agility from roadmap item into immediate engineering work.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Researchers piped thoughts into Qwen",
+      "urls": [
+        "https://ruxytrace.com/research/thought-transfer/"
+      ],
+      "oneliner": "A brain to Qwen adapter decoded silent speech from implanted electrodes, making privacy and interface questions suddenly less theoretical.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Agent harnesses got an eBPF model",
+      "urls": [
+        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+      ],
+      "oneliner": "UT Austin's ext lets agents write their own execution policies, then verifies them before loading, which is the right control plane.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "SHA-256 lost another reduced-round milestone",
+      "urls": [
+        "https://eprint.iacr.org/2026/2913"
+      ],
+      "oneliner": "Researchers produced the first 38-step SHA-256 collision, a reminder that cryptanalysis keeps advancing even when production hashes remain intact.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "OpenAI and Cisco shipped patch-gap shielding",
+      "urls": [
+        "https://www.youtube.com/watch?v=HeTa5N4ZRjQ"
+      ],
+      "oneliner": "Shirudo uses eBPF to block exploit behavior before patches land, which is exactly how Linux defense should work now.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Intuit claims usable AI vulnerability hunting",
+      "urls": [
+        "https://www.youtube.com/watch?v=QJC_-z-UkeU"
+      ],
+      "oneliner": "Intuit says NightFalcon hit 87% true positives, which is high enough to make AI-assisted AppSec operationally credible.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "xAI's power bill now has a methane plume",
+      "urls": [
+        "https://blog.datadesk.eco/p/xai-data-centre-methane"
+      ],
+      "oneliner": "A 3.4-mile methane cloud tied to gas feeding xAI's data center made AI infrastructure's environmental externalities impossible to ignore.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "A new compressor targets read-heavy systems",
+      "urls": [
+        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+      ],
+      "oneliner": "misa77 claims up to 3x faster decompression than zstd, which matters anywhere latency beats write-time efficiency.",
+      "emoji": "📦"
+    },
+    {
+      "title": "NixOS shipped another massive release",
+      "urls": [
+        "https://nixos.org/blog/announcements/2026/nixos-2611/"
+      ],
+      "oneliner": "NixOS 26.11 landed with 74,000 commits from 3,348 contributors, reinforcing reproducible infrastructure as a serious engineering advantage.",
+      "emoji": "💻"
+    },
+    {
+      "title": "npm crossed a trillion monthly downloads",
+      "urls": [
+        "https://jonchurch.com/npm-global-trend/"
+      ],
+      "oneliner": "npm passed 1 trillion monthly downloads in September, which quantifies just how concentrated modern software supply chains have become.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "weaponized",
+    "surpassed",
+    "autonomy",
+    "scarcity",
+    "leaked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 19319,
+    "completionTokens": 816,
+    "totalTokens": 20135,
+    "costUsd": 0.0605375
+  }
+}
