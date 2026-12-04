@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:11:29.375107+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 85,
+  "items": [
+    {
+      "title": "Google shipped an offline medical model",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      ],
+      "oneliner": "Google released MedGemma 2 to run on phones offline, pushing health AI toward edge deployment instead of cloud dependence.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Anthropic wants capability limits beyond pretraining",
+      "urls": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      ],
+      "oneliner": "Anthropic says pretraining loss misses reinforcement learning gains, which matters if frontier model oversight still tracks the wrong metric.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "OpenAI revenue fears hit tech markets",
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+      ],
+      "oneliner": "OpenAI missing revenue targets reportedly triggered a tech sell-off, a reminder that AI demand still has to survive real budgets.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Claude still fails old jailbreak tests",
+      "urls": [
+        "https://spectrum.ieee.org/anthropic-ipo-security"
+      ],
+      "oneliner": "IEEE reports Claude still falls for old jailbreaks, which is bad news for anyone treating model safety as solved.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "A certificate authority nearly exposed its key",
+      "urls": [
+        "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+      ],
+      "oneliner": "A trusted CA used dangerously small ECDSA private values, showing PKI failures can still start with absurdly basic mistakes.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Banks leaked form data before submission",
+      "urls": [
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+      ],
+      "oneliner": "Researchers found bank forms sending sensitive data before submit, turning abandoned fields into a live privacy and compliance problem.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Chrome set a deadline for weaker CA keys",
+      "urls": [
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      ],
+      "oneliner": "Chrome will distrust ECDSA P-256 CA keys by March 2027, forcing certificate operators to start post-quantum migration now.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "Nvidia faced senators over China leakage",
+      "urls": [
+        "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+      ],
+      "oneliner": "Jensen Huang faced Senate scrutiny over alleged chip smuggling to China, putting export control enforcement back on the hardware roadmap.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Lean proofs reached Erlang and Elixir",
+      "urls": [
+        "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+      ],
+      "oneliner": "Dashbit's Lynx embeds Lean-backed verification into Erlang and Elixir, bringing stronger correctness guarantees to production concurrency code.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Automattic bought an AI design agent",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      ],
+      "oneliner": "Automattic acquired Miles for WordPress, another sign that AI agents are becoming product surface area, not just copilots.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "weaponized",
+    "offline",
+    "smuggled",
+    "autonomy",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17822,
+    "completionTokens": 775,
+    "totalTokens": 18597,
+    "costUsd": 0.05618000000000001
+  }
+}

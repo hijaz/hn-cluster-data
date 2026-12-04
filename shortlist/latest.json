@@ -1,112 +1,105 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T15:39:21.494135+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:11:29.375107+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 91,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "The NSA forced the PQC timeline",
+      "title": "Google shipped an offline medical model",
       "urls": [
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://words.filippo.io/nsa-advisory/",
-        "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-        "https://blog.cloudflare.com/project-quantum-leap/",
-        "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-        "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
-        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-        "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-        "https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption"
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
       ],
-      "oneliner": "The NSA says migrate to post-quantum crypto now, which turns cryptographic agility from roadmap item into immediate engineering work.",
-      "emoji": "🔐"
+      "oneliner": "Google released MedGemma 2 to run on phones offline, pushing health AI toward edge deployment instead of cloud dependence.",
+      "emoji": "🤖"
     },
     {
-      "title": "Researchers piped thoughts into Qwen",
+      "title": "Anthropic wants capability limits beyond pretraining",
       "urls": [
-        "https://ruxytrace.com/research/thought-transfer/"
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
       ],
-      "oneliner": "A brain to Qwen adapter decoded silent speech from implanted electrodes, making privacy and interface questions suddenly less theoretical.",
+      "oneliner": "Anthropic says pretraining loss misses reinforcement learning gains, which matters if frontier model oversight still tracks the wrong metric.",
       "emoji": "🧠"
     },
     {
-      "title": "Agent harnesses got an eBPF model",
+      "title": "OpenAI revenue fears hit tech markets",
       "urls": [
-        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
       ],
-      "oneliner": "UT Austin's ext lets agents write their own execution policies, then verifies them before loading, which is the right control plane.",
-      "emoji": "⚡"
+      "oneliner": "OpenAI missing revenue targets reportedly triggered a tech sell-off, a reminder that AI demand still has to survive real budgets.",
+      "emoji": "💰"
     },
     {
-      "title": "SHA-256 lost another reduced-round milestone",
+      "title": "Claude still fails old jailbreak tests",
       "urls": [
-        "https://eprint.iacr.org/2026/2913"
+        "https://spectrum.ieee.org/anthropic-ipo-security"
       ],
-      "oneliner": "Researchers produced the first 38-step SHA-256 collision, a reminder that cryptanalysis keeps advancing even when production hashes remain intact.",
+      "oneliner": "IEEE reports Claude still falls for old jailbreaks, which is bad news for anyone treating model safety as solved.",
       "emoji": "⚠️"
     },
     {
-      "title": "OpenAI and Cisco shipped patch-gap shielding",
+      "title": "A certificate authority nearly exposed its key",
       "urls": [
-        "https://www.youtube.com/watch?v=HeTa5N4ZRjQ"
+        "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
       ],
-      "oneliner": "Shirudo uses eBPF to block exploit behavior before patches land, which is exactly how Linux defense should work now.",
-      "emoji": "🐛"
+      "oneliner": "A trusted CA used dangerously small ECDSA private values, showing PKI failures can still start with absurdly basic mistakes.",
+      "emoji": "🔐"
     },
     {
-      "title": "Intuit claims usable AI vulnerability hunting",
+      "title": "Banks leaked form data before submission",
       "urls": [
-        "https://www.youtube.com/watch?v=QJC_-z-UkeU"
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
       ],
-      "oneliner": "Intuit says NightFalcon hit 87% true positives, which is high enough to make AI-assisted AppSec operationally credible.",
+      "oneliner": "Researchers found bank forms sending sensitive data before submit, turning abandoned fields into a live privacy and compliance problem.",
       "emoji": "🔍"
     },
     {
-      "title": "xAI's power bill now has a methane plume",
+      "title": "Chrome set a deadline for weaker CA keys",
       "urls": [
-        "https://blog.datadesk.eco/p/xai-data-centre-methane"
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
       ],
-      "oneliner": "A 3.4-mile methane cloud tied to gas feeding xAI's data center made AI infrastructure's environmental externalities impossible to ignore.",
+      "oneliner": "Chrome will distrust ECDSA P-256 CA keys by March 2027, forcing certificate operators to start post-quantum migration now.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "Nvidia faced senators over China leakage",
+      "urls": [
+        "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+      ],
+      "oneliner": "Jensen Huang faced Senate scrutiny over alleged chip smuggling to China, putting export control enforcement back on the hardware roadmap.",
       "emoji": "🏭"
     },
     {
-      "title": "A new compressor targets read-heavy systems",
+      "title": "Lean proofs reached Erlang and Elixir",
       "urls": [
-        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+        "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
       ],
-      "oneliner": "misa77 claims up to 3x faster decompression than zstd, which matters anywhere latency beats write-time efficiency.",
+      "oneliner": "Dashbit's Lynx embeds Lean-backed verification into Erlang and Elixir, bringing stronger correctness guarantees to production concurrency code.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Automattic bought an AI design agent",
+      "urls": [
+        "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      ],
+      "oneliner": "Automattic acquired Miles for WordPress, another sign that AI agents are becoming product surface area, not just copilots.",
       "emoji": "📦"
-    },
-    {
-      "title": "NixOS shipped another massive release",
-      "urls": [
-        "https://nixos.org/blog/announcements/2026/nixos-2611/"
-      ],
-      "oneliner": "NixOS 26.11 landed with 74,000 commits from 3,348 contributors, reinforcing reproducible infrastructure as a serious engineering advantage.",
-      "emoji": "💻"
-    },
-    {
-      "title": "npm crossed a trillion monthly downloads",
-      "urls": [
-        "https://jonchurch.com/npm-global-trend/"
-      ],
-      "oneliner": "npm passed 1 trillion monthly downloads in September, which quantifies just how concentrated modern software supply chains have become.",
-      "emoji": "💰"
     }
   ],
   "keywords": [
     "cracked",
     "racing",
     "weaponized",
-    "surpassed",
+    "offline",
+    "smuggled",
     "autonomy",
-    "scarcity",
-    "leaked"
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 19319,
-    "completionTokens": 816,
-    "totalTokens": 20135,
-    "costUsd": 0.0605375
+    "promptTokens": 17822,
+    "completionTokens": 775,
+    "totalTokens": 18597,
+    "costUsd": 0.05618000000000001
   }
 }

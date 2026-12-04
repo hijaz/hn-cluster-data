@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:11:37.953220+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 85,
+  "items": [
+    {
+      "title": "Rust document converter beats Pandoc",
+      "urls": [
+        "https://github.com/weavon/weavon"
+      ],
+      "oneliner": "Rust CLI converts docs up to 49.7x faster than Pandoc and generates PDFs without a TeX install."
+    },
+    {
+      "title": "Lean proofs for Elixir correctness",
+      "urls": [
+        "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+      ],
+      "oneliner": "This tool translates Erlang and Elixir laws into Lean proofs to verify real code beyond tests."
+    },
+    {
+      "title": "Threadless Rust OS uses actors",
+      "urls": [
+        "https://www.timdbg.com/posts/dbgos-actor-model/"
+      ],
+      "oneliner": "A from-scratch Rust OS shows how actor-based concurrency avoids shared-state bugs and enables hot-swappable modules."
+    },
+    {
+      "title": "Darling now runs Steam",
+      "urls": [
+        "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
+      ],
+      "oneliner": "This macOS compatibility layer now runs Steam and WebKit on Linux, with multithreaded performance improvements."
+    },
+    {
+      "title": "LLM-built C64 FPS source",
+      "urls": [
+        "https://github.com/needlestack/lest-c64"
+      ],
+      "oneliner": "Clone a playable Commodore 64 first-person game that pushes smooth full-resolution 3D in assembly."
+    },
+    {
+      "title": "Futhark targets browser GPUs",
+      "urls": [
+        "https://futhark-lang.org/blog/2026-12-04-webgpu.html"
+      ],
+      "oneliner": "Experimental WebGPU backend runs high-level Futhark array programs on browser GPUs through generated WebAssembly."
+    },
+    {
+      "title": "Offline medical model with weights",
+      "urls": [
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      ],
+      "oneliner": "Download an open health model that runs offline on phones for chart review, retrieval, and missing-data checks."
+    },
+    {
+      "title": "Open volumetric capture with Pi cameras",
+      "urls": [
+        "https://ritmps.github.io/chumps/"
+      ],
+      "oneliner": "Build a low-cost volumetric capture rig with Raspberry Pi cameras, Apriltag calibration, and export support."
+    },
+    {
+      "title": "Hacker News jobs trend explorer",
+      "urls": [
+        "https://hnjobs.mathieularose.com/"
+      ],
+      "oneliner": "Browse live Hacker News hiring trends to see which roles, skills, and keywords are actually rising."
+    },
+    {
+      "title": "Interactive Windows XP source explorer",
+      "urls": [
+        "https://lr0.org/blog/p/winxp/"
+      ],
+      "oneliner": "This interactive code reading project lets you inspect leaked Windows XP internals and hidden feature flags."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "local",
+    "open",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17647,
+    "completionTokens": 640,
+    "totalTokens": 18287,
+    "costUsd": 0.0537175
+  }
+}

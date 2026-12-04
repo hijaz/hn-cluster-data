@@ -1,94 +1,95 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T15:39:31.453709+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:11:37.953220+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 91,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "Fast decompressor for read-heavy workloads",
+      "title": "Rust document converter beats Pandoc",
       "urls": [
-        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+        "https://github.com/weavon/weavon"
       ],
-      "oneliner": "LZ compressor with up to 3x faster decompression than zstd and competitive ratios for write-once, read-many datasets."
+      "oneliner": "Rust CLI converts docs up to 49.7x faster than Pandoc and generates PDFs without a TeX install."
     },
     {
-      "title": "Rust WordPress runtime replacement",
+      "title": "Lean proofs for Elixir correctness",
       "urls": [
-        "https://github.com/hyscaler/HyScribe"
+        "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
       ],
-      "oneliner": "Serve an existing WordPress site from Rust without PHP by pointing at the same database and wp-content."
+      "oneliner": "This tool translates Erlang and Elixir laws into Lean proofs to verify real code beyond tests."
     },
     {
-      "title": "Monte Carlo board game balancer",
+      "title": "Threadless Rust OS uses actors",
       "urls": [
-        "https://github.com/someben/dungeon-bang"
+        "https://www.timdbg.com/posts/dbgos-actor-model/"
       ],
-      "oneliner": "Simulates 24,000 Dungeon! games to test house rules and push class win rates toward an even 25%."
+      "oneliner": "A from-scratch Rust OS shows how actor-based concurrency avoids shared-state bugs and enables hot-swappable modules."
     },
     {
-      "title": "Thought decoding adapter for Qwen",
+      "title": "Darling now runs Steam",
       "urls": [
-        "https://ruxytrace.com/research/thought-transfer/"
+        "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
       ],
-      "oneliner": "Research code and architecture for mapping implanted brain signals into Qwen prompts and silent speech transcriptions."
+      "oneliner": "This macOS compatibility layer now runs Steam and WebKit on Linux, with multithreaded performance improvements."
     },
     {
-      "title": "Out-of-order x86 CPU on FPGA",
+      "title": "LLM-built C64 FPS source",
       "urls": [
-        "https://nand2mario.github.io/posts/2026/z86/"
+        "https://github.com/needlestack/lest-c64"
       ],
-      "oneliner": "Deep implementation walkthrough for an open x86 core that runs DOS and Windows 95 on FPGA."
+      "oneliner": "Clone a playable Commodore 64 first-person game that pushes smooth full-resolution 3D in assembly."
     },
     {
-      "title": "Cranelift 128-bit atomics walkthrough",
+      "title": "Futhark targets browser GPUs",
       "urls": [
-        "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/"
+        "https://futhark-lang.org/blog/2026-12-04-webgpu.html"
       ],
-      "oneliner": "Detailed backend guide to adding AArch64 128-bit atomics in Cranelift, including CAS, RMW, and Rust patching hurdles."
+      "oneliner": "Experimental WebGPU backend runs high-level Futhark array programs on browser GPUs through generated WebAssembly."
     },
     {
-      "title": "Practical NixOS specialisations guide",
+      "title": "Offline medical model with weights",
       "urls": [
-        "https://nobe4.fr/posts/nixos-specialisations/"
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
       ],
-      "oneliner": "Hands-on NixOS tutorial for switching one machine between task-specific configurations without duplicating your base system."
+      "oneliner": "Download an open health model that runs offline on phones for chart review, retrieval, and missing-data checks."
     },
     {
-      "title": "Manual ZFS pool setup guide",
+      "title": "Open volumetric capture with Pi cameras",
       "urls": [
-        "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/"
+        "https://ritmps.github.io/chumps/"
       ],
-      "oneliner": "Step-by-step walkthrough for building a ZFS pool from mismatched drives when Proxmox cannot do it for you."
+      "oneliner": "Build a low-cost volumetric capture rig with Raspberry Pi cameras, Apriltag calibration, and export support."
     },
     {
-      "title": "Encrypted terminal sharing for collaboration",
+      "title": "Hacker News jobs trend explorer",
       "urls": [
-        "https://meejah.ca/blog/peer-programming"
+        "https://hnjobs.mathieularose.com/"
       ],
-      "oneliner": "End-to-end encrypted terminal sharing built on Magic Wormhole for lightweight remote coding sessions without full screen sharing."
+      "oneliner": "Browse live Hacker News hiring trends to see which roles, skills, and keywords are actually rising."
     },
     {
-      "title": "Floor plans compiled from code",
+      "title": "Interactive Windows XP source explorer",
       "urls": [
-        "https://playground.archlang.uk/"
+        "https://lr0.org/blog/p/winxp/"
       ],
-      "oneliner": "Code-first floor plan tool that compiles layouts to SVG, DXF, and PDF while surfacing dimensioning mistakes early."
+      "oneliner": "This interactive code reading project lets you inspect leaked Windows XP internals and hidden feature flags."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
     "offline",
-    "open",
     "local",
+    "open",
     "instant",
-    "replaced"
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 19144,
-    "completionTokens": 666,
-    "totalTokens": 19810,
-    "costUsd": 0.05785
+    "promptTokens": 17647,
+    "completionTokens": 640,
+    "totalTokens": 18287,
+    "costUsd": 0.0537175
   }
 }
