@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T20:39:05.182659+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 39,
+  "items": [
+    {
+      "title": "Mount MCP servers as files",
+      "urls": [
+        "https://github.com/openai/mcpfs"
+      ],
+      "oneliner": "Rust tool mounts MCP servers as a read-only filesystem so Unix tools can inspect prompts, resources, and outputs."
+    },
+    {
+      "title": "Post-quantum boot for microcontrollers",
+      "urls": [
+        "https://github.com/microtun/microtun-boot"
+      ],
+      "oneliner": "Rust bootloader adds post-quantum secure boot to ESP32 and Pico 2 with signed updates and downgrade protection."
+    },
+    {
+      "title": "Cheaper agent harness with fewer rules",
+      "urls": [
+        "https://microsoft.github.io/FreeHand/"
+      ],
+      "oneliner": "Open harness lets models choose workflows, scoring 5.1 points higher on average while cutting costs by 49%."
+    },
+    {
+      "title": "Alternative execution engine for Polars",
+      "urls": [
+        "https://ibexlang.org/polars.html"
+      ],
+      "oneliner": "Experimental C++ backend runs Polars query plans through Ibex, giving data engineers a new engine to benchmark."
+    },
+    {
+      "title": "Real-time open SPICE simulator",
+      "urls": [
+        "https://bspicesim.com/"
+      ],
+      "oneliner": "Free circuit simulator updates voltages, currents, and power while you draw, with desktop apps and a browser version."
+    },
+    {
+      "title": "GPU random numbers without state",
+      "urls": [
+        "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/"
+      ],
+      "oneliner": "Practical guide shows why counter-based RNGs beat stateful generators on GPUs, with demos relevant to PyTorch and JAX."
+    },
+    {
+      "title": "Test websites in forced colors",
+      "urls": [
+        "https://www.24a11y.com/2026/forced-colour-testing/"
+      ],
+      "oneliner": "Hands-on accessibility guide shows how to test forced-colors mode and catch contrast regressions before users do."
+    },
+    {
+      "title": "What breaks with PQC in SSH",
+      "urls": [
+        "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+      ],
+      "oneliner": "Detailed migration notes show the compatibility and performance issues you will hit enabling post-quantum Git and SSH."
+    },
+    {
+      "title": "Free book on verifiable RL",
+      "urls": [
+        "https://rlvrbook.com/"
+      ],
+      "oneliner": "Free ebook explains reinforcement learning from verifiable rewards with concrete task framing practitioners can apply today."
+    },
+    {
+      "title": "Animated cat password generator",
+      "urls": [
+        "https://www.catpassword.com"
+      ],
+      "oneliner": "Simple web generator creates strong customizable passwords with length and character controls, useful for quick secure defaults."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "instant",
+    "offline",
+    "open",
+    "embedded",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 9714,
+    "completionTokens": 649,
+    "totalTokens": 10363,
+    "costUsd": 0.03402
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T20:38:58.343595+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 39,
+  "items": [
+    {
+      "title": "AI labs warned that P-256 is weakening",
+      "urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+        "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "https://www.youtube.com/watch?v=XASgUFwKSMo",
+        "https://www.youtube.com/watch?v=hYZuc-i-7Js"
+      ],
+      "oneliner": "Anthropic and OpenAI say unreleased models exposed crypto weaknesses, making post-quantum migration an engineering priority now.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Microsoft showed looser agent harnesses can win",
+      "urls": [
+        "https://microsoft.github.io/FreeHand/"
+      ],
+      "oneliner": "Microsoft's FreeHand beat default agent harnesses by 5.1 points while cutting cost 49%, which challenges hardcoded orchestration.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Mistral launched a coding agent for monorepos",
+      "urls": [
+        "https://mistral.ai/products/vibe/"
+      ],
+      "oneliner": "Mistral Vibe targets large codebases, pushing coding agents from toy demos toward enterprise software that actually ships.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "OpenEMR exploits escalated after disclosure",
+      "urls": [
+        "https://www.vulncheck.com/blog/openemr-under-siege"
+      ],
+      "oneliner": "Attackers hit OpenEMR with 1,000-plus exploit attempts within weeks, reminding every AI-in-health team that patch latency is lethal.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Old Debian keys still haunt DKIM",
+      "urls": [
+        "https://dreamstation.systems/personal/dkimdebian.html"
+      ],
+      "oneliner": "Ninety-six top domains still use DKIM keys tied to Debian's 2008 OpenSSL bug, so ancient crypto debt remains exploitable.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "OpenSSH changed its default key algorithm",
+      "urls": [
+        "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+      ],
+      "oneliner": "OpenSSH switched default key generation from Ed25519 to ECDSA P-384, signaling how fast cryptography assumptions are shifting.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "OpenAI exposed MCP servers as filesystems",
+      "urls": [
+        "https://github.com/openai/mcpfs"
+      ],
+      "oneliner": "OpenAI's mcpfs mounts MCP servers as a read-only filesystem, making agent tools scriptable with ordinary Unix workflows.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Google tightened Android app gatekeeping",
+      "urls": [
+        "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+      ],
+      "oneliner": "Google Play Integrity increasingly blocks apps on alternative Android builds, which raises real distribution risk beyond model platforms.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "California required a human support option",
+      "urls": [
+        "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      ],
+      "oneliner": "California now requires businesses to offer human customer support, putting legal limits on chatbot-only service funnels.",
+      "emoji": "📊"
+    },
+    {
+      "title": "Attention became a six-figure launch expense",
+      "urls": [
+        "https://tornikeo.com/your-attention-costs-100k/"
+      ],
+      "oneliner": "Doomers AI reportedly charges $200,000 to orchestrate an X launch, which shows distribution is now a budget line.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "surpassed",
+    "unchecked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 9889,
+    "completionTokens": 799,
+    "totalTokens": 10688,
+    "costUsd": 0.036707500000000004
+  }
+}
