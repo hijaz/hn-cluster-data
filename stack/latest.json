@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T20:39:05.182659+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T20:56:11.472644+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 39,
+  "totalItemsConsidered": 88,
   "items": [
     {
-      "title": "Mount MCP servers as files",
+      "title": "SSH agent for Linux servers",
       "urls": [
-        "https://github.com/openai/mcpfs"
+        "https://opsh.dev/"
       ],
-      "oneliner": "Rust tool mounts MCP servers as a read-only filesystem so Unix tools can inspect prompts, resources, and outputs."
+      "oneliner": "Open source SSH assistant that plans and runs Linux server commands with approval gates across multiple hosts."
     },
     {
-      "title": "Post-quantum boot for microcontrollers",
+      "title": "Embedded Rust from first principles",
       "urls": [
-        "https://github.com/microtun/microtun-boot"
+        "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html"
       ],
-      "oneliner": "Rust bootloader adds post-quantum secure boot to ESP32 and Pico 2 with signed updates and downgrade protection."
+      "oneliner": "Hands-on tutorial that builds Rust firmware for ARMv6-M microcontrollers and explains targets, peripherals, and flashing."
     },
     {
-      "title": "Cheaper agent harness with fewer rules",
+      "title": "SIMD ASCII validation walkthrough",
       "urls": [
-        "https://microsoft.github.io/FreeHand/"
+        "https://modulovalue.com/blog/vectorizing-ascii-decoding/"
       ],
-      "oneliner": "Open harness lets models choose workflows, scoring 5.1 points higher on average while cutting costs by 49%."
+      "oneliner": "Deep optimization tutorial showing how SIMD boosts ASCII validation from 2.5 GB/s to 114 GB/s."
     },
     {
-      "title": "Alternative execution engine for Polars",
+      "title": "Laptop BF16 benchmark comparison",
       "urls": [
-        "https://ibexlang.org/polars.html"
+        "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
       ],
-      "oneliner": "Experimental C++ backend runs Polars query plans through Ibex, giving data engineers a new engine to benchmark."
+      "oneliner": "PyTorch benchmarks show Intel Xe3 hitting 17.30 TFLOPS BF16 versus Apple M2 at 1.25 TFLOPS."
     },
     {
-      "title": "Real-time open SPICE simulator",
+      "title": "How Forester got ten times faster",
       "urls": [
-        "https://bspicesim.com/"
+        "https://www.forester-notes.org/K9UX/"
       ],
-      "oneliner": "Free circuit simulator updates voltages, currents, and power while you draw, with desktop apps and a browser version."
+      "oneliner": "Practical OCaml performance writeup showing multicore rendering and caching cut builds from 15.6s to 1.4s."
     },
     {
-      "title": "GPU random numbers without state",
+      "title": "OpenSSH adds composite signatures",
       "urls": [
-        "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/"
+        "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
       ],
-      "oneliner": "Practical guide shows why counter-based RNGs beat stateful generators on GPUs, with demos relevant to PyTorch and JAX."
+      "oneliner": "Concrete OpenSSH commit adding opt-in ML-DSA87 plus ECDSA P-384 composite signatures for post-quantum experimentation."
     },
     {
-      "title": "Test websites in forced colors",
+      "title": "BIRD configs as Nix modules",
       "urls": [
-        "https://www.24a11y.com/2026/forced-colour-testing/"
+        "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302"
       ],
-      "oneliner": "Hands-on accessibility guide shows how to test forced-colors mode and catch contrast regressions before users do."
+      "oneliner": "Experimental GitHub-backed project turns BIRD lexer and parser specs into typed NixOS configuration modules."
     },
     {
-      "title": "What breaks with PQC in SSH",
+      "title": "Colmena update for NixOS deployments",
       "urls": [
-        "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+        "https://discourse.nixos.org/t/colmena-0-6-0-released/81681"
       ],
-      "oneliner": "Detailed migration notes show the compatibility and performance issues you will hit enabling post-quantum Git and SSH."
+      "oneliner": "Installable NixOS deployment tool update with backward-compatible fixes, improved commands, and cleaner progress reporting."
     },
     {
-      "title": "Free book on verifiable RL",
+      "title": "Elliptic curve break-time explorer",
       "urls": [
-        "https://rlvrbook.com/"
+        "https://ecdlp.live/"
       ],
-      "oneliner": "Free ebook explains reinforcement learning from verifiable rewards with concrete task framing practitioners can apply today."
+      "oneliner": "Interactive cryptography benchmark site estimates attack cost across legacy and production elliptic curves."
     },
     {
-      "title": "Animated cat password generator",
+      "title": "Gleam snapshot testing tutorial",
       "urls": [
-        "https://www.catpassword.com"
+        "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW"
       ],
-      "oneliner": "Simple web generator creates strong customizable passwords with length and character controls, useful for quick secure defaults."
+      "oneliner": "Video walkthrough shows how snapshot tests in Gleam reduce UI test boilerplate and speed change review."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
-    "instant",
     "offline",
+    "local",
     "open",
-    "embedded",
+    "instant",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 9714,
-    "completionTokens": 649,
-    "totalTokens": 10363,
-    "costUsd": 0.03402
+    "promptTokens": 18472,
+    "completionTokens": 655,
+    "totalTokens": 19127,
+    "costUsd": 0.056005
   }
 }

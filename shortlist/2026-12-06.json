@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T20:56:04.720253+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 88,
+  "items": [
+    {
+      "title": "Microsoft shipped a much faster speech model",
+      "urls": [
+        "https://microsoft.ai/news/mai-transcribe-2-5/"
+      ],
+      "oneliner": "MAI Transcribe 2.5 processes one hour in under six seconds. Speech UX is becoming infrastructure, not a bottleneck.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Gemini can change instructions mid-chat",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      ],
+      "oneliner": "Google now lets Gemini update system instructions mid-conversation without losing prompt cache. Agent orchestration just got cheaper.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "A 22 MB vision model shipped",
+      "urls": [
+        "https://cactuscompute.com/blog/mirage"
+      ],
+      "oneliner": "Mirage packs OCR, detection, segmentation, and scene reasoning into 22 MB. On-device multimodal apps just got more realistic.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Local models crossed the practical threshold",
+      "urls": [
+        "https://www.potluria.com/blog/local-models-are-good-enough-now"
+      ],
+      "oneliner": "Qwen-class local models now run well on 24 GB GPUs. Privacy-first inference is no longer a hobbyist compromise.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Ethereum warned a core curve is broken",
+      "urls": [
+        "https://web3isgoinggreat.com/single/ethereum-foundation-bn254-warning",
+        "https://ecdlp.live/"
+      ],
+      "oneliner": "The Ethereum Foundation says BN254 should be treated as cooked. Immutable zk systems now have a very expensive problem.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "A used router shipped with a backdoor",
+      "urls": [
+        "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+      ],
+      "oneliner": "A second-hand 5G router arrived with a Tailscale backdoor and root shell. Supply-chain hygiene now includes resale gear.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Project Gutenberg stayed offline after vandalism",
+      "urls": [
+        "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+      ],
+      "oneliner": "Project Gutenberg remained down for weeks after page tampering via old credentials. Legacy access paths keep becoming outage risks.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Intel confirmed an unfixable threading flaw",
+      "urls": [
+        "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+        "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+      ],
+      "oneliner": "Intel documented a Hyper-Threading erratum across multiple CPU generations with no fix. Performance assumptions just got shakier.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Post-quantum signatures moved into developer tools",
+      "urls": [
+        "https://00f.net/2026/12/04/minisign2/",
+        "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+      ],
+      "oneliner": "Minisign 2 shipped while OpenSSH added composite ML-DSA support. Post-quantum migration is finally leaving the whitepaper stage.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Fortnite finally reached Linux in beta",
+      "urls": [
+        "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta"
+      ],
+      "oneliner": "Epic brought Fortnite to Linux with EAC v2 and no kernel driver. Anti-cheat compatibility is becoming a platform decision.",
+      "emoji": "🛠️"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "leaked",
+    "autonomy",
+    "scarcity",
+    "cracked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 18647,
+    "completionTokens": 792,
+    "totalTokens": 19439,
+    "costUsd": 0.0584975
+  }
+}
