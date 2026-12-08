@@ -1,105 +1,107 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:19:29.453260+00:00",
+  "generated_at": "2026-12-08T23:53:35.446126+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 81,
+  "totalItemsConsidered": 131,
   "items": [
     {
-      "title": "Cohere shipped open-weight speech models",
+      "title": "GitHub shipped a cheaper top coding agent",
       "urls": [
-        "https://cohere.com/blog/transcribe-2"
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
       ],
-      "oneliner": "Cohere's 450M-parameter Transcribe 2 Nano makes serious ASR deployable on edge, not just in someone else's cloud.",
+      "oneliner": "GitHub says Copilot Fusion ranks first on coding agents at one-third the cost. Model routing is now product strategy.",
       "emoji": "🤖"
     },
     {
-      "title": "DeepMind translated papers into Lean code",
+      "title": "Cohere released open speech models",
       "urls": [
-        "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code"
+        "https://cohere.com/blog/transcribe-2",
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
       ],
-      "oneliner": "DeepMind converted 27,939 math and CS papers into Lean, pushing formal verification closer to searchable infrastructure.",
+      "oneliner": "Cohere's Apache-licensed Transcribe 2 and 450M-parameter Nano push strong ASR onto edge devices and private stacks.",
       "emoji": "🧠"
     },
     {
-      "title": "A researcher found Google RCE",
+      "title": "Google sharpened AI image editing",
       "urls": [
-        "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://www.youtube.com/watch?v=sPbQqihePKU"
       ],
-      "oneliner": "A Django template injection on www.google.com reached remote code execution, reminding teams that form handlers are production attack surface.",
+      "oneliner": "Google's Nano Banana 3 adds object-level edits, layer decomposition, and transparent backgrounds. Creative tooling keeps eating Photoshop workflows.",
       "emoji": "⚡"
     },
     {
-      "title": "Zoom's custom codec had zero-day RCE",
-      "urls": [
-        "https://mrbruh.com/zoom/"
-      ],
-      "oneliner": "A zero-day in Zoom's proprietary video codec shows why custom media stacks deserve the same scrutiny as browsers.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "TeamViewer patched a critical exploit chain",
+      "title": "TeamViewer patched a critical RCE chain",
       "urls": [
         "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
       ],
-      "oneliner": "TeamViewer disclosed a CVSS 10.0 client-side RCE chain and added server-side restrictions before every endpoint was patched.",
-      "emoji": "🔐"
+      "oneliner": "TeamViewer fixed a CVSS 10.0 client vulnerability chain and added server-side restrictions. Update lag is now the real risk.",
+      "emoji": "⚠️"
     },
     {
-      "title": "Linux exposed a long-lived port hijack flaw",
+      "title": "Linux exposed a long-lived TCP hijack flaw",
       "urls": [
         "https://agus.red/writeups/tcp-port-hijack/",
         "https://www.openwall.com/lists/oss-security/2026/12/07/3"
       ],
-      "oneliner": "Linux kernels since 4.11 let unprivileged users hijack TCP ports, a nasty reminder that performance shortcuts can age badly.",
+      "oneliner": "A Linux bug present since 4.11 lets unprivileged users hijack bound TCP ports. Performance shortcuts just became incident reports.",
       "emoji": "🐛"
     },
     {
-      "title": "Linux also had an IPv6 firewall bypass",
+      "title": "Linux also carried a 21-year firewall bypass",
       "urls": [
         "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
       ],
-      "oneliner": "A 21-year-old Linux IPv6 conntrack bug can bypass iptables and nftables, so patching kernels just became more urgent.",
-      "emoji": "🔍"
+      "oneliner": "A 21-year-old Linux IPv6 conntrack flaw can bypass stateful firewalls with crafted packets. Legacy defaults are security debt.",
+      "emoji": "🔐"
     },
     {
-      "title": "Lawmakers are probing ID verification firms",
+      "title": "HashiCorp disclosed CI system intrusion",
+      "urls": [
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+      ],
+      "oneliner": "HashiCorp found unauthorized activity in CI but says signing keys and released binaries were untouched. Supply chain trust survived this round.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Lawmakers targeted ID verification vendors",
       "urls": [
         "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
       ],
-      "oneliner": "After 153 million driver's licenses were exposed, lawmakers are finally asking whether KYC vendors deserve less trust than banks.",
+      "oneliner": "After 153 million driver's licenses were exposed, US lawmakers are probing ID verification firms. KYC infrastructure is now a liability.",
       "emoji": "📊"
     },
     {
-      "title": "AI code output is outrunning review",
+      "title": "Agents overtook humans in token demand",
       "urls": [
-        "https://www.sonarsource.com/sem/the-state-of-code/developer-survey-report/"
+        "https://openrouter.ai/state-of-ai/2026"
       ],
-      "oneliner": "SonarSource says 76% of developers generate AI-assisted code faster than they can verify it, shifting bottlenecks into review.",
-      "emoji": "🛠️"
+      "oneliner": "OpenRouter processed 5.4 trillion tokens in one week, with agents dominating usage. Token efficiency is now an infrastructure constraint.",
+      "emoji": "💻"
     },
     {
-      "title": "SQLite crossed into machine-written releases",
+      "title": "OpenAI and Microsoft backed portable context",
       "urls": [
-        "https://hackernoon.com/the-last-human-release-of-sqlite"
+        "https://interoperable-context.org/letter"
       ],
-      "oneliner": "SQLite says version 3.54.1 was its last fully human-written release, marking a quiet but historic tooling inflection point.",
-      "emoji": "💻"
+      "oneliner": "OpenAI and Microsoft want user context portable across agents, excluding chat history. Interoperability is becoming the next platform moat.",
+      "emoji": "🌐"
     }
   ],
   "keywords": [
-    "weaponized",
-    "surpassed",
-    "patched",
+    "cracked",
+    "surveillance",
     "autonomy",
-    "scarcity",
-    "leaked",
-    "consolidation"
+    "patched",
+    "cheapening",
+    "consolidation",
+    "weaponized"
   ],
   "tokenUsage": {
-    "promptTokens": 17459,
-    "completionTokens": 789,
-    "totalTokens": 18248,
-    "costUsd": 0.0554825
+    "promptTokens": 27168,
+    "completionTokens": 799,
+    "totalTokens": 27967,
+    "costUsd": 0.079905
   }
 }

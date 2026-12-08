@@ -1,79 +1,81 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:19:38.876112+00:00",
+  "generated_at": "2026-12-08T23:53:43.461064+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 81,
+  "totalItemsConsidered": 131,
   "items": [
     {
-      "title": "Run Linux containers without VMs",
+      "title": "Run Linux containers without root",
       "urls": [
         "https://github.com/gfire-sigs/gvx"
       ],
-      "oneliner": "gVisor-based CLI runs unprivileged Linux containers on macOS, Windows, and Android without Docker Desktop, kernel drivers, or daemons."
+      "oneliner": "gVisor-based CLI runs unprivileged Linux containers on macOS, Windows, and Android without Docker Desktop, WSL2, or kernel drivers."
     },
     {
-      "title": "Open-weight speech recognition models",
+      "title": "Open speech recognition weights",
       "urls": [
-        "https://cohere.com/blog/transcribe-2"
+        "https://cohere.com/blog/transcribe-2",
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
       ],
-      "oneliner": "Apache 2.0 ASR weights with timestamps and language detection give you production-ready transcription for edge or server deployment."
-    },
-    {
-      "title": "Manage Xbox Partner Center from CLI",
-      "urls": [
-        "https://github.com/xbox/cli/blob/main/docs/README.md"
-      ],
-      "oneliner": "Official CLI lets game teams script Partner Center auth, playtests, builds, achievements, and PlayFab workflows from terminals."
+      "oneliner": "Apache-licensed ASR models ship timestamps and language detection, with a 450M Nano variant for mobile and edge deployment."
     },
     {
       "title": "Build your own TLA+ checker",
       "urls": [
         "https://ahelwer.ca/post/2026-12-06-tla-tutorial/"
       ],
-      "oneliner": "Hands-on tutorial walks through lexing, parsing, and model checking so you can build a minimal TLA+ toolchain."
-    },
-    {
-      "title": "Build off-grid LoRa telemetry",
-      "urls": [
-        "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
-      ],
-      "oneliner": "Practical ESP32 and EBYTE walkthrough shows how to send hut telemetry over 3 km without internet."
+      "oneliner": "Hands-on tutorial walks through lexing, parsing, and model checking to build a minimal TLA+ tool from scratch."
     },
     {
       "title": "Fix Tokio allocator contention",
       "urls": [
         "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
       ],
-      "oneliner": "Rust benchmark writeup shows swapping glibc for jemalloc can sharply cut Tokio serialization and deserialization latency."
+      "oneliner": "Practical Rust benchmark shows swapping glibc for jemalloc cuts Tokio serialization and deserialization time under allocator contention."
     },
     {
-      "title": "Use modern cryptography benchmarks",
+      "title": "LoRa monitoring for off-grid sites",
       "urls": [
-        "https://kerkour.com/rust-fast-cryptography"
+        "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
       ],
-      "oneliner": "Concrete crypto benchmarks compare BLAKE3 and AEGIS against older choices, helping teams justify safer Rust implementations."
+      "oneliner": "ESP32 and EBYTE walkthrough shows how to send hut telemetry 3 km over LoRa without internet or mains power."
     },
     {
-      "title": "Steal this technical book stack",
+      "title": "Custom firmware for FiiO player",
       "urls": [
-        "https://refactoringenglish.com/blog/tech-stack-first-book/"
+        "https://github.com/olegantonyan/discfw"
       ],
-      "oneliner": "Detailed publishing stack explains a custom Markdown-to-Asciidoctor compiler, feedback tooling, and multi-format output pipeline."
+      "oneliner": "Open firmware adds gapless playback, EQ presets, library browsing, and better battery life to the FiiO Snowsky Disc."
     },
     {
-      "title": "Prove math with TypeScript types",
+      "title": "Manage Xbox games from CLI",
+      "urls": [
+        "https://github.com/xbox/cli/blob/main/docs/README.md"
+      ],
+      "oneliner": "Technical preview CLI lets developers script Partner Center auth, playtests, builds, achievements, and PlayFab-linked game configuration."
+    },
+    {
+      "title": "TypeScript theorem prover experiment",
       "urls": [
         "https://github.com/FrickHazard/typescript-riemann-hypothesis"
       ],
-      "oneliner": "Wild GitHub repo turns TypeScript's type system into a theorem prover and includes tooling to import Lean proofs."
+      "oneliner": "Wild repo uses TypeScript types as a proof kernel and includes tooling to convert Lean proofs into TypeScript."
     },
     {
-      "title": "Abuse Haskell threads for sorting",
+      "title": "Google RCE bug writeup",
       "urls": [
-        "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html"
+        "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
       ],
-      "oneliner": "Ridiculous but runnable Haskell experiment uses millions of threads and async exceptions to solve an Advent of Code task."
+      "oneliner": "Detailed exploit walkthrough shows how Django template injection on Formbox escalated into remote code execution on google.com."
+    },
+    {
+      "title": "Linux TCP port hijack advisory",
+      "urls": [
+        "https://agus.red/writeups/tcp-port-hijack/",
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      ],
+      "oneliner": "Clear kernel writeup explains how unprivileged users can hijack bound TCP ports and which patched versions close it."
     }
   ],
   "keywords": [
@@ -81,14 +83,14 @@
     "blazing",
     "offline",
     "open",
-    "patched",
-    "benchmarked",
-    "unlocked"
+    "instant",
+    "embedded",
+    "replaced"
   ],
   "tokenUsage": {
-    "promptTokens": 17284,
-    "completionTokens": 666,
-    "totalTokens": 17950,
-    "costUsd": 0.0532
+    "promptTokens": 26993,
+    "completionTokens": 675,
+    "totalTokens": 27668,
+    "costUsd": 0.0776075
   }
 }
