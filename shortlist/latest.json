@@ -1,107 +1,105 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T20:56:04.720253+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:19:29.453260+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 88,
+  "totalItemsConsidered": 81,
   "items": [
     {
-      "title": "Microsoft shipped a much faster speech model",
+      "title": "Cohere shipped open-weight speech models",
       "urls": [
-        "https://microsoft.ai/news/mai-transcribe-2-5/"
+        "https://cohere.com/blog/transcribe-2"
       ],
-      "oneliner": "MAI Transcribe 2.5 processes one hour in under six seconds. Speech UX is becoming infrastructure, not a bottleneck.",
+      "oneliner": "Cohere's 450M-parameter Transcribe 2 Nano makes serious ASR deployable on edge, not just in someone else's cloud.",
       "emoji": "🤖"
     },
     {
-      "title": "Gemini can change instructions mid-chat",
+      "title": "DeepMind translated papers into Lean code",
       "urls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code"
       ],
-      "oneliner": "Google now lets Gemini update system instructions mid-conversation without losing prompt cache. Agent orchestration just got cheaper.",
+      "oneliner": "DeepMind converted 27,939 math and CS papers into Lean, pushing formal verification closer to searchable infrastructure.",
       "emoji": "🧠"
     },
     {
-      "title": "A 22 MB vision model shipped",
+      "title": "A researcher found Google RCE",
       "urls": [
-        "https://cactuscompute.com/blog/mirage"
+        "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
       ],
-      "oneliner": "Mirage packs OCR, detection, segmentation, and scene reasoning into 22 MB. On-device multimodal apps just got more realistic.",
+      "oneliner": "A Django template injection on www.google.com reached remote code execution, reminding teams that form handlers are production attack surface.",
       "emoji": "⚡"
     },
     {
-      "title": "Local models crossed the practical threshold",
+      "title": "Zoom's custom codec had zero-day RCE",
       "urls": [
-        "https://www.potluria.com/blog/local-models-are-good-enough-now"
+        "https://mrbruh.com/zoom/"
       ],
-      "oneliner": "Qwen-class local models now run well on 24 GB GPUs. Privacy-first inference is no longer a hobbyist compromise.",
-      "emoji": "💻"
-    },
-    {
-      "title": "Ethereum warned a core curve is broken",
-      "urls": [
-        "https://web3isgoinggreat.com/single/ethereum-foundation-bn254-warning",
-        "https://ecdlp.live/"
-      ],
-      "oneliner": "The Ethereum Foundation says BN254 should be treated as cooked. Immutable zk systems now have a very expensive problem.",
+      "oneliner": "A zero-day in Zoom's proprietary video codec shows why custom media stacks deserve the same scrutiny as browsers.",
       "emoji": "⚠️"
     },
     {
-      "title": "A used router shipped with a backdoor",
+      "title": "TeamViewer patched a critical exploit chain",
       "urls": [
-        "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
       ],
-      "oneliner": "A second-hand 5G router arrived with a Tailscale backdoor and root shell. Supply-chain hygiene now includes resale gear.",
+      "oneliner": "TeamViewer disclosed a CVSS 10.0 client-side RCE chain and added server-side restrictions before every endpoint was patched.",
       "emoji": "🔐"
     },
     {
-      "title": "Project Gutenberg stayed offline after vandalism",
+      "title": "Linux exposed a long-lived port hijack flaw",
       "urls": [
-        "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+        "https://agus.red/writeups/tcp-port-hijack/",
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
       ],
-      "oneliner": "Project Gutenberg remained down for weeks after page tampering via old credentials. Legacy access paths keep becoming outage risks.",
+      "oneliner": "Linux kernels since 4.11 let unprivileged users hijack TCP ports, a nasty reminder that performance shortcuts can age badly.",
       "emoji": "🐛"
     },
     {
-      "title": "Intel confirmed an unfixable threading flaw",
+      "title": "Linux also had an IPv6 firewall bypass",
       "urls": [
-        "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-        "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
       ],
-      "oneliner": "Intel documented a Hyper-Threading erratum across multiple CPU generations with no fix. Performance assumptions just got shakier.",
-      "emoji": "🏭"
+      "oneliner": "A 21-year-old Linux IPv6 conntrack bug can bypass iptables and nftables, so patching kernels just became more urgent.",
+      "emoji": "🔍"
     },
     {
-      "title": "Post-quantum signatures moved into developer tools",
+      "title": "Lawmakers are probing ID verification firms",
       "urls": [
-        "https://00f.net/2026/12/04/minisign2/",
-        "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+        "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
       ],
-      "oneliner": "Minisign 2 shipped while OpenSSH added composite ML-DSA support. Post-quantum migration is finally leaving the whitepaper stage.",
-      "emoji": "📦"
+      "oneliner": "After 153 million driver's licenses were exposed, lawmakers are finally asking whether KYC vendors deserve less trust than banks.",
+      "emoji": "📊"
     },
     {
-      "title": "Fortnite finally reached Linux in beta",
+      "title": "AI code output is outrunning review",
       "urls": [
-        "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta"
+        "https://www.sonarsource.com/sem/the-state-of-code/developer-survey-report/"
       ],
-      "oneliner": "Epic brought Fortnite to Linux with EAC v2 and no kernel driver. Anti-cheat compatibility is becoming a platform decision.",
+      "oneliner": "SonarSource says 76% of developers generate AI-assisted code faster than they can verify it, shifting bottlenecks into review.",
       "emoji": "🛠️"
+    },
+    {
+      "title": "SQLite crossed into machine-written releases",
+      "urls": [
+        "https://hackernoon.com/the-last-human-release-of-sqlite"
+      ],
+      "oneliner": "SQLite says version 3.54.1 was its last fully human-written release, marking a quiet but historic tooling inflection point.",
+      "emoji": "💻"
     }
   ],
   "keywords": [
     "weaponized",
     "surpassed",
-    "leaked",
+    "patched",
     "autonomy",
     "scarcity",
-    "cracked",
+    "leaked",
     "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 18647,
-    "completionTokens": 792,
-    "totalTokens": 19439,
-    "costUsd": 0.0584975
+    "promptTokens": 17459,
+    "completionTokens": 789,
+    "totalTokens": 18248,
+    "costUsd": 0.0554825
   }
 }

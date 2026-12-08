@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:19:29.453260+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 81,
+  "items": [
+    {
+      "title": "Cohere shipped open-weight speech models",
+      "urls": [
+        "https://cohere.com/blog/transcribe-2"
+      ],
+      "oneliner": "Cohere's 450M-parameter Transcribe 2 Nano makes serious ASR deployable on edge, not just in someone else's cloud.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "DeepMind translated papers into Lean code",
+      "urls": [
+        "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code"
+      ],
+      "oneliner": "DeepMind converted 27,939 math and CS papers into Lean, pushing formal verification closer to searchable infrastructure.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "A researcher found Google RCE",
+      "urls": [
+        "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+      ],
+      "oneliner": "A Django template injection on www.google.com reached remote code execution, reminding teams that form handlers are production attack surface.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Zoom's custom codec had zero-day RCE",
+      "urls": [
+        "https://mrbruh.com/zoom/"
+      ],
+      "oneliner": "A zero-day in Zoom's proprietary video codec shows why custom media stacks deserve the same scrutiny as browsers.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "TeamViewer patched a critical exploit chain",
+      "urls": [
+        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      ],
+      "oneliner": "TeamViewer disclosed a CVSS 10.0 client-side RCE chain and added server-side restrictions before every endpoint was patched.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Linux exposed a long-lived port hijack flaw",
+      "urls": [
+        "https://agus.red/writeups/tcp-port-hijack/",
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      ],
+      "oneliner": "Linux kernels since 4.11 let unprivileged users hijack TCP ports, a nasty reminder that performance shortcuts can age badly.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Linux also had an IPv6 firewall bypass",
+      "urls": [
+        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+      ],
+      "oneliner": "A 21-year-old Linux IPv6 conntrack bug can bypass iptables and nftables, so patching kernels just became more urgent.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Lawmakers are probing ID verification firms",
+      "urls": [
+        "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+      ],
+      "oneliner": "After 153 million driver's licenses were exposed, lawmakers are finally asking whether KYC vendors deserve less trust than banks.",
+      "emoji": "📊"
+    },
+    {
+      "title": "AI code output is outrunning review",
+      "urls": [
+        "https://www.sonarsource.com/sem/the-state-of-code/developer-survey-report/"
+      ],
+      "oneliner": "SonarSource says 76% of developers generate AI-assisted code faster than they can verify it, shifting bottlenecks into review.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "SQLite crossed into machine-written releases",
+      "urls": [
+        "https://hackernoon.com/the-last-human-release-of-sqlite"
+      ],
+      "oneliner": "SQLite says version 3.54.1 was its last fully human-written release, marking a quiet but historic tooling inflection point.",
+      "emoji": "💻"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "patched",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17459,
+    "completionTokens": 789,
+    "totalTokens": 18248,
+    "costUsd": 0.0554825
+  }
+}

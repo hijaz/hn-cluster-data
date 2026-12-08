@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T20:56:11.472644+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:19:38.876112+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 88,
+  "totalItemsConsidered": 81,
   "items": [
     {
-      "title": "SSH agent for Linux servers",
+      "title": "Run Linux containers without VMs",
       "urls": [
-        "https://opsh.dev/"
+        "https://github.com/gfire-sigs/gvx"
       ],
-      "oneliner": "Open source SSH assistant that plans and runs Linux server commands with approval gates across multiple hosts."
+      "oneliner": "gVisor-based CLI runs unprivileged Linux containers on macOS, Windows, and Android without Docker Desktop, kernel drivers, or daemons."
     },
     {
-      "title": "Embedded Rust from first principles",
+      "title": "Open-weight speech recognition models",
       "urls": [
-        "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html"
+        "https://cohere.com/blog/transcribe-2"
       ],
-      "oneliner": "Hands-on tutorial that builds Rust firmware for ARMv6-M microcontrollers and explains targets, peripherals, and flashing."
+      "oneliner": "Apache 2.0 ASR weights with timestamps and language detection give you production-ready transcription for edge or server deployment."
     },
     {
-      "title": "SIMD ASCII validation walkthrough",
+      "title": "Manage Xbox Partner Center from CLI",
       "urls": [
-        "https://modulovalue.com/blog/vectorizing-ascii-decoding/"
+        "https://github.com/xbox/cli/blob/main/docs/README.md"
       ],
-      "oneliner": "Deep optimization tutorial showing how SIMD boosts ASCII validation from 2.5 GB/s to 114 GB/s."
+      "oneliner": "Official CLI lets game teams script Partner Center auth, playtests, builds, achievements, and PlayFab workflows from terminals."
     },
     {
-      "title": "Laptop BF16 benchmark comparison",
+      "title": "Build your own TLA+ checker",
       "urls": [
-        "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+        "https://ahelwer.ca/post/2026-12-06-tla-tutorial/"
       ],
-      "oneliner": "PyTorch benchmarks show Intel Xe3 hitting 17.30 TFLOPS BF16 versus Apple M2 at 1.25 TFLOPS."
+      "oneliner": "Hands-on tutorial walks through lexing, parsing, and model checking so you can build a minimal TLA+ toolchain."
     },
     {
-      "title": "How Forester got ten times faster",
+      "title": "Build off-grid LoRa telemetry",
       "urls": [
-        "https://www.forester-notes.org/K9UX/"
+        "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
       ],
-      "oneliner": "Practical OCaml performance writeup showing multicore rendering and caching cut builds from 15.6s to 1.4s."
+      "oneliner": "Practical ESP32 and EBYTE walkthrough shows how to send hut telemetry over 3 km without internet."
     },
     {
-      "title": "OpenSSH adds composite signatures",
+      "title": "Fix Tokio allocator contention",
       "urls": [
-        "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+        "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
       ],
-      "oneliner": "Concrete OpenSSH commit adding opt-in ML-DSA87 plus ECDSA P-384 composite signatures for post-quantum experimentation."
+      "oneliner": "Rust benchmark writeup shows swapping glibc for jemalloc can sharply cut Tokio serialization and deserialization latency."
     },
     {
-      "title": "BIRD configs as Nix modules",
+      "title": "Use modern cryptography benchmarks",
       "urls": [
-        "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302"
+        "https://kerkour.com/rust-fast-cryptography"
       ],
-      "oneliner": "Experimental GitHub-backed project turns BIRD lexer and parser specs into typed NixOS configuration modules."
+      "oneliner": "Concrete crypto benchmarks compare BLAKE3 and AEGIS against older choices, helping teams justify safer Rust implementations."
     },
     {
-      "title": "Colmena update for NixOS deployments",
+      "title": "Steal this technical book stack",
       "urls": [
-        "https://discourse.nixos.org/t/colmena-0-6-0-released/81681"
+        "https://refactoringenglish.com/blog/tech-stack-first-book/"
       ],
-      "oneliner": "Installable NixOS deployment tool update with backward-compatible fixes, improved commands, and cleaner progress reporting."
+      "oneliner": "Detailed publishing stack explains a custom Markdown-to-Asciidoctor compiler, feedback tooling, and multi-format output pipeline."
     },
     {
-      "title": "Elliptic curve break-time explorer",
+      "title": "Prove math with TypeScript types",
       "urls": [
-        "https://ecdlp.live/"
+        "https://github.com/FrickHazard/typescript-riemann-hypothesis"
       ],
-      "oneliner": "Interactive cryptography benchmark site estimates attack cost across legacy and production elliptic curves."
+      "oneliner": "Wild GitHub repo turns TypeScript's type system into a theorem prover and includes tooling to import Lean proofs."
     },
     {
-      "title": "Gleam snapshot testing tutorial",
+      "title": "Abuse Haskell threads for sorting",
       "urls": [
-        "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW"
+        "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html"
       ],
-      "oneliner": "Video walkthrough shows how snapshot tests in Gleam reduce UI test boilerplate and speed change review."
+      "oneliner": "Ridiculous but runnable Haskell experiment uses millions of threads and async exceptions to solve an Advent of Code task."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
     "offline",
-    "local",
     "open",
-    "instant",
+    "patched",
+    "benchmarked",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 18472,
-    "completionTokens": 655,
-    "totalTokens": 19127,
-    "costUsd": 0.056005
+    "promptTokens": 17284,
+    "completionTokens": 666,
+    "totalTokens": 17950,
+    "costUsd": 0.0532
   }
 }
