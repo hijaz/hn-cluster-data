@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:22:02.778763+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 102,
+  "items": [
+    {
+      "title": "Theta trains on model weights directly",
+      "urls": [
+        "https://weightspacelabs.ai/theta/"
+      ],
+      "oneliner": "Theta trained on 50,000 networks turns weights into a latent space, hinting model editing may become cheaper than retraining.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Open models are closing cyber gaps",
+      "urls": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      ],
+      "oneliner": "AISI says open-weight cyber models now trail closed models by just 4 to 7 months, shrinking any safety moat.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Anthropic launched an artifacts app store",
+      "urls": [
+        "https://claude.com/resources/articles/explore-artifacts"
+      ],
+      "oneliner": "Anthropic turned Claude artifacts into an internal app store, pushing AI from chat toy to reusable workplace software.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": ".NET and IIS face active RCE risk",
+      "urls": [
+        "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+        "https://www.slcyber.io/research/nemesiis-writeup",
+        "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html",
+        "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "https://x.com/OpenAI/status/2130429982266843333"
+      ],
+      "oneliner": "Unauthenticated RCE in ASP.NET and IIS is already exploited, so Windows server teams should patch before attackers automate it.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Cisco email gateways need emergency patching",
+      "urls": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      ],
+      "oneliner": "Cisco disclosed an unauthenticated root RCE in Secure Email Gateway with no workaround, making patch windows your only defense.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Fortinet confirmed active auth bypass attacks",
+      "urls": [
+        "https://www.fortiguard.com/psirt/FG-IR-26-290"
+      ],
+      "oneliner": "FortiManager and FortiAnalyzer have a CVSS 9.6 auth bypass under active exploitation, so exposed admin surfaces are liabilities.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "HashiCorp reported HCP Terraform intrusion",
+      "urls": [
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      ],
+      "oneliner": "HashiCorp says attackers accessed HCP Terraform, another reminder that your control plane is part of your threat model.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Backblaze leaked file names to LinkedIn",
+      "urls": [
+        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+      ],
+      "oneliner": "A tracking pixel sent Backblaze B2 file names to LinkedIn, proving analytics code still breaks trust in developer tools.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "xAI data centers face pollution scrutiny",
+      "urls": [
+        "https://512pixels.net/2026/12/satellite-imagery-xai-memphis-pollution/"
+      ],
+      "oneliner": "Satellite data tied xAI's Memphis site to rising NO2, putting AI infrastructure's externalities back on the product roadmap.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "AI resource costs are now explicit",
+      "urls": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share"
+      ],
+      "oneliner": "OpenAI quantified AI water and electricity use as data centers sprawl, making compute economics impossible to hand-wave away.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "patched",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 21327,
+    "completionTokens": 789,
+    "totalTokens": 22116,
+    "costUsd": 0.0651525
+  }
+}

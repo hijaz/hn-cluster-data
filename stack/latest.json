@@ -1,81 +1,79 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T23:53:43.461064+00:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:22:10.641866+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 131,
+  "totalItemsConsidered": 102,
   "items": [
     {
-      "title": "Run Linux containers without root",
+      "title": "Neovim adds multicursor and Remote SSH",
       "urls": [
-        "https://github.com/gfire-sigs/gvx"
+        "https://neovim.io/news/release-0.13/"
       ],
-      "oneliner": "gVisor-based CLI runs unprivileged Linux containers on macOS, Windows, and Android without Docker Desktop, WSL2, or kernel drivers."
+      "oneliner": "Neovim 0.13 adds built-in multicursor, Remote SSH connections, and vim.async for structured concurrency in daily editing workflows."
     },
     {
-      "title": "Open speech recognition weights",
+      "title": "Swift builds native apps everywhere",
       "urls": [
-        "https://cohere.com/blog/transcribe-2",
-        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        "https://swiftcrossui.dev"
       ],
-      "oneliner": "Apache-licensed ASR models ship timestamps and language detection, with a 450M Nano variant for mobile and edge deployment."
+      "oneliner": "SwiftCrossUI lets you ship one Swift UI codebase across macOS, Linux, Windows, iOS, and Android."
     },
     {
-      "title": "Build your own TLA+ checker",
+      "title": "GPUI is now easier to adopt",
       "urls": [
-        "https://ahelwer.ca/post/2026-12-06-tla-tutorial/"
+        "https://zed.dev/blog/gpui-own-repository"
       ],
-      "oneliner": "Hands-on tutorial walks through lexing, parsing, and model checking to build a minimal TLA+ tool from scratch."
+      "oneliner": "Zed split GPUI into its own repo, making the Rust UI framework easier to evaluate, vendor, and build on."
     },
     {
-      "title": "Fix Tokio allocator contention",
+      "title": "Rust verification with Lean 4",
       "urls": [
-        "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
+        "https://anneal.rs/"
       ],
-      "oneliner": "Practical Rust benchmark shows swapping glibc for jemalloc cuts Tokio serialization and deserialization time under allocator contention."
+      "oneliner": "Anneal checks Rust programs against specs and proofs, surfacing unsatisfied obligations directly alongside normal compilation errors."
     },
     {
-      "title": "LoRa monitoring for off-grid sites",
+      "title": "Ubuntu desktops become manageable as code",
       "urls": [
-        "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+        "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html"
       ],
-      "oneliner": "ESP32 and EBYTE walkthrough shows how to send hut telemetry 3 km over LoRa without internet or mains power."
+      "oneliner": "Bivouac manages Ubuntu desktop fleets with custom deb packages, drop-in configs, and Prometheus monitoring instead of manual setup."
     },
     {
-      "title": "Custom firmware for FiiO player",
+      "title": "Rust SDK for Unix-like agents",
       "urls": [
-        "https://github.com/olegantonyan/discfw"
+        "https://crates.io/crates/zerostack-client-sdk"
       ],
-      "oneliner": "Open firmware adds gapless playback, EQ presets, library browsing, and better battery life to the FiiO Snowsky Disc."
+      "oneliner": "Zerostack Client SDK gives Rust agents typed command builders, streaming output, supervision layers, and session tracking."
     },
     {
-      "title": "Manage Xbox games from CLI",
+      "title": "A simpler rsync alternative over SSH",
       "urls": [
-        "https://github.com/xbox/cli/blob/main/docs/README.md"
+        "https://drewdevault.com/2026/03/28/2026-03-28-rsync-without-rsync.html"
       ],
-      "oneliner": "Technical preview CLI lets developers script Partner Center auth, playtests, builds, achievements, and PlayFab-linked game configuration."
+      "oneliner": "This tar-over-SSH walkthrough shows a cleaner way to copy files while preserving permissions, ownership, and optional compression."
     },
     {
-      "title": "TypeScript theorem prover experiment",
+      "title": "OCaml bootstrap gets supply chain checks",
       "urls": [
-        "https://github.com/FrickHazard/typescript-riemann-hypothesis"
+        "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/"
       ],
-      "oneliner": "Wild repo uses TypeScript types as a proof kernel and includes tooling to convert Lean proofs into TypeScript."
+      "oneliner": "This deep dive shows how OCaml verifies bootstrap compiler integrity to catch trusting-trust style supply chain attacks."
     },
     {
-      "title": "Google RCE bug writeup",
+      "title": "Use UUIDv7 for database keys",
       "urls": [
-        "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+        "https://owl.billpg.com/what-type-of-uuid-should-i-use/"
       ],
-      "oneliner": "Detailed exploit walkthrough shows how Django template injection on Formbox escalated into remote code execution on google.com."
+      "oneliner": "This practical guide explains why UUIDv7 beats UUIDv4 for ordered inserts, indexing, and database performance."
     },
     {
-      "title": "Linux TCP port hijack advisory",
+      "title": "UUIDs do not stop IDOR bugs",
       "urls": [
-        "https://agus.red/writeups/tcp-port-hijack/",
-        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        "https://alexsci.com/blog/uuids-and-idor/"
       ],
-      "oneliner": "Clear kernel writeup explains how unprivileged users can hijack bound TCP ports and which patched versions close it."
+      "oneliner": "Concrete security walkthrough showing why unguessable UUIDs still leak through logs, URLs, and weak object authorization."
     }
   ],
   "keywords": [
@@ -83,14 +81,14 @@
     "blazing",
     "offline",
     "open",
+    "native",
     "instant",
-    "embedded",
-    "replaced"
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 26993,
-    "completionTokens": 675,
-    "totalTokens": 27668,
-    "costUsd": 0.0776075
+    "promptTokens": 21152,
+    "completionTokens": 674,
+    "totalTokens": 21826,
+    "costUsd": 0.06299
   }
 }

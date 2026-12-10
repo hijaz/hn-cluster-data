@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T03:22:10.641866+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 102,
+  "items": [
+    {
+      "title": "Neovim adds multicursor and Remote SSH",
+      "urls": [
+        "https://neovim.io/news/release-0.13/"
+      ],
+      "oneliner": "Neovim 0.13 adds built-in multicursor, Remote SSH connections, and vim.async for structured concurrency in daily editing workflows."
+    },
+    {
+      "title": "Swift builds native apps everywhere",
+      "urls": [
+        "https://swiftcrossui.dev"
+      ],
+      "oneliner": "SwiftCrossUI lets you ship one Swift UI codebase across macOS, Linux, Windows, iOS, and Android."
+    },
+    {
+      "title": "GPUI is now easier to adopt",
+      "urls": [
+        "https://zed.dev/blog/gpui-own-repository"
+      ],
+      "oneliner": "Zed split GPUI into its own repo, making the Rust UI framework easier to evaluate, vendor, and build on."
+    },
+    {
+      "title": "Rust verification with Lean 4",
+      "urls": [
+        "https://anneal.rs/"
+      ],
+      "oneliner": "Anneal checks Rust programs against specs and proofs, surfacing unsatisfied obligations directly alongside normal compilation errors."
+    },
+    {
+      "title": "Ubuntu desktops become manageable as code",
+      "urls": [
+        "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html"
+      ],
+      "oneliner": "Bivouac manages Ubuntu desktop fleets with custom deb packages, drop-in configs, and Prometheus monitoring instead of manual setup."
+    },
+    {
+      "title": "Rust SDK for Unix-like agents",
+      "urls": [
+        "https://crates.io/crates/zerostack-client-sdk"
+      ],
+      "oneliner": "Zerostack Client SDK gives Rust agents typed command builders, streaming output, supervision layers, and session tracking."
+    },
+    {
+      "title": "A simpler rsync alternative over SSH",
+      "urls": [
+        "https://drewdevault.com/2026/03/28/2026-03-28-rsync-without-rsync.html"
+      ],
+      "oneliner": "This tar-over-SSH walkthrough shows a cleaner way to copy files while preserving permissions, ownership, and optional compression."
+    },
+    {
+      "title": "OCaml bootstrap gets supply chain checks",
+      "urls": [
+        "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/"
+      ],
+      "oneliner": "This deep dive shows how OCaml verifies bootstrap compiler integrity to catch trusting-trust style supply chain attacks."
+    },
+    {
+      "title": "Use UUIDv7 for database keys",
+      "urls": [
+        "https://owl.billpg.com/what-type-of-uuid-should-i-use/"
+      ],
+      "oneliner": "This practical guide explains why UUIDv7 beats UUIDv4 for ordered inserts, indexing, and database performance."
+    },
+    {
+      "title": "UUIDs do not stop IDOR bugs",
+      "urls": [
+        "https://alexsci.com/blog/uuids-and-idor/"
+      ],
+      "oneliner": "Concrete security walkthrough showing why unguessable UUIDs still leak through logs, URLs, and weak object authorization."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "native",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 21152,
+    "completionTokens": 674,
+    "totalTokens": 21826,
+    "costUsd": 0.06299
+  }
+}
