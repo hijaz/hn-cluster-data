@@ -1,109 +1,105 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T03:22:02.778763+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:14:02.634956+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 102,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "Theta trains on model weights directly",
+      "title": "Zyphra shipped a faster coding diffusion model",
       "urls": [
-        "https://weightspacelabs.ai/theta/"
+        "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
       ],
-      "oneliner": "Theta trained on 50,000 networks turns weights into a latent space, hinting model editing may become cheaper than retraining.",
+      "oneliner": "ZAYA1.5-8B hit 61.1% on SWE-bench Verified and 2.1x faster decoding, making diffusion LMs harder to dismiss.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Google shipped new Gemini transcription models",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "oneliner": "Google's Gemini Transcribe models add real-time and batch speech-to-text with custom terms, raising the floor for voice products.",
       "emoji": "🧠"
     },
     {
-      "title": "Open models are closing cyber gaps",
+      "title": "DeepMind expanded AlphaFold into kinase signaling",
       "urls": [
-        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       ],
-      "oneliner": "AISI says open-weight cyber models now trail closed models by just 4 to 7 months, shrinking any safety moat.",
+      "oneliner": "AlphaFold Kinome maps 150 million kinase signaling predictions, pushing biology AI from structure prediction toward pathway-level hypotheses.",
       "emoji": "⚡"
     },
     {
-      "title": "Anthropic launched an artifacts app store",
+      "title": "orjson has critical unpatched vulnerabilities",
       "urls": [
-        "https://claude.com/resources/articles/explore-artifacts"
+        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
       ],
-      "oneliner": "Anthropic turned Claude artifacts into an internal app store, pushing AI from chat toy to reusable workplace software.",
-      "emoji": "🛠️"
-    },
-    {
-      "title": ".NET and IIS face active RCE risk",
-      "urls": [
-        "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-        "https://www.slcyber.io/research/nemesiis-writeup",
-        "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html",
-        "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-        "https://x.com/OpenAI/status/2130429982266843333"
-      ],
-      "oneliner": "Unauthenticated RCE in ASP.NET and IIS is already exploited, so Windows server teams should patch before attackers automate it.",
+      "oneliner": "Trail of Bits says orjson can enable code execution from untrusted JSON, and 3,000 dependent packages now inherit the risk.",
       "emoji": "⚠️"
     },
     {
-      "title": "Cisco email gateways need emergency patching",
+      "title": "GitLab quietly shipped a prompt injection",
       "urls": [
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
       ],
-      "oneliner": "Cisco disclosed an unauthenticated root RCE in Secure Email Gateway with no workaround, making patch windows your only defense.",
+      "oneliner": "GitLab 19.2 embeds hidden AI instructions on every work item, turning prompt injection into a platform-level supply chain problem.",
       "emoji": "🔐"
     },
     {
-      "title": "Fortinet confirmed active auth bypass attacks",
+      "title": "HDCP 2.x keys leaked from firmware",
       "urls": [
-        "https://www.fortiguard.com/psirt/FG-IR-26-290"
+        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
       ],
-      "oneliner": "FortiManager and FortiAnalyzer have a CVSS 9.6 auth bypass under active exploitation, so exposed admin surfaces are liabilities.",
+      "oneliner": "Researchers pulled HDCP 2.x private keys from public firmware across 303 monitor models, showing DRM secrets still leak at scale.",
       "emoji": "🐛"
     },
     {
-      "title": "HashiCorp reported HCP Terraform intrusion",
+      "title": "Border control systems were deeply compromised",
       "urls": [
-        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+        "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
       ],
-      "oneliner": "HashiCorp says attackers accessed HCP Terraform, another reminder that your control plane is part of your threat model.",
-      "emoji": "📦"
-    },
-    {
-      "title": "Backblaze leaked file names to LinkedIn",
-      "urls": [
-        "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
-      ],
-      "oneliner": "A tracking pixel sent Backblaze B2 file names to LinkedIn, proving analytics code still breaks trust in developer tools.",
+      "oneliner": "Researchers found god-mode access in multiple immigration systems, including Nigeria's entire stack, exposing how fragile national identity infrastructure is.",
       "emoji": "🔍"
     },
     {
-      "title": "xAI data centers face pollution scrutiny",
+      "title": "OpenAI added violence-triggered chat lockouts",
       "urls": [
-        "https://512pixels.net/2026/12/satellite-imagery-xai-memphis-pollution/"
+        "https://openai.com/index/violence-interventions-in-chatgpt/",
+        "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout"
       ],
-      "oneliner": "Satellite data tied xAI's Memphis site to rising NO2, putting AI infrastructure's externalities back on the product roadmap.",
-      "emoji": "🏭"
+      "oneliner": "ChatGPT can now warn, end violent conversations, and pause accounts for 24 hours, signaling tighter product-layer safety enforcement.",
+      "emoji": "📊"
     },
     {
-      "title": "AI resource costs are now explicit",
+      "title": "Grafana launched observability models you can run",
       "urls": [
-        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-        "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share"
+        "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
       ],
-      "oneliner": "OpenAI quantified AI water and electricity use as data centers sprawl, making compute economics impossible to hand-wave away.",
-      "emoji": "💰"
+      "oneliner": "Grafana introduced open-weight observability models and an AI judge, reflecting enterprise demand for local inference and verifiable agents.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Elixir formally verified its type system",
+      "urls": [
+        "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
+      ],
+      "oneliner": "Elixir 1.21's set-theoretic types were proven in 95,000 lines of Lean, and the proof effort still found a dozen bugs.",
+      "emoji": "💻"
     }
   ],
   "keywords": [
     "weaponized",
     "surpassed",
-    "patched",
+    "cracking",
     "autonomy",
     "scarcity",
     "leaked",
     "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 21327,
-    "completionTokens": 789,
-    "totalTokens": 22116,
-    "costUsd": 0.0651525
+    "promptTokens": 18558,
+    "completionTokens": 809,
+    "totalTokens": 19367,
+    "costUsd": 0.058530000000000006
   }
 }

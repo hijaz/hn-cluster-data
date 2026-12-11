@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:14:12.194537+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 85,
+  "items": [
+    {
+      "title": "Autonomous pentesting agent with code",
+      "urls": [
+        "https://github.com/BaaRai/ARTEX"
+      ],
+      "oneliner": "Cloneable Go-based pentesting agent with Docker support and an API for automating recon, exploitation, and reporting workflows."
+    },
+    {
+      "title": "Arch Linux runs fullscreen on Mac",
+      "urls": [
+        "https://seg6.space/underlay/"
+      ],
+      "oneliner": "Mac app boots Arch Linux fullscreen in 0.75 seconds with GPU acceleration and shared folders, without dual booting."
+    },
+    {
+      "title": "React telemetry UI for control rooms",
+      "urls": [
+        "https://www.ff.bio/ui/evangelion"
+      ],
+      "oneliner": "MIT-licensed React component set for alarms, telemetry, and dashboards, with 41 production-ready widgets and three themes."
+    },
+    {
+      "title": "Lean proofs for Elixir types",
+      "urls": [
+        "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
+      ],
+      "oneliner": "Open verification project proves 150 Elixir type laws in Lean and exposes the code behind the checks."
+    },
+    {
+      "title": "Rust Emacs runtime with multithreading",
+      "urls": [
+        "https://thanosapollo.org/posts/romacs-intro/"
+      ],
+      "oneliner": "Experimental Emacs Lisp machine in Rust claims 180x faster operations and real multithreaded execution for heavy editor tasks."
+    },
+    {
+      "title": "Faster Hebrew date conversion algorithm",
+      "urls": [
+        "https://www.benjoffe.com/fast-hebrew-date"
+      ],
+      "oneliner": "Benchmark-backed calendar algorithm converts day counts to Hebrew dates about 10x faster without lookup tables or caches."
+    },
+    {
+      "title": "Practical Rust mutex selection guide",
+      "urls": [
+        "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
+      ],
+      "oneliner": "Hands-on Rust tutorial shows when std::sync::Mutex beats tokio::sync::Mutex and how to avoid async locking mistakes."
+    },
+    {
+      "title": "Clearer mental model for LSM trees",
+      "urls": [
+        "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+      ],
+      "oneliner": "Deep systems walkthrough explains read, write, and space amplification in LSM trees, including deletes and MVCC tradeoffs."
+    },
+    {
+      "title": "Windows Solitaire built with pure CSS",
+      "urls": [
+        "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa"
+      ],
+      "oneliner": "Playable CodePen recreates Windows Solitaire using only CSS, making it a sharp reference for advanced UI tricks."
+    },
+    {
+      "title": "Critical orjson security migration warning",
+      "urls": [
+        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+      ],
+      "oneliner": "Security writeup details unpatched orjson RCE risks and gives practitioners concrete migration options and temporary mitigations."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "instant",
+    "offline",
+    "open",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 18383,
+    "completionTokens": 666,
+    "totalTokens": 19049,
+    "costUsd": 0.0559475
+  }
+}

@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T03:22:10.641866+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:14:12.194537+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 102,
+  "totalItemsConsidered": 85,
   "items": [
     {
-      "title": "Neovim adds multicursor and Remote SSH",
+      "title": "Autonomous pentesting agent with code",
       "urls": [
-        "https://neovim.io/news/release-0.13/"
+        "https://github.com/BaaRai/ARTEX"
       ],
-      "oneliner": "Neovim 0.13 adds built-in multicursor, Remote SSH connections, and vim.async for structured concurrency in daily editing workflows."
+      "oneliner": "Cloneable Go-based pentesting agent with Docker support and an API for automating recon, exploitation, and reporting workflows."
     },
     {
-      "title": "Swift builds native apps everywhere",
+      "title": "Arch Linux runs fullscreen on Mac",
       "urls": [
-        "https://swiftcrossui.dev"
+        "https://seg6.space/underlay/"
       ],
-      "oneliner": "SwiftCrossUI lets you ship one Swift UI codebase across macOS, Linux, Windows, iOS, and Android."
+      "oneliner": "Mac app boots Arch Linux fullscreen in 0.75 seconds with GPU acceleration and shared folders, without dual booting."
     },
     {
-      "title": "GPUI is now easier to adopt",
+      "title": "React telemetry UI for control rooms",
       "urls": [
-        "https://zed.dev/blog/gpui-own-repository"
+        "https://www.ff.bio/ui/evangelion"
       ],
-      "oneliner": "Zed split GPUI into its own repo, making the Rust UI framework easier to evaluate, vendor, and build on."
+      "oneliner": "MIT-licensed React component set for alarms, telemetry, and dashboards, with 41 production-ready widgets and three themes."
     },
     {
-      "title": "Rust verification with Lean 4",
+      "title": "Lean proofs for Elixir types",
       "urls": [
-        "https://anneal.rs/"
+        "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
       ],
-      "oneliner": "Anneal checks Rust programs against specs and proofs, surfacing unsatisfied obligations directly alongside normal compilation errors."
+      "oneliner": "Open verification project proves 150 Elixir type laws in Lean and exposes the code behind the checks."
     },
     {
-      "title": "Ubuntu desktops become manageable as code",
+      "title": "Rust Emacs runtime with multithreading",
       "urls": [
-        "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html"
+        "https://thanosapollo.org/posts/romacs-intro/"
       ],
-      "oneliner": "Bivouac manages Ubuntu desktop fleets with custom deb packages, drop-in configs, and Prometheus monitoring instead of manual setup."
+      "oneliner": "Experimental Emacs Lisp machine in Rust claims 180x faster operations and real multithreaded execution for heavy editor tasks."
     },
     {
-      "title": "Rust SDK for Unix-like agents",
+      "title": "Faster Hebrew date conversion algorithm",
       "urls": [
-        "https://crates.io/crates/zerostack-client-sdk"
+        "https://www.benjoffe.com/fast-hebrew-date"
       ],
-      "oneliner": "Zerostack Client SDK gives Rust agents typed command builders, streaming output, supervision layers, and session tracking."
+      "oneliner": "Benchmark-backed calendar algorithm converts day counts to Hebrew dates about 10x faster without lookup tables or caches."
     },
     {
-      "title": "A simpler rsync alternative over SSH",
+      "title": "Practical Rust mutex selection guide",
       "urls": [
-        "https://drewdevault.com/2026/03/28/2026-03-28-rsync-without-rsync.html"
+        "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
       ],
-      "oneliner": "This tar-over-SSH walkthrough shows a cleaner way to copy files while preserving permissions, ownership, and optional compression."
+      "oneliner": "Hands-on Rust tutorial shows when std::sync::Mutex beats tokio::sync::Mutex and how to avoid async locking mistakes."
     },
     {
-      "title": "OCaml bootstrap gets supply chain checks",
+      "title": "Clearer mental model for LSM trees",
       "urls": [
-        "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/"
+        "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
       ],
-      "oneliner": "This deep dive shows how OCaml verifies bootstrap compiler integrity to catch trusting-trust style supply chain attacks."
+      "oneliner": "Deep systems walkthrough explains read, write, and space amplification in LSM trees, including deletes and MVCC tradeoffs."
     },
     {
-      "title": "Use UUIDv7 for database keys",
+      "title": "Windows Solitaire built with pure CSS",
       "urls": [
-        "https://owl.billpg.com/what-type-of-uuid-should-i-use/"
+        "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa"
       ],
-      "oneliner": "This practical guide explains why UUIDv7 beats UUIDv4 for ordered inserts, indexing, and database performance."
+      "oneliner": "Playable CodePen recreates Windows Solitaire using only CSS, making it a sharp reference for advanced UI tricks."
     },
     {
-      "title": "UUIDs do not stop IDOR bugs",
+      "title": "Critical orjson security migration warning",
       "urls": [
-        "https://alexsci.com/blog/uuids-and-idor/"
+        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
       ],
-      "oneliner": "Concrete security walkthrough showing why unguessable UUIDs still leak through logs, URLs, and weak object authorization."
+      "oneliner": "Security writeup details unpatched orjson RCE risks and gives practitioners concrete migration options and temporary mitigations."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
+    "instant",
     "offline",
     "open",
-    "native",
-    "instant",
+    "local",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 21152,
-    "completionTokens": 674,
-    "totalTokens": 21826,
-    "costUsd": 0.06299
+    "promptTokens": 18383,
+    "completionTokens": 666,
+    "totalTokens": 19049,
+    "costUsd": 0.0559475
   }
 }
