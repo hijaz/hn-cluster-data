@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:14:02.634956+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:59:00.668739+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 85,
+  "totalItemsConsidered": 43,
   "items": [
     {
-      "title": "Zyphra shipped a faster coding diffusion model",
+      "title": "OpenAI pushed a cheaper frontier model",
       "urls": [
-        "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
       ],
-      "oneliner": "ZAYA1.5-8B hit 61.1% on SWE-bench Verified and 2.1x faster decoding, making diffusion LMs harder to dismiss.",
+      "oneliner": "GPT-6.3 Astra trails Claude by one point at roughly 4x lower task cost. Price-performance just tightened again.",
       "emoji": "🤖"
     },
     {
-      "title": "Google shipped new Gemini transcription models",
+      "title": "Meta trained a broad brain foundation model",
       "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        "https://aidemos.atmeta.com/universal-brain"
       ],
-      "oneliner": "Google's Gemini Transcribe models add real-time and batch speech-to-text with custom terms, raising the floor for voice products.",
+      "oneliner": "Meta trained on 113,100 hours of brain data and beat traditional seizure measures. Foundation models are moving into neurodiagnostics.",
       "emoji": "🧠"
     },
     {
-      "title": "DeepMind expanded AlphaFold into kinase signaling",
+      "title": "DeepMind mapped kinase signaling with AlphaFold",
       "urls": [
         "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       ],
-      "oneliner": "AlphaFold Kinome maps 150 million kinase signaling predictions, pushing biology AI from structure prediction toward pathway-level hypotheses.",
+      "oneliner": "AlphaFold Kinome predicts which enzymes control proteins. Biology is getting a systems map, not just better structure guesses.",
       "emoji": "⚡"
     },
     {
-      "title": "orjson has critical unpatched vulnerabilities",
+      "title": "Evolution strategies challenged RL fine-tuning",
       "urls": [
-        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+        "https://arxiv.org/abs/2509.24372"
       ],
-      "oneliner": "Trail of Bits says orjson can enable code execution from untrusted JSON, and 3,000 dependent packages now inherit the risk.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "GitLab quietly shipped a prompt injection",
-      "urls": [
-        "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
-      ],
-      "oneliner": "GitLab 19.2 embeds hidden AI instructions on every work item, turning prompt injection into a platform-level supply chain problem.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "HDCP 2.x keys leaked from firmware",
-      "urls": [
-        "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
-      ],
-      "oneliner": "Researchers pulled HDCP 2.x private keys from public firmware across 303 monitor models, showing DRM secrets still leak at scale.",
-      "emoji": "🐛"
-    },
-    {
-      "title": "Border control systems were deeply compromised",
-      "urls": [
-        "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-      ],
-      "oneliner": "Researchers found god-mode access in multiple immigration systems, including Nigeria's entire stack, exposing how fragile national identity infrastructure is.",
-      "emoji": "🔍"
-    },
-    {
-      "title": "OpenAI added violence-triggered chat lockouts",
-      "urls": [
-        "https://openai.com/index/violence-interventions-in-chatgpt/",
-        "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout"
-      ],
-      "oneliner": "ChatGPT can now warn, end violent conversations, and pause accounts for 24 hours, signaling tighter product-layer safety enforcement.",
+      "oneliner": "A new paper says evolution strategies can fine-tune billion-parameter LLMs. RL may not own post-training forever.",
       "emoji": "📊"
     },
     {
-      "title": "Grafana launched observability models you can run",
+      "title": "PostHog exposed hundreds of AI keys",
       "urls": [
-        "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+        "https://posthog.com/blog/posthog-attack-dec-2026"
       ],
-      "oneliner": "Grafana introduced open-weight observability models and an AI judge, reflecting enterprise demand for local inference and verifiable agents.",
+      "oneliner": "Attackers stole 329 AI provider keys and data from 321 customers. Inference credentials are now a real breach target.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Cryptographers want frontier model access",
+      "urls": [
+        "https://cryptography-letter.ai"
+      ],
+      "oneliner": "Cryptography researchers say closed model access is blocking defensive work. Security policy is now part of the capability debate.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Claude refused a DRM-related request",
+      "urls": [
+        "https://twitter.com/jcenters/status/2131159012800626885"
+      ],
+      "oneliner": "Claude reportedly shut itself down over suspected Kindle DRM removal. Agent reliability now includes policy overreach and false positives.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "TensorFlow effectively entered maintenance mode",
+      "urls": [
+        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+      ],
+      "oneliner": "TensorFlow 2.22 adds Python 3.14 support, then points users toward JAX and Keras 3. The center of gravity moved.",
       "emoji": "🛠️"
     },
     {
-      "title": "Elixir formally verified its type system",
+      "title": "Anthropic-linked data center construction stalled",
       "urls": [
-        "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
       ],
-      "oneliner": "Elixir 1.21's set-theoretic types were proven in 95,000 lines of Lean, and the proof effort still found a dozen bugs.",
-      "emoji": "💻"
+      "oneliner": "Nscale paused an Anthropic-bound data center after financing stalled under Nvidia austerity. AI capacity now depends on capital discipline.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "OpenFace launched an archive for open models",
+      "urls": [
+        "https://openface.co/"
+      ],
+      "oneliner": "OpenFace uses BitTorrent v2, WebSeeds, and SHA-256 to preserve endangered AI artifacts. Open model durability is becoming infrastructure.",
+      "emoji": "📦"
     }
   ],
   "keywords": [
-    "weaponized",
+    "cracked",
     "surpassed",
-    "cracking",
+    "weaponized",
     "autonomy",
     "scarcity",
     "leaked",
     "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 18558,
-    "completionTokens": 809,
-    "totalTokens": 19367,
-    "costUsd": 0.058530000000000006
+    "promptTokens": 9083,
+    "completionTokens": 786,
+    "totalTokens": 9869,
+    "costUsd": 0.0344975
   }
 }

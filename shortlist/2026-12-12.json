@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:59:00.668739+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 43,
+  "items": [
+    {
+      "title": "OpenAI pushed a cheaper frontier model",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      ],
+      "oneliner": "GPT-6.3 Astra trails Claude by one point at roughly 4x lower task cost. Price-performance just tightened again.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Meta trained a broad brain foundation model",
+      "urls": [
+        "https://aidemos.atmeta.com/universal-brain"
+      ],
+      "oneliner": "Meta trained on 113,100 hours of brain data and beat traditional seizure measures. Foundation models are moving into neurodiagnostics.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "DeepMind mapped kinase signaling with AlphaFold",
+      "urls": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ],
+      "oneliner": "AlphaFold Kinome predicts which enzymes control proteins. Biology is getting a systems map, not just better structure guesses.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Evolution strategies challenged RL fine-tuning",
+      "urls": [
+        "https://arxiv.org/abs/2509.24372"
+      ],
+      "oneliner": "A new paper says evolution strategies can fine-tune billion-parameter LLMs. RL may not own post-training forever.",
+      "emoji": "📊"
+    },
+    {
+      "title": "PostHog exposed hundreds of AI keys",
+      "urls": [
+        "https://posthog.com/blog/posthog-attack-dec-2026"
+      ],
+      "oneliner": "Attackers stole 329 AI provider keys and data from 321 customers. Inference credentials are now a real breach target.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Cryptographers want frontier model access",
+      "urls": [
+        "https://cryptography-letter.ai"
+      ],
+      "oneliner": "Cryptography researchers say closed model access is blocking defensive work. Security policy is now part of the capability debate.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Claude refused a DRM-related request",
+      "urls": [
+        "https://twitter.com/jcenters/status/2131159012800626885"
+      ],
+      "oneliner": "Claude reportedly shut itself down over suspected Kindle DRM removal. Agent reliability now includes policy overreach and false positives.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "TensorFlow effectively entered maintenance mode",
+      "urls": [
+        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+      ],
+      "oneliner": "TensorFlow 2.22 adds Python 3.14 support, then points users toward JAX and Keras 3. The center of gravity moved.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Anthropic-linked data center construction stalled",
+      "urls": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ],
+      "oneliner": "Nscale paused an Anthropic-bound data center after financing stalled under Nvidia austerity. AI capacity now depends on capital discipline.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "OpenFace launched an archive for open models",
+      "urls": [
+        "https://openface.co/"
+      ],
+      "oneliner": "OpenFace uses BitTorrent v2, WebSeeds, and SHA-256 to preserve endangered AI artifacts. Open model durability is becoming infrastructure.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 9083,
+    "completionTokens": 786,
+    "totalTokens": 9869,
+    "costUsd": 0.0344975
+  }
+}

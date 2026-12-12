@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:59:08.584002+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 43,
+  "items": [
+    {
+      "title": "Terminal coding agent reaches v1",
+      "urls": [
+        "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+      ],
+      "oneliner": "Terminal coding agent now runs interactive commands and compacts long sessions so you can keep coding without losing context."
+    },
+    {
+      "title": "Single binary C gets broader portability",
+      "urls": [
+        "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+      ],
+      "oneliner": "Cross-platform C library adds C11 threads, better Windows paths, and SQLite-safe file locks in one portable binary."
+    },
+    {
+      "title": "Modern C++ gateway framework ships",
+      "urls": [
+        "https://github.com/fiber-net-gateway/fiber-gateway-cpp"
+      ],
+      "oneliner": "C++23 gateway framework bundles TLS, QUIC, HTTP, coroutines, and scripting for building reverse proxies without external protocol stacks."
+    },
+    {
+      "title": "Open model archive you can mirror",
+      "urls": [
+        "https://openface.co/"
+      ],
+      "oneliner": "Permanent model archive uses BitTorrent and WebSeeds so teams can download, verify, and mirror endangered open AI artifacts."
+    },
+    {
+      "title": "Practical Dafny verification walkthrough",
+      "urls": [
+        "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
+      ],
+      "oneliner": "Hands-on Dafny guide shows how to write contracts and prove code correctness with Z3 instead of testing alone."
+    },
+    {
+      "title": "TensorFlow update for existing stacks",
+      "urls": [
+        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+      ],
+      "oneliner": "TensorFlow 2.22 adds Python 3.14 and CUDA 13 support for teams maintaining production pipelines already built on TF."
+    },
+    {
+      "title": "Retro console build with Raspberry Pi",
+      "urls": [
+        "https://simedw.com/2026/12/10/skiva-retro-console/"
+      ],
+      "oneliner": "Detailed build log shows how to make a kid-friendly retro console with Rust, NFC cartridges, and Raspberry Pi."
+    },
+    {
+      "title": "Editable document format beyond PDF",
+      "urls": [
+        "https://portablemarkdown.com"
+      ],
+      "oneliner": "Portable Markdown packs text, images, styles, and forms into one editable file that can still export tagged PDFs."
+    },
+    {
+      "title": "Research integrity detection method explained",
+      "urls": [
+        "https://moreisdifferent.blog/p/detecting-random-number-generator"
+      ],
+      "oneliner": "This walkthrough shows how researchers detected hidden random number generation in papers by analyzing vector graphic data."
+    },
+    {
+      "title": "Open AI history timeline to explore",
+      "urls": [
+        "https://eraofai.org/"
+      ],
+      "oneliner": "Browsable timeline maps AI milestones since 1700, useful for talks, teaching, and grounding product narratives in real history."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "native",
+    "instant",
+    "replaced"
+  ],
+  "tokenUsage": {
+    "promptTokens": 8908,
+    "completionTokens": 657,
+    "totalTokens": 9565,
+    "costUsd": 0.032125
+  }
+}

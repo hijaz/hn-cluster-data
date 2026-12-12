@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:14:12.194537+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:59:08.584002+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 85,
+  "totalItemsConsidered": 43,
   "items": [
     {
-      "title": "Autonomous pentesting agent with code",
+      "title": "Terminal coding agent reaches v1",
       "urls": [
-        "https://github.com/BaaRai/ARTEX"
+        "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
       ],
-      "oneliner": "Cloneable Go-based pentesting agent with Docker support and an API for automating recon, exploitation, and reporting workflows."
+      "oneliner": "Terminal coding agent now runs interactive commands and compacts long sessions so you can keep coding without losing context."
     },
     {
-      "title": "Arch Linux runs fullscreen on Mac",
+      "title": "Single binary C gets broader portability",
       "urls": [
-        "https://seg6.space/underlay/"
+        "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
       ],
-      "oneliner": "Mac app boots Arch Linux fullscreen in 0.75 seconds with GPU acceleration and shared folders, without dual booting."
+      "oneliner": "Cross-platform C library adds C11 threads, better Windows paths, and SQLite-safe file locks in one portable binary."
     },
     {
-      "title": "React telemetry UI for control rooms",
+      "title": "Modern C++ gateway framework ships",
       "urls": [
-        "https://www.ff.bio/ui/evangelion"
+        "https://github.com/fiber-net-gateway/fiber-gateway-cpp"
       ],
-      "oneliner": "MIT-licensed React component set for alarms, telemetry, and dashboards, with 41 production-ready widgets and three themes."
+      "oneliner": "C++23 gateway framework bundles TLS, QUIC, HTTP, coroutines, and scripting for building reverse proxies without external protocol stacks."
     },
     {
-      "title": "Lean proofs for Elixir types",
+      "title": "Open model archive you can mirror",
       "urls": [
-        "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
+        "https://openface.co/"
       ],
-      "oneliner": "Open verification project proves 150 Elixir type laws in Lean and exposes the code behind the checks."
+      "oneliner": "Permanent model archive uses BitTorrent and WebSeeds so teams can download, verify, and mirror endangered open AI artifacts."
     },
     {
-      "title": "Rust Emacs runtime with multithreading",
+      "title": "Practical Dafny verification walkthrough",
       "urls": [
-        "https://thanosapollo.org/posts/romacs-intro/"
+        "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
       ],
-      "oneliner": "Experimental Emacs Lisp machine in Rust claims 180x faster operations and real multithreaded execution for heavy editor tasks."
+      "oneliner": "Hands-on Dafny guide shows how to write contracts and prove code correctness with Z3 instead of testing alone."
     },
     {
-      "title": "Faster Hebrew date conversion algorithm",
+      "title": "TensorFlow update for existing stacks",
       "urls": [
-        "https://www.benjoffe.com/fast-hebrew-date"
+        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
       ],
-      "oneliner": "Benchmark-backed calendar algorithm converts day counts to Hebrew dates about 10x faster without lookup tables or caches."
+      "oneliner": "TensorFlow 2.22 adds Python 3.14 and CUDA 13 support for teams maintaining production pipelines already built on TF."
     },
     {
-      "title": "Practical Rust mutex selection guide",
+      "title": "Retro console build with Raspberry Pi",
       "urls": [
-        "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
+        "https://simedw.com/2026/12/10/skiva-retro-console/"
       ],
-      "oneliner": "Hands-on Rust tutorial shows when std::sync::Mutex beats tokio::sync::Mutex and how to avoid async locking mistakes."
+      "oneliner": "Detailed build log shows how to make a kid-friendly retro console with Rust, NFC cartridges, and Raspberry Pi."
     },
     {
-      "title": "Clearer mental model for LSM trees",
+      "title": "Editable document format beyond PDF",
       "urls": [
-        "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+        "https://portablemarkdown.com"
       ],
-      "oneliner": "Deep systems walkthrough explains read, write, and space amplification in LSM trees, including deletes and MVCC tradeoffs."
+      "oneliner": "Portable Markdown packs text, images, styles, and forms into one editable file that can still export tagged PDFs."
     },
     {
-      "title": "Windows Solitaire built with pure CSS",
+      "title": "Research integrity detection method explained",
       "urls": [
-        "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa"
+        "https://moreisdifferent.blog/p/detecting-random-number-generator"
       ],
-      "oneliner": "Playable CodePen recreates Windows Solitaire using only CSS, making it a sharp reference for advanced UI tricks."
+      "oneliner": "This walkthrough shows how researchers detected hidden random number generation in papers by analyzing vector graphic data."
     },
     {
-      "title": "Critical orjson security migration warning",
+      "title": "Open AI history timeline to explore",
       "urls": [
-        "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+        "https://eraofai.org/"
       ],
-      "oneliner": "Security writeup details unpatched orjson RCE risks and gives practitioners concrete migration options and temporary mitigations."
+      "oneliner": "Browsable timeline maps AI milestones since 1700, useful for talks, teaching, and grounding product narratives in real history."
     }
   ],
   "keywords": [
     "shipped",
     "blazing",
-    "instant",
     "offline",
     "open",
-    "local",
-    "unlocked"
+    "native",
+    "instant",
+    "replaced"
   ],
   "tokenUsage": {
-    "promptTokens": 18383,
-    "completionTokens": 666,
-    "totalTokens": 19049,
-    "costUsd": 0.0559475
+    "promptTokens": 8908,
+    "completionTokens": 657,
+    "totalTokens": 9565,
+    "costUsd": 0.032125
   }
 }
