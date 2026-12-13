@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:42:17.254371+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 78,
+  "items": [
+    {
+      "title": "Debian now boots on iPad Pro",
+      "urls": [
+        "https://github.com/Pauli1Go/a12z-linux"
+      ],
+      "oneliner": "Boot Debian on a 2020 iPad Pro with working 120 Hz display, multitouch, Wi-Fi, Vulkan, and video decode."
+    },
+    {
+      "title": "Apple Silicon runs classic Mac OS",
+      "urls": [
+        "https://github.com/dadanobel/ptolemy"
+      ],
+      "oneliner": "PowerPC emulator for Apple Silicon runs Mac OS 9 through 10.5 with GPU-accelerated 3D and fullscreen support."
+    },
+    {
+      "title": "ESP32 board becomes a tiny PC",
+      "urls": [
+        "https://github.com/jthwho/bmds"
+      ],
+      "oneliner": "Turn an ESP32-P4 board into a bare-metal desktop with HDMI, USB, Ethernet, shell, editor, and file manager."
+    },
+    {
+      "title": "Fix IKEA air monitor readings",
+      "urls": [
+        "https://github.com/tuct/alpstuga-esphome"
+      ],
+      "oneliner": "ESPHome mod corrects IKEA ALPSTUGA temperature errors by writing sensor offsets over I2C without replacing stock firmware."
+    },
+    {
+      "title": "Old iPads become wall dashboards",
+      "urls": [
+        "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+      ],
+      "oneliner": "Open-source dashboard revives old iPads with weather, calendars, maps, stocks, and news on outdated iOS versions."
+    },
+    {
+      "title": "Build a webcam data diode",
+      "urls": [
+        "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html"
+      ],
+      "oneliner": "Hands-on guide builds a one-way webcam data diode for offline machines and reaches about 30 kB/s transfer speeds."
+    },
+    {
+      "title": "C# gets proof annotations",
+      "urls": [
+        "https://risemsr.github.io/blog/2026-12-12-palcs/"
+      ],
+      "oneliner": "Experimental verification tool lets C# developers write proofs beside code and includes lessons for building a verified SAT solver."
+    },
+    {
+      "title": "Distributed SQLite agrees on timestamps",
+      "urls": [
+        "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+      ],
+      "oneliner": "rqlite 10.9.0 makes CURRENT_TIMESTAMP deterministic across Raft nodes, fixing a long-standing distributed SQLite consistency gap."
+    },
+    {
+      "title": "Servo gets much faster",
+      "urls": [
+        "https://servo.org/blog/2026/12/11/servo-0.9.0-release/"
+      ],
+      "oneliner": "Servo 0.9.0 adds popovers, dialog support, smarter forms, and a reported 55% Speedometer performance improvement."
+    },
+    {
+      "title": "Projector maps effects onto board games",
+      "urls": [
+        "https://github.com/McFredward/TableTop-Beamer"
+      ],
+      "oneliner": "Projection-mapping repo adds phone-triggered animations, room effects, and camera alignment to tabletop games like Nemesis."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "open",
+    "patched",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17475,
+    "completionTokens": 686,
+    "totalTokens": 18161,
+    "costUsd": 0.053977500000000005
+  }
+}

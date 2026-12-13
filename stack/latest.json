@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T05:59:08.584002+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:42:17.254371+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 43,
+  "totalItemsConsidered": 78,
   "items": [
     {
-      "title": "Terminal coding agent reaches v1",
+      "title": "Debian now boots on iPad Pro",
       "urls": [
-        "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+        "https://github.com/Pauli1Go/a12z-linux"
       ],
-      "oneliner": "Terminal coding agent now runs interactive commands and compacts long sessions so you can keep coding without losing context."
+      "oneliner": "Boot Debian on a 2020 iPad Pro with working 120 Hz display, multitouch, Wi-Fi, Vulkan, and video decode."
     },
     {
-      "title": "Single binary C gets broader portability",
+      "title": "Apple Silicon runs classic Mac OS",
       "urls": [
-        "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+        "https://github.com/dadanobel/ptolemy"
       ],
-      "oneliner": "Cross-platform C library adds C11 threads, better Windows paths, and SQLite-safe file locks in one portable binary."
+      "oneliner": "PowerPC emulator for Apple Silicon runs Mac OS 9 through 10.5 with GPU-accelerated 3D and fullscreen support."
     },
     {
-      "title": "Modern C++ gateway framework ships",
+      "title": "ESP32 board becomes a tiny PC",
       "urls": [
-        "https://github.com/fiber-net-gateway/fiber-gateway-cpp"
+        "https://github.com/jthwho/bmds"
       ],
-      "oneliner": "C++23 gateway framework bundles TLS, QUIC, HTTP, coroutines, and scripting for building reverse proxies without external protocol stacks."
+      "oneliner": "Turn an ESP32-P4 board into a bare-metal desktop with HDMI, USB, Ethernet, shell, editor, and file manager."
     },
     {
-      "title": "Open model archive you can mirror",
+      "title": "Fix IKEA air monitor readings",
       "urls": [
-        "https://openface.co/"
+        "https://github.com/tuct/alpstuga-esphome"
       ],
-      "oneliner": "Permanent model archive uses BitTorrent and WebSeeds so teams can download, verify, and mirror endangered open AI artifacts."
+      "oneliner": "ESPHome mod corrects IKEA ALPSTUGA temperature errors by writing sensor offsets over I2C without replacing stock firmware."
     },
     {
-      "title": "Practical Dafny verification walkthrough",
+      "title": "Old iPads become wall dashboards",
       "urls": [
-        "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
+        "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
       ],
-      "oneliner": "Hands-on Dafny guide shows how to write contracts and prove code correctness with Z3 instead of testing alone."
+      "oneliner": "Open-source dashboard revives old iPads with weather, calendars, maps, stocks, and news on outdated iOS versions."
     },
     {
-      "title": "TensorFlow update for existing stacks",
+      "title": "Build a webcam data diode",
       "urls": [
-        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+        "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html"
       ],
-      "oneliner": "TensorFlow 2.22 adds Python 3.14 and CUDA 13 support for teams maintaining production pipelines already built on TF."
+      "oneliner": "Hands-on guide builds a one-way webcam data diode for offline machines and reaches about 30 kB/s transfer speeds."
     },
     {
-      "title": "Retro console build with Raspberry Pi",
+      "title": "C# gets proof annotations",
       "urls": [
-        "https://simedw.com/2026/12/10/skiva-retro-console/"
+        "https://risemsr.github.io/blog/2026-12-12-palcs/"
       ],
-      "oneliner": "Detailed build log shows how to make a kid-friendly retro console with Rust, NFC cartridges, and Raspberry Pi."
+      "oneliner": "Experimental verification tool lets C# developers write proofs beside code and includes lessons for building a verified SAT solver."
     },
     {
-      "title": "Editable document format beyond PDF",
+      "title": "Distributed SQLite agrees on timestamps",
       "urls": [
-        "https://portablemarkdown.com"
+        "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
       ],
-      "oneliner": "Portable Markdown packs text, images, styles, and forms into one editable file that can still export tagged PDFs."
+      "oneliner": "rqlite 10.9.0 makes CURRENT_TIMESTAMP deterministic across Raft nodes, fixing a long-standing distributed SQLite consistency gap."
     },
     {
-      "title": "Research integrity detection method explained",
+      "title": "Servo gets much faster",
       "urls": [
-        "https://moreisdifferent.blog/p/detecting-random-number-generator"
+        "https://servo.org/blog/2026/12/11/servo-0.9.0-release/"
       ],
-      "oneliner": "This walkthrough shows how researchers detected hidden random number generation in papers by analyzing vector graphic data."
+      "oneliner": "Servo 0.9.0 adds popovers, dialog support, smarter forms, and a reported 55% Speedometer performance improvement."
     },
     {
-      "title": "Open AI history timeline to explore",
+      "title": "Projector maps effects onto board games",
       "urls": [
-        "https://eraofai.org/"
+        "https://github.com/McFredward/TableTop-Beamer"
       ],
-      "oneliner": "Browsable timeline maps AI milestones since 1700, useful for talks, teaching, and grounding product narratives in real history."
+      "oneliner": "Projection-mapping repo adds phone-triggered animations, room effects, and camera alignment to tabletop games like Nemesis."
     }
   ],
   "keywords": [
     "shipped",
-    "blazing",
     "offline",
+    "blazing",
     "open",
-    "native",
-    "instant",
-    "replaced"
+    "patched",
+    "local",
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 8908,
-    "completionTokens": 657,
-    "totalTokens": 9565,
-    "costUsd": 0.032125
+    "promptTokens": 17475,
+    "completionTokens": 686,
+    "totalTokens": 18161,
+    "costUsd": 0.053977500000000005
   }
 }

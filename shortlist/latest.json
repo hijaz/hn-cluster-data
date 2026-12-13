@@ -1,105 +1,108 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T05:59:00.668739+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:42:10.082356+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 43,
+  "totalItemsConsidered": 78,
   "items": [
     {
-      "title": "OpenAI pushed a cheaper frontier model",
+      "title": "Elliptic curve cryptography looks less comfortable",
       "urls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        "https://eprint.iacr.org/2026/3187",
+        "https://cryptography-letter.ai/",
+        "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/"
       ],
-      "oneliner": "GPT-6.3 Astra trails Claude by one point at roughly 4x lower task cost. Price-performance just tightened again.",
-      "emoji": "🤖"
-    },
-    {
-      "title": "Meta trained a broad brain foundation model",
-      "urls": [
-        "https://aidemos.atmeta.com/universal-brain"
-      ],
-      "oneliner": "Meta trained on 113,100 hours of brain data and beat traditional seizure measures. Foundation models are moving into neurodiagnostics.",
-      "emoji": "🧠"
-    },
-    {
-      "title": "DeepMind mapped kinase signaling with AlphaFold",
-      "urls": [
-        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-      ],
-      "oneliner": "AlphaFold Kinome predicts which enzymes control proteins. Biology is getting a systems map, not just better structure guesses.",
-      "emoji": "⚡"
-    },
-    {
-      "title": "Evolution strategies challenged RL fine-tuning",
-      "urls": [
-        "https://arxiv.org/abs/2509.24372"
-      ],
-      "oneliner": "A new paper says evolution strategies can fine-tune billion-parameter LLMs. RL may not own post-training forever.",
-      "emoji": "📊"
-    },
-    {
-      "title": "PostHog exposed hundreds of AI keys",
-      "urls": [
-        "https://posthog.com/blog/posthog-attack-dec-2026"
-      ],
-      "oneliner": "Attackers stole 329 AI provider keys and data from 321 customers. Inference credentials are now a real breach target.",
+      "oneliner": "A new subexponential ECDLP result puts P-256 assumptions under pressure, shrinking the comfort margin for long-lived systems.",
       "emoji": "🔐"
     },
     {
-      "title": "Cryptographers want frontier model access",
+      "title": "OpenAI's ERH proof passed Lean checks",
       "urls": [
-        "https://cryptography-letter.ai"
+        "https://math.mit.edu/~drew/erh/"
       ],
-      "oneliner": "Cryptography researchers say closed model access is blocking defensive work. Security policy is now part of the capability debate.",
+      "oneliner": "OpenAI's ERH proof compiled through 1,081 Lean modules, making formal verification look far more operational than academic.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "OpenAI released an abc conjecture preprint",
+      "urls": [
+        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      ],
+      "oneliner": "An abc conjecture preprint from OpenAI signals frontier math is becoming another benchmark for model-assisted reasoning.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Odd zeta values got a major preprint",
+      "urls": [
+        "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+      ],
+      "oneliner": "OpenAI's odd zeta values preprint suggests theorem-heavy research is becoming a serious output category for AI labs.",
+      "emoji": "📊"
+    },
+    {
+      "title": "MediaTek routers exposed a WPA bypass",
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "https://subjective.work/blog/saenguine/en.html"
+      ],
+      "oneliner": "MediaTek's proprietary Wi-Fi driver lets nearby attackers join WPA networks without the password, which is nightmare fuel for embedded security.",
       "emoji": "⚠️"
     },
     {
-      "title": "Claude refused a DRM-related request",
+      "title": "Home Assistant pushed a critical patch",
       "urls": [
-        "https://twitter.com/jcenters/status/2131159012800626885"
+        "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
       ],
-      "oneliner": "Claude reportedly shut itself down over suspected Kindle DRM removal. Agent reliability now includes policy overreach and false positives.",
+      "oneliner": "Home Assistant 2026.12.2 patched orjson-linked code execution risk and even disabled remote access for lagging installs.",
       "emoji": "🐛"
     },
     {
-      "title": "TensorFlow effectively entered maintenance mode",
+      "title": "Sony shipped a camera with a backdoor",
       "urls": [
-        "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+        "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
       ],
-      "oneliner": "TensorFlow 2.22 adds Python 3.14 support, then points users toward JAX and Keras 3. The center of gravity moved.",
+      "oneliner": "Sony's Alpha 7 IV reportedly includes a serial bootloader backdoor, proving connected cameras now deserve real threat models.",
+      "emoji": "📷"
+    },
+    {
+      "title": "AI demand is warping hardware economics",
+      "urls": [
+        "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+        "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+      ],
+      "oneliner": "Wikimedia says hardware spend tripled to $13 million as AI demand and shortages push even nonprofits into infrastructure triage.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Distributed SQLite finally agrees on time",
+      "urls": [
+        "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+      ],
+      "oneliner": "rqlite 10.9.0 made CURRENT_TIMESTAMP deterministic across nodes, fixing a subtle bug that quietly breaks replicated applications.",
       "emoji": "🛠️"
     },
     {
-      "title": "Anthropic-linked data center construction stalled",
+      "title": "Web apps got a cleaner install path",
       "urls": [
-        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
       ],
-      "oneliner": "Nscale paused an Anthropic-bound data center after financing stalled under Nvidia austerity. AI capacity now depends on capital discipline.",
-      "emoji": "🏭"
-    },
-    {
-      "title": "OpenFace launched an archive for open models",
-      "urls": [
-        "https://openface.co/"
-      ],
-      "oneliner": "OpenFace uses BitTorrent v2, WebSeeds, and SHA-256 to preserve endangered AI artifacts. Open model durability is becoming infrastructure.",
-      "emoji": "📦"
+      "oneliner": "Microsoft's Web Install API lets sites trigger PWA installs directly, which could finally make web distribution feel native.",
+      "emoji": "🌐"
     }
   ],
   "keywords": [
     "cracked",
-    "surpassed",
+    "surging",
     "weaponized",
     "autonomy",
     "scarcity",
-    "leaked",
-    "consolidation"
+    "verified",
+    "patched"
   ],
   "tokenUsage": {
-    "promptTokens": 9083,
-    "completionTokens": 786,
-    "totalTokens": 9869,
-    "costUsd": 0.0344975
+    "promptTokens": 17650,
+    "completionTokens": 788,
+    "totalTokens": 18438,
+    "costUsd": 0.055944999999999995
   }
 }
