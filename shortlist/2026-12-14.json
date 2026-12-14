@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:56:16.754589+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 35,
+  "items": [
+    {
+      "title": "Open-weight models now dominate production traffic",
+      "urls": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
+      ],
+      "oneliner": "Vercel says open-weight models handle 62% of tokens for 31% of spend. Cost, not hype, is steering stacks.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Kimi matched Claude on cyber ranges",
+      "urls": [
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      ],
+      "oneliner": "The UK AI Security Institute says Kimi K3.1 Pro matched Claude Mythos 5 in cyber tests. Frontier parity is widening.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "DoorDash distilled a bigger model into ads",
+      "urls": [
+        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
+      ],
+      "oneliner": "DoorDash used a larger model to label data for a smaller one. Distillation is becoming the default production pattern.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "An AI agent broke HDCP 2.x",
+      "urls": [
+        "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+      ],
+      "oneliner": "An AI agent recovered HDCP secrets from 303 monitor models. DRM failures now scale at machine speed.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Stale SPF records enabled email spoofing",
+      "urls": [
+        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+      ],
+      "oneliner": "One forgotten SPF entry let attackers spoof a migrated domain. Infrastructure hygiene still beats fancy security tooling.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Android phones can spot undercover police cars",
+      "urls": [
+        "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+      ],
+      "oneliner": "The SOPHIA app fingerprints nearby WiFi and Bluetooth devices to flag police vehicles. Ambient signals are now operational intelligence.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "A font now fights AI scrapers",
+      "urls": [
+        "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+      ],
+      "oneliner": "RMIT's Sans AI stays readable to humans but degrades machine extraction. Anti-scraping is moving into the rendering layer.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "A robot can operate your iPhone",
+      "urls": [
+        "https://github.com/physiclaw/PhysiClaw"
+      ],
+      "oneliner": "PhysiClaw uses a stylus-wielding robot to drive iPhone apps without APIs. GUI automation is getting physically literal.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Open model torrents got a packing spec",
+      "urls": [
+        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      ],
+      "oneliner": "A deterministic torrent spec for open-weight models means identical infohashes across tools. Distribution gets more reliable and less fragmented.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Exa raised heavily for agent infrastructure",
+      "urls": [
+        "https://exa.ai/blog/announcing-series-d"
+      ],
+      "oneliner": "Exa raised $500 million to push agents beyond web search. The next platform fight is live data and actionability.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "consolidation",
+    "racing"
+  ],
+  "tokenUsage": {
+    "promptTokens": 7842,
+    "completionTokens": 781,
+    "totalTokens": 8623,
+    "costUsd": 0.03132
+  }
+}

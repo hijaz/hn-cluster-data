@@ -1,79 +1,80 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:42:17.254371+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:56:24.694498+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 78,
+  "totalItemsConsidered": 35,
   "items": [
     {
-      "title": "Debian now boots on iPad Pro",
+      "title": "Robot taps apps without APIs",
       "urls": [
-        "https://github.com/Pauli1Go/a12z-linux"
+        "https://github.com/physiclaw/PhysiClaw"
       ],
-      "oneliner": "Boot Debian on a 2020 iPad Pro with working 120 Hz display, multitouch, Wi-Fi, Vulkan, and video decode."
+      "oneliner": "Open robot rig physically drives iPhone apps with a stylus when no API, ADB, or automation hook exists."
     },
     {
-      "title": "Apple Silicon runs classic Mac OS",
+      "title": "Browser Lisp machine emulator runs",
       "urls": [
-        "https://github.com/dadanobel/ptolemy"
+        "https://stass.github.io/webcadr/"
       ],
-      "oneliner": "PowerPC emulator for Apple Silicon runs Mac OS 9 through 10.5 with GPU-accelerated 3D and fullscreen support."
+      "oneliner": "Run the MIT CADR Lisp Machine in your browser, upload code, and explore historical AI tooling interactively."
     },
     {
-      "title": "ESP32 board becomes a tiny PC",
+      "title": "1994 photographic VR source code",
       "urls": [
-        "https://github.com/jthwho/bmds"
+        "https://colo.to/vtv.html"
       ],
-      "oneliner": "Turn an ESP32-P4 board into a bare-metal desktop with HDMI, USB, Ethernet, shell, editor, and file manager."
+      "oneliner": "Original source shows how photographic VR hit 30 FPS on a 90 MHz Pentium using fixed-point dewarping."
     },
     {
-      "title": "Fix IKEA air monitor readings",
+      "title": "macOS boots on OnePlus tablet",
       "urls": [
-        "https://github.com/tuct/alpstuga-esphome"
+        "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
       ],
-      "oneliner": "ESPHome mod corrects IKEA ALPSTUGA temperature errors by writing sensor offsets over I2C without replacing stock firmware."
+      "oneliner": "Repo documents native macOS dual-boot on OnePlus Pad 2 Pro with touch and stylus support."
     },
     {
-      "title": "Old iPads become wall dashboards",
+      "title": "Deterministic torrents for model weights",
       "urls": [
-        "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
       ],
-      "oneliner": "Open-source dashboard revives old iPads with weather, calendars, maps, stocks, and news on outdated iOS versions."
+      "oneliner": "Packing spec standardizes BitTorrent infohashes for open-weight models so different tools generate identical swarms."
     },
     {
-      "title": "Build a webcam data diode",
+      "title": "New server setup checklist",
       "urls": [
-        "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html"
+        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
       ],
-      "oneliner": "Hands-on guide builds a one-way webcam data diode for offline machines and reaches about 30 kB/s transfer speeds."
+      "oneliner": "Practical Debian-first checklist covers DNS, SSH keys, users, locales, updates, and dotfiles for clean self-hosted setups."
     },
     {
-      "title": "C# gets proof annotations",
+      "title": "SPF migration mistake walkthrough",
       "urls": [
-        "https://risemsr.github.io/blog/2026-12-12-palcs/"
+        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
       ],
-      "oneliner": "Experimental verification tool lets C# developers write proofs beside code and includes lessons for building a verified SAT solver."
+      "oneliner": "Short security writeup shows how stale SPF records enable spoofing after host moves, with a fix you can apply today."
     },
     {
-      "title": "Distributed SQLite agrees on timestamps",
+      "title": "Benchmark on coding agent plugins",
       "urls": [
-        "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
+        "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
       ],
-      "oneliner": "rqlite 10.9.0 makes CURRENT_TIMESTAMP deterministic across Raft nodes, fixing a long-standing distributed SQLite consistency gap."
+      "oneliner": "Hands-on benchmark notes when coding-agent plugins reduce issue resolution rates and argues for scriptable exit-code workflows."
     },
     {
-      "title": "Servo gets much faster",
+      "title": "Production AI traffic cost breakdown",
       "urls": [
-        "https://servo.org/blog/2026/12/11/servo-0.9.0-release/"
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
       ],
-      "oneliner": "Servo 0.9.0 adds popovers, dialog support, smarter forms, and a reported 55% Speedometer performance improvement."
+      "oneliner": "Vercel's production AI report shows open-weight models handled 62% of tokens while consuming only 31% of spend."
     },
     {
-      "title": "Projector maps effects onto board games",
+      "title": "Teacher-student ads ranking tutorial",
       "urls": [
-        "https://github.com/McFredward/TableTop-Beamer"
+        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
       ],
-      "oneliner": "Projection-mapping repo adds phone-triggered animations, room effects, and camera alignment to tabletop games like Nemesis."
+      "oneliner": "DoorDash explains how a larger model labels data to train a smaller ad-ranking model for cheaper production inference."
     }
   ],
   "keywords": [
@@ -81,14 +82,14 @@
     "offline",
     "blazing",
     "open",
-    "patched",
     "local",
+    "instant",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 17475,
-    "completionTokens": 686,
-    "totalTokens": 18161,
-    "costUsd": 0.053977500000000005
+    "promptTokens": 7667,
+    "completionTokens": 660,
+    "totalTokens": 8327,
+    "costUsd": 0.0290675
   }
 }

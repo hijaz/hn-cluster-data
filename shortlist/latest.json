@@ -1,108 +1,105 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:42:10.082356+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:56:16.754589+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 78,
+  "totalItemsConsidered": 35,
   "items": [
     {
-      "title": "Elliptic curve cryptography looks less comfortable",
+      "title": "Open-weight models now dominate production traffic",
       "urls": [
-        "https://eprint.iacr.org/2026/3187",
-        "https://cryptography-letter.ai/",
-        "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/"
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
       ],
-      "oneliner": "A new subexponential ECDLP result puts P-256 assumptions under pressure, shrinking the comfort margin for long-lived systems.",
-      "emoji": "🔐"
+      "oneliner": "Vercel says open-weight models handle 62% of tokens for 31% of spend. Cost, not hype, is steering stacks.",
+      "emoji": "🤖"
     },
     {
-      "title": "OpenAI's ERH proof passed Lean checks",
+      "title": "Kimi matched Claude on cyber ranges",
       "urls": [
-        "https://math.mit.edu/~drew/erh/"
+        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
       ],
-      "oneliner": "OpenAI's ERH proof compiled through 1,081 Lean modules, making formal verification look far more operational than academic.",
+      "oneliner": "The UK AI Security Institute says Kimi K3.1 Pro matched Claude Mythos 5 in cyber tests. Frontier parity is widening.",
       "emoji": "🧠"
     },
     {
-      "title": "OpenAI released an abc conjecture preprint",
+      "title": "DoorDash distilled a bigger model into ads",
       "urls": [
-        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
       ],
-      "oneliner": "An abc conjecture preprint from OpenAI signals frontier math is becoming another benchmark for model-assisted reasoning.",
+      "oneliner": "DoorDash used a larger model to label data for a smaller one. Distillation is becoming the default production pattern.",
       "emoji": "⚡"
     },
     {
-      "title": "Odd zeta values got a major preprint",
+      "title": "An AI agent broke HDCP 2.x",
       "urls": [
-        "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+        "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
       ],
-      "oneliner": "OpenAI's odd zeta values preprint suggests theorem-heavy research is becoming a serious output category for AI labs.",
-      "emoji": "📊"
-    },
-    {
-      "title": "MediaTek routers exposed a WPA bypass",
-      "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-        "https://subjective.work/blog/saenguine/en.html"
-      ],
-      "oneliner": "MediaTek's proprietary Wi-Fi driver lets nearby attackers join WPA networks without the password, which is nightmare fuel for embedded security.",
+      "oneliner": "An AI agent recovered HDCP secrets from 303 monitor models. DRM failures now scale at machine speed.",
       "emoji": "⚠️"
     },
     {
-      "title": "Home Assistant pushed a critical patch",
+      "title": "Stale SPF records enabled email spoofing",
       "urls": [
-        "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
       ],
-      "oneliner": "Home Assistant 2026.12.2 patched orjson-linked code execution risk and even disabled remote access for lagging installs.",
+      "oneliner": "One forgotten SPF entry let attackers spoof a migrated domain. Infrastructure hygiene still beats fancy security tooling.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Android phones can spot undercover police cars",
+      "urls": [
+        "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+      ],
+      "oneliner": "The SOPHIA app fingerprints nearby WiFi and Bluetooth devices to flag police vehicles. Ambient signals are now operational intelligence.",
       "emoji": "🐛"
     },
     {
-      "title": "Sony shipped a camera with a backdoor",
+      "title": "A font now fights AI scrapers",
       "urls": [
-        "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
+        "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
       ],
-      "oneliner": "Sony's Alpha 7 IV reportedly includes a serial bootloader backdoor, proving connected cameras now deserve real threat models.",
-      "emoji": "📷"
+      "oneliner": "RMIT's Sans AI stays readable to humans but degrades machine extraction. Anti-scraping is moving into the rendering layer.",
+      "emoji": "🔍"
     },
     {
-      "title": "AI demand is warping hardware economics",
+      "title": "A robot can operate your iPhone",
       "urls": [
-        "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-        "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+        "https://github.com/physiclaw/PhysiClaw"
       ],
-      "oneliner": "Wikimedia says hardware spend tripled to $13 million as AI demand and shortages push even nonprofits into infrastructure triage.",
-      "emoji": "💰"
-    },
-    {
-      "title": "Distributed SQLite finally agrees on time",
-      "urls": [
-        "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/"
-      ],
-      "oneliner": "rqlite 10.9.0 made CURRENT_TIMESTAMP deterministic across nodes, fixing a subtle bug that quietly breaks replicated applications.",
+      "oneliner": "PhysiClaw uses a stylus-wielding robot to drive iPhone apps without APIs. GUI automation is getting physically literal.",
       "emoji": "🛠️"
     },
     {
-      "title": "Web apps got a cleaner install path",
+      "title": "Open model torrents got a packing spec",
       "urls": [
-        "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
       ],
-      "oneliner": "Microsoft's Web Install API lets sites trigger PWA installs directly, which could finally make web distribution feel native.",
-      "emoji": "🌐"
+      "oneliner": "A deterministic torrent spec for open-weight models means identical infohashes across tools. Distribution gets more reliable and less fragmented.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Exa raised heavily for agent infrastructure",
+      "urls": [
+        "https://exa.ai/blog/announcing-series-d"
+      ],
+      "oneliner": "Exa raised $500 million to push agents beyond web search. The next platform fight is live data and actionability.",
+      "emoji": "💰"
     }
   ],
   "keywords": [
     "cracked",
-    "surging",
+    "surpassed",
     "weaponized",
     "autonomy",
     "scarcity",
-    "verified",
-    "patched"
+    "consolidation",
+    "racing"
   ],
   "tokenUsage": {
-    "promptTokens": 17650,
-    "completionTokens": 788,
-    "totalTokens": 18438,
-    "costUsd": 0.055944999999999995
+    "promptTokens": 7842,
+    "completionTokens": 781,
+    "totalTokens": 8623,
+    "costUsd": 0.03132
   }
 }

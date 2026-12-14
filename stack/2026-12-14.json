@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:56:24.694498+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 35,
+  "items": [
+    {
+      "title": "Robot taps apps without APIs",
+      "urls": [
+        "https://github.com/physiclaw/PhysiClaw"
+      ],
+      "oneliner": "Open robot rig physically drives iPhone apps with a stylus when no API, ADB, or automation hook exists."
+    },
+    {
+      "title": "Browser Lisp machine emulator runs",
+      "urls": [
+        "https://stass.github.io/webcadr/"
+      ],
+      "oneliner": "Run the MIT CADR Lisp Machine in your browser, upload code, and explore historical AI tooling interactively."
+    },
+    {
+      "title": "1994 photographic VR source code",
+      "urls": [
+        "https://colo.to/vtv.html"
+      ],
+      "oneliner": "Original source shows how photographic VR hit 30 FPS on a 90 MHz Pentium using fixed-point dewarping."
+    },
+    {
+      "title": "macOS boots on OnePlus tablet",
+      "urls": [
+        "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+      ],
+      "oneliner": "Repo documents native macOS dual-boot on OnePlus Pad 2 Pro with touch and stylus support."
+    },
+    {
+      "title": "Deterministic torrents for model weights",
+      "urls": [
+        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      ],
+      "oneliner": "Packing spec standardizes BitTorrent infohashes for open-weight models so different tools generate identical swarms."
+    },
+    {
+      "title": "New server setup checklist",
+      "urls": [
+        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+      ],
+      "oneliner": "Practical Debian-first checklist covers DNS, SSH keys, users, locales, updates, and dotfiles for clean self-hosted setups."
+    },
+    {
+      "title": "SPF migration mistake walkthrough",
+      "urls": [
+        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+      ],
+      "oneliner": "Short security writeup shows how stale SPF records enable spoofing after host moves, with a fix you can apply today."
+    },
+    {
+      "title": "Benchmark on coding agent plugins",
+      "urls": [
+        "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+      ],
+      "oneliner": "Hands-on benchmark notes when coding-agent plugins reduce issue resolution rates and argues for scriptable exit-code workflows."
+    },
+    {
+      "title": "Production AI traffic cost breakdown",
+      "urls": [
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
+      ],
+      "oneliner": "Vercel's production AI report shows open-weight models handled 62% of tokens while consuming only 31% of spend."
+    },
+    {
+      "title": "Teacher-student ads ranking tutorial",
+      "urls": [
+        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
+      ],
+      "oneliner": "DoorDash explains how a larger model labels data to train a smaller ad-ranking model for cheaper production inference."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "open",
+    "local",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 7667,
+    "completionTokens": 660,
+    "totalTokens": 8327,
+    "costUsd": 0.0290675
+  }
+}
