@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T03:56:16.754589+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:38:27.967509+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 35,
+  "totalItemsConsidered": 112,
   "items": [
     {
-      "title": "Open-weight models now dominate production traffic",
+      "title": "OpenAI shipped faster desktop task automation",
       "urls": [
-        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
+        "https://openai.com/index/meet-skydive/",
+        "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"
       ],
-      "oneliner": "Vercel says open-weight models handle 62% of tokens for 31% of spend. Cost, not hype, is steering stacks.",
+      "oneliner": "OpenAI says Skydive cuts desktop task time from 11 minutes to 2, making agent UX finally feel operational.",
       "emoji": "🤖"
     },
     {
-      "title": "Kimi matched Claude on cyber ranges",
+      "title": "DeepSeek upgraded its Flash model",
       "urls": [
-        "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        "https://api-docs.deepseek.com/zh-cn/updates/"
       ],
-      "oneliner": "The UK AI Security Institute says Kimi K3.1 Pro matched Claude Mythos 5 in cyber tests. Frontier parity is widening.",
+      "oneliner": "DeepSeek V4.1 Flash adds file input and web scraping, pushing open model competition toward practical agent workflows.",
       "emoji": "🧠"
     },
     {
-      "title": "DoorDash distilled a bigger model into ads",
+      "title": "Google expanded Gemini into an agent",
       "urls": [
-        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
+        "https://gemini.google/overview/agent/"
       ],
-      "oneliner": "DoorDash used a larger model to label data for a smaller one. Distillation is becoming the default production pattern.",
+      "oneliner": "Google's Gemini Agent now works across voice, camera, and screen sharing, signaling multimodal assistants are becoming default interfaces.",
       "emoji": "⚡"
     },
     {
-      "title": "An AI agent broke HDCP 2.x",
+      "title": "MacBook sensors can leak keystrokes",
       "urls": [
-        "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        "https://github.com/ds-kimi/keytremor"
       ],
-      "oneliner": "An AI agent recovered HDCP secrets from 303 monitor models. DRM failures now scale at machine speed.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "Stale SPF records enabled email spoofing",
-      "urls": [
-        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
-      ],
-      "oneliner": "One forgotten SPF entry let attackers spoof a migrated domain. Infrastructure hygiene still beats fancy security tooling.",
+      "oneliner": "Researchers recovered nearly 88% of typed characters from Apple Silicon motion sensors without permissions, which is a nasty side channel.",
       "emoji": "🔐"
     },
     {
-      "title": "Android phones can spot undercover police cars",
+      "title": "Rust ECDSA bug can expose private keys",
       "urls": [
-        "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+        "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
       ],
-      "oneliner": "The SOPHIA app fingerprints nearby WiFi and Bluetooth devices to flag police vehicles. Ambient signals are now operational intelligence.",
+      "oneliner": "RustSec says ecdsa 0.17.0 and earlier can leak P-521 private keys through nonce reuse, so patch immediately.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Weak keys from a popular generator surfaced",
+      "urls": [
+        "https://dram.page/p/allkeysgenerator-weak/"
+      ],
+      "oneliner": "If you ever used allkeysgenerator for JWT or encryption secrets, rotate them now because many keys were predictably structured.",
       "emoji": "🐛"
     },
     {
-      "title": "A font now fights AI scrapers",
+      "title": "France disclosed a Treasury cyber intrusion",
       "urls": [
-        "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
       ],
-      "oneliner": "RMIT's Sans AI stays readable to humans but degrades machine extraction. Anti-scraping is moving into the rendering layer.",
+      "oneliner": "France's Treasury says attackers exploited a critical Microsoft app flaw, another reminder that public sector patch windows stay too wide.",
       "emoji": "🔍"
     },
     {
-      "title": "A robot can operate your iPhone",
+      "title": "Cloudflare shipped programmable UDP filtering",
       "urls": [
-        "https://github.com/physiclaw/PhysiClaw"
+        "https://blog.cloudflare.com/programmable-flow-protection-ga/"
       ],
-      "oneliner": "PhysiClaw uses a stylus-wielding robot to drive iPhone apps without APIs. GUI automation is getting physically literal.",
+      "oneliner": "Cloudflare now lets customers deploy verified C as eBPF for custom UDP filtering, which is huge for game and media defenses.",
       "emoji": "🛠️"
     },
     {
-      "title": "Open model torrents got a packing spec",
+      "title": "Go maintainers flagged LLM code pressure",
       "urls": [
-        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        "https://go.dev/blog/llm-era"
       ],
-      "oneliner": "A deterministic torrent spec for open-weight models means identical infohashes across tools. Distribution gets more reliable and less fragmented.",
+      "oneliner": "The Go team says change lists doubled while success rates fell, quantifying the hidden maintainer tax of LLM-generated patches.",
       "emoji": "📦"
     },
     {
-      "title": "Exa raised heavily for agent infrastructure",
+      "title": "Kodiak started commercial driverless freight runs",
       "urls": [
-        "https://exa.ai/blog/announcing-series-d"
+        "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
       ],
-      "oneliner": "Exa raised $500 million to push agents beyond web search. The next platform fight is live data and actionability.",
-      "emoji": "💰"
+      "oneliner": "Kodiak is hauling Ikea freight driverlessly between Dallas and Houston, which means autonomy is moving from demos to revenue.",
+      "emoji": "🏭"
     }
   ],
   "keywords": [
-    "cracked",
-    "surpassed",
     "weaponized",
+    "surpassed",
+    "leaked",
     "autonomy",
     "scarcity",
-    "consolidation",
-    "racing"
+    "crackdown",
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 7842,
-    "completionTokens": 781,
-    "totalTokens": 8623,
-    "costUsd": 0.03132
+    "promptTokens": 22737,
+    "completionTokens": 784,
+    "totalTokens": 23521,
+    "costUsd": 0.06860250000000001
   }
 }

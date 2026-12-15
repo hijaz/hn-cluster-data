@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:38:36.716237+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 112,
+  "items": [
+    {
+      "title": "Verified UDP filters at the edge",
+      "urls": [
+        "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+      ],
+      "oneliner": "Write C-based UDP packet filters, compile to eBPF, and block custom-protocol DDoS traffic before it hits origin."
+    },
+    {
+      "title": "MacBook keystrokes via motion sensors",
+      "urls": [
+        "https://github.com/ds-kimi/keytremor"
+      ],
+      "oneliner": "Clone this proof-of-concept to recover 88% of typed characters from Apple Silicon motion sensor vibrations."
+    },
+    {
+      "title": "LLM inference memory sizing calculator",
+      "urls": [
+        "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+      ],
+      "oneliner": "Estimate GPU memory for context length, batch size, and precision before wasting hours on impossible local deployments."
+    },
+    {
+      "title": "Faster Top-K SQL in DataFusion",
+      "urls": [
+        "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/"
+      ],
+      "oneliner": "Benchmark-backed query optimization shows partitioned Top-K runs 3.08x to 5.32x faster than sort-heavy plans."
+    },
+    {
+      "title": "A faster Rust code formatter",
+      "urls": [
+        "https://spirali.github.io/blog/apfmt/"
+      ],
+      "oneliner": "Experimental Rust formatter runs 2x to 4x faster than rustfmt and preserves comments better on multicore machines."
+    },
+    {
+      "title": "SIMD ASCII validation in Rust",
+      "urls": [
+        "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
+      ],
+      "oneliner": "Hands-on Rust benchmarking shows SIMD ASCII validation exceeding 114 GB/s versus 1.2 GiB/s for naive checks."
+    },
+    {
+      "title": "Text language that targets Scratch",
+      "urls": [
+        "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html"
+      ],
+      "oneliner": "Use variables, loops, and functions in a text syntax that compiles directly into runnable Scratch projects."
+    },
+    {
+      "title": "Offline Japanese pitch accent predictor",
+      "urls": [
+        "https://google.github.io/mecari/"
+      ],
+      "oneliner": "Open-source pronunciation tool runs offline with downloadable models for Japanese reading and pitch accent prediction."
+    },
+    {
+      "title": "Interactive polyhedra nets in SVG",
+      "urls": [
+        "https://erdos.dev/polyhedra/#cuboctahedron"
+      ],
+      "oneliner": "Drag, fold, and export polyhedron nets in the browser using a clean SVG and JavaScript implementation."
+    },
+    {
+      "title": "Searchable Arm architecture reference",
+      "urls": [
+        "https://arm.jonpalmisc.com/?date=20261214"
+      ],
+      "oneliner": "Fast unofficial Armv8-A and Armv9-A reference lets you search instructions and registers without digging through PDFs."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "local",
+    "verified",
+    "instant"
+  ],
+  "tokenUsage": {
+    "promptTokens": 22562,
+    "completionTokens": 655,
+    "totalTokens": 23217,
+    "costUsd": 0.06623
+  }
+}

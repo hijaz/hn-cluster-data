@@ -1,95 +1,94 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T03:56:24.694498+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:38:36.716237+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 35,
+  "totalItemsConsidered": 112,
   "items": [
     {
-      "title": "Robot taps apps without APIs",
+      "title": "Verified UDP filters at the edge",
       "urls": [
-        "https://github.com/physiclaw/PhysiClaw"
+        "https://blog.cloudflare.com/programmable-flow-protection-ga/"
       ],
-      "oneliner": "Open robot rig physically drives iPhone apps with a stylus when no API, ADB, or automation hook exists."
+      "oneliner": "Write C-based UDP packet filters, compile to eBPF, and block custom-protocol DDoS traffic before it hits origin."
     },
     {
-      "title": "Browser Lisp machine emulator runs",
+      "title": "MacBook keystrokes via motion sensors",
       "urls": [
-        "https://stass.github.io/webcadr/"
+        "https://github.com/ds-kimi/keytremor"
       ],
-      "oneliner": "Run the MIT CADR Lisp Machine in your browser, upload code, and explore historical AI tooling interactively."
+      "oneliner": "Clone this proof-of-concept to recover 88% of typed characters from Apple Silicon motion sensor vibrations."
     },
     {
-      "title": "1994 photographic VR source code",
+      "title": "LLM inference memory sizing calculator",
       "urls": [
-        "https://colo.to/vtv.html"
+        "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
       ],
-      "oneliner": "Original source shows how photographic VR hit 30 FPS on a 90 MHz Pentium using fixed-point dewarping."
+      "oneliner": "Estimate GPU memory for context length, batch size, and precision before wasting hours on impossible local deployments."
     },
     {
-      "title": "macOS boots on OnePlus tablet",
+      "title": "Faster Top-K SQL in DataFusion",
       "urls": [
-        "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+        "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/"
       ],
-      "oneliner": "Repo documents native macOS dual-boot on OnePlus Pad 2 Pro with touch and stylus support."
+      "oneliner": "Benchmark-backed query optimization shows partitioned Top-K runs 3.08x to 5.32x faster than sort-heavy plans."
     },
     {
-      "title": "Deterministic torrents for model weights",
+      "title": "A faster Rust code formatter",
       "urls": [
-        "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        "https://spirali.github.io/blog/apfmt/"
       ],
-      "oneliner": "Packing spec standardizes BitTorrent infohashes for open-weight models so different tools generate identical swarms."
+      "oneliner": "Experimental Rust formatter runs 2x to 4x faster than rustfmt and preserves comments better on multicore machines."
     },
     {
-      "title": "New server setup checklist",
+      "title": "SIMD ASCII validation in Rust",
       "urls": [
-        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+        "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
       ],
-      "oneliner": "Practical Debian-first checklist covers DNS, SSH keys, users, locales, updates, and dotfiles for clean self-hosted setups."
+      "oneliner": "Hands-on Rust benchmarking shows SIMD ASCII validation exceeding 114 GB/s versus 1.2 GiB/s for naive checks."
     },
     {
-      "title": "SPF migration mistake walkthrough",
+      "title": "Text language that targets Scratch",
       "urls": [
-        "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+        "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html"
       ],
-      "oneliner": "Short security writeup shows how stale SPF records enable spoofing after host moves, with a fix you can apply today."
+      "oneliner": "Use variables, loops, and functions in a text syntax that compiles directly into runnable Scratch projects."
     },
     {
-      "title": "Benchmark on coding agent plugins",
+      "title": "Offline Japanese pitch accent predictor",
       "urls": [
-        "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+        "https://google.github.io/mecari/"
       ],
-      "oneliner": "Hands-on benchmark notes when coding-agent plugins reduce issue resolution rates and argues for scriptable exit-code workflows."
+      "oneliner": "Open-source pronunciation tool runs offline with downloadable models for Japanese reading and pitch accent prediction."
     },
     {
-      "title": "Production AI traffic cost breakdown",
+      "title": "Interactive polyhedra nets in SVG",
       "urls": [
-        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-        "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
+        "https://erdos.dev/polyhedra/#cuboctahedron"
       ],
-      "oneliner": "Vercel's production AI report shows open-weight models handled 62% of tokens while consuming only 31% of spend."
+      "oneliner": "Drag, fold, and export polyhedron nets in the browser using a clean SVG and JavaScript implementation."
     },
     {
-      "title": "Teacher-student ads ranking tutorial",
+      "title": "Searchable Arm architecture reference",
       "urls": [
-        "https://careersatdoordash.com/blog/small-language-models-to-serve-more-relevant-doordash-search-ads/"
+        "https://arm.jonpalmisc.com/?date=20261214"
       ],
-      "oneliner": "DoorDash explains how a larger model labels data to train a smaller ad-ranking model for cheaper production inference."
+      "oneliner": "Fast unofficial Armv8-A and Armv9-A reference lets you search instructions and registers without digging through PDFs."
     }
   ],
   "keywords": [
     "shipped",
-    "offline",
     "blazing",
+    "offline",
     "open",
     "local",
-    "instant",
-    "unlocked"
+    "verified",
+    "instant"
   ],
   "tokenUsage": {
-    "promptTokens": 7667,
-    "completionTokens": 660,
-    "totalTokens": 8327,
-    "costUsd": 0.0290675
+    "promptTokens": 22562,
+    "completionTokens": 655,
+    "totalTokens": 23217,
+    "costUsd": 0.06623
   }
 }
