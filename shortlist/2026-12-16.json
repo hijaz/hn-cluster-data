@@ -1,105 +1,112 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:17:03.594335+00:00",
+  "generated_at": "2026-12-16T21:47:47.137520+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 30,
+  "totalItemsConsidered": 120,
   "items": [
     {
-      "title": "Google shipped Gemini Decision 2",
+      "title": "Google shipped four Gemini models",
       "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
       ],
-      "oneliner": "Gemini Decision 2 scored 79 on Artificial Analysis. Better routing and multimodal judgment now look production-ready.",
+      "oneliner": "Google shipped Live, Duplex, Decision 2, and Titanium, signaling a full-stack push from voice UX to cyber defense.",
       "emoji": "🤖"
     },
     {
-      "title": "OpenPilot 1.0 unified the driving stack",
+      "title": "DeepSeek Flash posted strong coding economics",
       "urls": [
-        "https://blog.comma.ai/openpilot1.0/"
+        "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "https://www.youtube.com/watch?v=rU0xSQEai6g",
+        "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+        "https://www.youtube.com/watch?v=sJ4Kj0Lc-Ng"
       ],
-      "oneliner": "Comma trained one driving model on 10 million minutes and shipped support for 335 cars. End-to-end autonomy keeps spreading.",
-      "emoji": "🧠"
-    },
-    {
-      "title": "Lyria 4 moved toward co-production",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-      ],
-      "oneliner": "Lyria 4 plans songs before generating them, which is the real shift from toy music demos to editable workflows.",
+      "oneliner": "DeepSeek V4.1 Flash hit 87.6% on Requesty coding tasks at $0.13 per solve, putting price pressure on premium models.",
       "emoji": "⚡"
     },
     {
-      "title": "An iOS zero-day was published",
+      "title": "Meta launched Muse Ember 1.1",
       "urls": [
-        "https://github.com/lostfnm/hotd0g"
+        "https://dev.meta.ai/models/muse-ember"
       ],
-      "oneliner": "A researcher dropped iOS zero-day code on GitHub after Apple stayed silent. Disclosure deadlocks are now user risk.",
-      "emoji": "⚠️"
+      "oneliner": "Meta positioned Muse Ember 1.1 for high-volume agents, betting enterprises want multimodal throughput more than frontier mystique.",
+      "emoji": "🧠"
     },
     {
-      "title": "AI attack tools hit neglected systems",
+      "title": "Redis confirmed a customer data breach",
       "urls": [
-        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
       ],
-      "oneliner": "Krebs reports AI attack kits are automating breach work against forgotten edge systems. Tech debt just got an adversary.",
+      "oneliner": "Redis says attackers stole 8.4 MB of backups from 26 customer databases, a reminder dev systems are production risk.",
       "emoji": "🔐"
     },
     {
-      "title": "A preprint challenged elliptic curve assumptions",
+      "title": "Two iOS security failures surfaced",
       "urls": [
-        "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+        "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "https://github.com/lostfnm/hotd0g"
       ],
-      "oneliner": "A preprint claims elliptic curve discrete logs in L[1/2] time. If it holds, modern cryptography needs a rewrite.",
+      "oneliner": "One iOS bug bypassed camera denial, another zero-day escaped the sandbox, and both expose Apple's permission model strain.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "AI attack tooling hit the real world",
+      "urls": [
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+      ],
+      "oneliner": "AI attack platforms are automating exploit chains against neglected systems, and Missouri already declared a cyber emergency.",
       "emoji": "🐛"
     },
     {
-      "title": "LLMs got practical for compression",
+      "title": "Google accepted a $1 billion settlement",
       "urls": [
-        "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
       ],
-      "oneliner": "Voyage says ilogs delivers 26x faster lossless text compression and 1.4x better ratios. Agent logs just became cheaper.",
-      "emoji": "💻"
+      "oneliner": "Google will pay $1 billion and let schools disable AI mode, showing student data governance now has real teeth.",
+      "emoji": "📊"
     },
     {
-      "title": "CUDA binaries ran on AMD",
+      "title": "A Rust runtime targets CUDA on AMD",
       "urls": [
         "https://github.com/cleett/amda"
       ],
-      "oneliner": "AMDA runs CUDA binaries on AMD GPUs without ROCm in 10 MB of Rust. Nvidia lock-in keeps weakening.",
-      "emoji": "🏭"
+      "oneliner": "AMDA runs CUDA binaries on AMD GPUs without ROCm, which could loosen Nvidia's software lock on inference stacks.",
+      "emoji": "💻"
     },
     {
-      "title": "Fly upgraded stateful microVM workflows",
+      "title": "LLM SDKs bloated Go binaries",
       "urls": [
-        "https://docs.fly.io/sprites/sprites-2/overview"
+        "https://jo3-l.dev/posts/chonky-sdk/"
       ],
-      "oneliner": "Sprites 2 adds checkpoints, per-service URLs, and internal networking. Stateful ephemeral environments are getting much more usable.",
+      "oneliner": "Adding OpenAI and Anthropic SDKs inflated a Go binary by 75 MB, a costly tax on supposedly simple integrations.",
       "emoji": "🛠️"
     },
     {
-      "title": "LLM SDK bloat exposed hidden costs",
+      "title": "LLM compression got materially faster",
       "urls": [
-        "https://jo3-l.dev/posts/chonky-sdk/",
-        "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+        "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
       ],
-      "oneliner": "One Go binary grew by 75 MB from OpenAI and Anthropic SDKs. AI integration costs now include deployment pain.",
+      "oneliner": "Voyage says ilogs makes LLM-based lossless compression 26x faster and 1.4x better, which matters for exploding agent logs.",
       "emoji": "💰"
     }
   ],
   "keywords": [
-    "weaponized",
+    "cracked",
     "surpassed",
-    "metered",
+    "weaponized",
     "autonomy",
+    "scarcity",
     "leaked",
-    "consolidation",
-    "scarcity"
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 7688,
-    "completionTokens": 783,
-    "totalTokens": 8471,
-    "costUsd": 0.030965
+    "promptTokens": 26953,
+    "completionTokens": 803,
+    "totalTokens": 27756,
+    "costUsd": 0.0794275
   }
 }

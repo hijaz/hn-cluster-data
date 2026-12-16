@@ -1,94 +1,94 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T06:17:17.530947+00:00",
+  "generated_at": "2026-12-16T21:47:55.873442+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 30,
+  "totalItemsConsidered": 120,
   "items": [
     {
-      "title": "CUDA binaries on AMD",
+      "title": "Run CUDA binaries on AMD",
       "urls": [
         "https://github.com/cleett/amda"
       ],
-      "oneliner": "Pure Rust runtime runs CUDA binaries on AMD GPUs without ROCm, with benchmarks showing faster token throughput than stock ROCm."
+      "oneliner": "Pure Rust runtime runs CUDA binaries on AMD GPUs without ROCm, with benchmarks beating stock ROCm on some workloads."
     },
     {
-      "title": "A faster C++ allocator",
+      "title": "Use an open desktop AI agent",
+      "urls": [
+        "https://github.com/saadkamal/opensky"
+      ],
+      "oneliner": "Cross-platform desktop agent uses voice or text to click, type, and control apps across multiple windows."
+    },
+    {
+      "title": "Train tiny transformers from scratch",
+      "urls": [
+        "https://github.com/kaicianflone/LoomNano"
+      ],
+      "oneliner": "Three small transformer implementations include training and evaluation code, making architecture experiments runnable on modest hardware."
+    },
+    {
+      "title": "Swap in a faster memory allocator",
       "urls": [
         "https://github.com/rfgplk/fibmalloc"
       ],
-      "oneliner": "Header-only C++23 allocator targets low-latency workloads and gives systems engineers a drop-in alternative to general-purpose mallocs."
+      "oneliner": "Header-only C++23 allocator targets low-latency workloads with Fibonacci size classes and easy integration into existing codebases."
     },
     {
-      "title": "Better shell history sync",
+      "title": "Turn a DOS PC into terminal",
       "urls": [
-        "https://swissmakers.ch/en/shell-history-atuin/"
+        "https://luke8086.dev/neonterm/"
       ],
-      "oneliner": "SQLite-backed shell history adds fuzzy search, cross-device sync, and end-to-end encryption for bash, zsh, fish, and nushell."
+      "oneliner": "DOS terminal emulator gives old 286-era machines Unicode and xterm compatibility for modern Unix serial consoles."
     },
     {
-      "title": "Ruby rebuilt in Zig",
+      "title": "Explore a Ruby runtime in Zig",
       "urls": [
         "https://github.com/tenderlove/zruby"
       ],
-      "oneliner": "Experimental Ruby implementation in Zig explores moving GC, green threads, and parallel Ractors for engineers tracking language runtime design."
+      "oneliner": "Experimental Ruby implementation in Zig uses Prism and MMTk, offering a real codebase for VM and GC hackers."
     },
     {
-      "title": "USB mouse reverse engineering walkthrough",
-      "urls": [
-        "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/"
-      ],
-      "oneliner": "Hands-on teardown shows how to inspect USB traffic and reverse engineer mouse features when vendor tooling is Windows-only."
-    },
-    {
-      "title": "iOS exploit proof of concept",
-      "urls": [
-        "https://github.com/lostfnm/hotd0g"
-      ],
-      "oneliner": "Public proof-of-concept repo lets security researchers inspect and reproduce an iOS zero-day disclosure with runnable exploit code."
-    },
-    {
-      "title": "Ephemeral app environments on Fly",
+      "title": "Fork lightweight stateful app sandboxes",
       "urls": [
         "https://docs.fly.io/sprites/sprites-2/overview"
       ],
-      "oneliner": "Fly's Sprites 2 docs show how to fork checkpointed app environments with per-service URLs, internal networking, and custom containers."
+      "oneliner": "Fly.io Sprites 2 adds checkpoint forking, per-service URLs, internal networking, and custom containers for stateful workloads."
     },
     {
-      "title": "Offline messaging over sound",
+      "title": "Upgrade shell history with sync",
       "urls": [
-        "https://sparkyniner.github.io/undertone/"
+        "https://swissmakers.ch/en/shell-history-atuin/"
       ],
-      "oneliner": "Experimental app sends encrypted nearby messages over near-ultrasonic audio, useful for offline peer-to-peer communication experiments."
+      "oneliner": "Open-source shell history tool stores commands in SQLite and syncs them across machines with end-to-end encryption."
     },
     {
-      "title": "Why Go AI SDKs bloat",
+      "title": "Compare databases with better signals",
       "urls": [
-        "https://jo3-l.dev/posts/chonky-sdk/"
+        "https://brandur.org/fragments/db-rankings"
       ],
-      "oneliner": "Detailed teardown shows Anthropic and OpenAI Go SDKs adding 75 MB, helping teams choose leaner API client strategies."
+      "oneliner": "Alternative DB ranking aggregates multiple popularity proxies, giving engineers a more practical way to compare database adoption."
     },
     {
-      "title": "ECC discrete log preprint code",
+      "title": "Benchmark crypto on old CPUs",
       "urls": [
-        "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+        "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/"
       ],
-      "oneliner": "GitHub-hosted preprint gives cryptography engineers a concrete algorithm reference for elliptic curve discrete logarithms in subexponential time."
+      "oneliner": "Hands-on OpenSSL benchmarks show decade-old CPUs pushing AES-256 past 56 GB/s on 32 cores."
     }
   ],
   "keywords": [
     "shipped",
     "offline",
     "blazing",
-    "unlocked",
-    "local",
     "open",
-    "instant"
+    "native",
+    "instant",
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 7513,
-    "completionTokens": 668,
-    "totalTokens": 8181,
-    "costUsd": 0.0288025
+    "promptTokens": 26778,
+    "completionTokens": 643,
+    "totalTokens": 27421,
+    "costUsd": 0.07659
   }
 }
