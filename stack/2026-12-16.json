@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:17:17.530947+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 30,
+  "items": [
+    {
+      "title": "CUDA binaries on AMD",
+      "urls": [
+        "https://github.com/cleett/amda"
+      ],
+      "oneliner": "Pure Rust runtime runs CUDA binaries on AMD GPUs without ROCm, with benchmarks showing faster token throughput than stock ROCm."
+    },
+    {
+      "title": "A faster C++ allocator",
+      "urls": [
+        "https://github.com/rfgplk/fibmalloc"
+      ],
+      "oneliner": "Header-only C++23 allocator targets low-latency workloads and gives systems engineers a drop-in alternative to general-purpose mallocs."
+    },
+    {
+      "title": "Better shell history sync",
+      "urls": [
+        "https://swissmakers.ch/en/shell-history-atuin/"
+      ],
+      "oneliner": "SQLite-backed shell history adds fuzzy search, cross-device sync, and end-to-end encryption for bash, zsh, fish, and nushell."
+    },
+    {
+      "title": "Ruby rebuilt in Zig",
+      "urls": [
+        "https://github.com/tenderlove/zruby"
+      ],
+      "oneliner": "Experimental Ruby implementation in Zig explores moving GC, green threads, and parallel Ractors for engineers tracking language runtime design."
+    },
+    {
+      "title": "USB mouse reverse engineering walkthrough",
+      "urls": [
+        "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/"
+      ],
+      "oneliner": "Hands-on teardown shows how to inspect USB traffic and reverse engineer mouse features when vendor tooling is Windows-only."
+    },
+    {
+      "title": "iOS exploit proof of concept",
+      "urls": [
+        "https://github.com/lostfnm/hotd0g"
+      ],
+      "oneliner": "Public proof-of-concept repo lets security researchers inspect and reproduce an iOS zero-day disclosure with runnable exploit code."
+    },
+    {
+      "title": "Ephemeral app environments on Fly",
+      "urls": [
+        "https://docs.fly.io/sprites/sprites-2/overview"
+      ],
+      "oneliner": "Fly's Sprites 2 docs show how to fork checkpointed app environments with per-service URLs, internal networking, and custom containers."
+    },
+    {
+      "title": "Offline messaging over sound",
+      "urls": [
+        "https://sparkyniner.github.io/undertone/"
+      ],
+      "oneliner": "Experimental app sends encrypted nearby messages over near-ultrasonic audio, useful for offline peer-to-peer communication experiments."
+    },
+    {
+      "title": "Why Go AI SDKs bloat",
+      "urls": [
+        "https://jo3-l.dev/posts/chonky-sdk/"
+      ],
+      "oneliner": "Detailed teardown shows Anthropic and OpenAI Go SDKs adding 75 MB, helping teams choose leaner API client strategies."
+    },
+    {
+      "title": "ECC discrete log preprint code",
+      "urls": [
+        "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+      ],
+      "oneliner": "GitHub-hosted preprint gives cryptography engineers a concrete algorithm reference for elliptic curve discrete logarithms in subexponential time."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "unlocked",
+    "local",
+    "open",
+    "instant"
+  ],
+  "tokenUsage": {
+    "promptTokens": 7513,
+    "completionTokens": 668,
+    "totalTokens": 8181,
+    "costUsd": 0.0288025
+  }
+}

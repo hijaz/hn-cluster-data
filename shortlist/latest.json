@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:38:27.967509+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:17:03.594335+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 112,
+  "totalItemsConsidered": 30,
   "items": [
     {
-      "title": "OpenAI shipped faster desktop task automation",
+      "title": "Google shipped Gemini Decision 2",
       "urls": [
-        "https://openai.com/index/meet-skydive/",
-        "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
       ],
-      "oneliner": "OpenAI says Skydive cuts desktop task time from 11 minutes to 2, making agent UX finally feel operational.",
+      "oneliner": "Gemini Decision 2 scored 79 on Artificial Analysis. Better routing and multimodal judgment now look production-ready.",
       "emoji": "🤖"
     },
     {
-      "title": "DeepSeek upgraded its Flash model",
+      "title": "OpenPilot 1.0 unified the driving stack",
       "urls": [
-        "https://api-docs.deepseek.com/zh-cn/updates/"
+        "https://blog.comma.ai/openpilot1.0/"
       ],
-      "oneliner": "DeepSeek V4.1 Flash adds file input and web scraping, pushing open model competition toward practical agent workflows.",
+      "oneliner": "Comma trained one driving model on 10 million minutes and shipped support for 335 cars. End-to-end autonomy keeps spreading.",
       "emoji": "🧠"
     },
     {
-      "title": "Google expanded Gemini into an agent",
+      "title": "Lyria 4 moved toward co-production",
       "urls": [
-        "https://gemini.google/overview/agent/"
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
       ],
-      "oneliner": "Google's Gemini Agent now works across voice, camera, and screen sharing, signaling multimodal assistants are becoming default interfaces.",
+      "oneliner": "Lyria 4 plans songs before generating them, which is the real shift from toy music demos to editable workflows.",
       "emoji": "⚡"
     },
     {
-      "title": "MacBook sensors can leak keystrokes",
+      "title": "An iOS zero-day was published",
       "urls": [
-        "https://github.com/ds-kimi/keytremor"
+        "https://github.com/lostfnm/hotd0g"
       ],
-      "oneliner": "Researchers recovered nearly 88% of typed characters from Apple Silicon motion sensors without permissions, which is a nasty side channel.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "Rust ECDSA bug can expose private keys",
-      "urls": [
-        "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
-      ],
-      "oneliner": "RustSec says ecdsa 0.17.0 and earlier can leak P-521 private keys through nonce reuse, so patch immediately.",
+      "oneliner": "A researcher dropped iOS zero-day code on GitHub after Apple stayed silent. Disclosure deadlocks are now user risk.",
       "emoji": "⚠️"
     },
     {
-      "title": "Weak keys from a popular generator surfaced",
+      "title": "AI attack tools hit neglected systems",
       "urls": [
-        "https://dram.page/p/allkeysgenerator-weak/"
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
       ],
-      "oneliner": "If you ever used allkeysgenerator for JWT or encryption secrets, rotate them now because many keys were predictably structured.",
+      "oneliner": "Krebs reports AI attack kits are automating breach work against forgotten edge systems. Tech debt just got an adversary.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "A preprint challenged elliptic curve assumptions",
+      "urls": [
+        "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+      ],
+      "oneliner": "A preprint claims elliptic curve discrete logs in L[1/2] time. If it holds, modern cryptography needs a rewrite.",
       "emoji": "🐛"
     },
     {
-      "title": "France disclosed a Treasury cyber intrusion",
+      "title": "LLMs got practical for compression",
       "urls": [
-        "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+        "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
       ],
-      "oneliner": "France's Treasury says attackers exploited a critical Microsoft app flaw, another reminder that public sector patch windows stay too wide.",
-      "emoji": "🔍"
+      "oneliner": "Voyage says ilogs delivers 26x faster lossless text compression and 1.4x better ratios. Agent logs just became cheaper.",
+      "emoji": "💻"
     },
     {
-      "title": "Cloudflare shipped programmable UDP filtering",
+      "title": "CUDA binaries ran on AMD",
       "urls": [
-        "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+        "https://github.com/cleett/amda"
       ],
-      "oneliner": "Cloudflare now lets customers deploy verified C as eBPF for custom UDP filtering, which is huge for game and media defenses.",
+      "oneliner": "AMDA runs CUDA binaries on AMD GPUs without ROCm in 10 MB of Rust. Nvidia lock-in keeps weakening.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Fly upgraded stateful microVM workflows",
+      "urls": [
+        "https://docs.fly.io/sprites/sprites-2/overview"
+      ],
+      "oneliner": "Sprites 2 adds checkpoints, per-service URLs, and internal networking. Stateful ephemeral environments are getting much more usable.",
       "emoji": "🛠️"
     },
     {
-      "title": "Go maintainers flagged LLM code pressure",
+      "title": "LLM SDK bloat exposed hidden costs",
       "urls": [
-        "https://go.dev/blog/llm-era"
+        "https://jo3-l.dev/posts/chonky-sdk/",
+        "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
       ],
-      "oneliner": "The Go team says change lists doubled while success rates fell, quantifying the hidden maintainer tax of LLM-generated patches.",
-      "emoji": "📦"
-    },
-    {
-      "title": "Kodiak started commercial driverless freight runs",
-      "urls": [
-        "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
-      ],
-      "oneliner": "Kodiak is hauling Ikea freight driverlessly between Dallas and Houston, which means autonomy is moving from demos to revenue.",
-      "emoji": "🏭"
+      "oneliner": "One Go binary grew by 75 MB from OpenAI and Anthropic SDKs. AI integration costs now include deployment pain.",
+      "emoji": "💰"
     }
   ],
   "keywords": [
     "weaponized",
     "surpassed",
-    "leaked",
+    "metered",
     "autonomy",
-    "scarcity",
-    "crackdown",
-    "consolidation"
+    "leaked",
+    "consolidation",
+    "scarcity"
   ],
   "tokenUsage": {
-    "promptTokens": 22737,
-    "completionTokens": 784,
-    "totalTokens": 23521,
-    "costUsd": 0.06860250000000001
+    "promptTokens": 7688,
+    "completionTokens": 783,
+    "totalTokens": 8471,
+    "costUsd": 0.030965
   }
 }

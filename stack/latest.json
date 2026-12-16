@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T10:38:36.716237+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T06:17:17.530947+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 112,
+  "totalItemsConsidered": 30,
   "items": [
     {
-      "title": "Verified UDP filters at the edge",
+      "title": "CUDA binaries on AMD",
       "urls": [
-        "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+        "https://github.com/cleett/amda"
       ],
-      "oneliner": "Write C-based UDP packet filters, compile to eBPF, and block custom-protocol DDoS traffic before it hits origin."
+      "oneliner": "Pure Rust runtime runs CUDA binaries on AMD GPUs without ROCm, with benchmarks showing faster token throughput than stock ROCm."
     },
     {
-      "title": "MacBook keystrokes via motion sensors",
+      "title": "A faster C++ allocator",
       "urls": [
-        "https://github.com/ds-kimi/keytremor"
+        "https://github.com/rfgplk/fibmalloc"
       ],
-      "oneliner": "Clone this proof-of-concept to recover 88% of typed characters from Apple Silicon motion sensor vibrations."
+      "oneliner": "Header-only C++23 allocator targets low-latency workloads and gives systems engineers a drop-in alternative to general-purpose mallocs."
     },
     {
-      "title": "LLM inference memory sizing calculator",
+      "title": "Better shell history sync",
       "urls": [
-        "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+        "https://swissmakers.ch/en/shell-history-atuin/"
       ],
-      "oneliner": "Estimate GPU memory for context length, batch size, and precision before wasting hours on impossible local deployments."
+      "oneliner": "SQLite-backed shell history adds fuzzy search, cross-device sync, and end-to-end encryption for bash, zsh, fish, and nushell."
     },
     {
-      "title": "Faster Top-K SQL in DataFusion",
+      "title": "Ruby rebuilt in Zig",
       "urls": [
-        "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/"
+        "https://github.com/tenderlove/zruby"
       ],
-      "oneliner": "Benchmark-backed query optimization shows partitioned Top-K runs 3.08x to 5.32x faster than sort-heavy plans."
+      "oneliner": "Experimental Ruby implementation in Zig explores moving GC, green threads, and parallel Ractors for engineers tracking language runtime design."
     },
     {
-      "title": "A faster Rust code formatter",
+      "title": "USB mouse reverse engineering walkthrough",
       "urls": [
-        "https://spirali.github.io/blog/apfmt/"
+        "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/"
       ],
-      "oneliner": "Experimental Rust formatter runs 2x to 4x faster than rustfmt and preserves comments better on multicore machines."
+      "oneliner": "Hands-on teardown shows how to inspect USB traffic and reverse engineer mouse features when vendor tooling is Windows-only."
     },
     {
-      "title": "SIMD ASCII validation in Rust",
+      "title": "iOS exploit proof of concept",
       "urls": [
-        "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
+        "https://github.com/lostfnm/hotd0g"
       ],
-      "oneliner": "Hands-on Rust benchmarking shows SIMD ASCII validation exceeding 114 GB/s versus 1.2 GiB/s for naive checks."
+      "oneliner": "Public proof-of-concept repo lets security researchers inspect and reproduce an iOS zero-day disclosure with runnable exploit code."
     },
     {
-      "title": "Text language that targets Scratch",
+      "title": "Ephemeral app environments on Fly",
       "urls": [
-        "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html"
+        "https://docs.fly.io/sprites/sprites-2/overview"
       ],
-      "oneliner": "Use variables, loops, and functions in a text syntax that compiles directly into runnable Scratch projects."
+      "oneliner": "Fly's Sprites 2 docs show how to fork checkpointed app environments with per-service URLs, internal networking, and custom containers."
     },
     {
-      "title": "Offline Japanese pitch accent predictor",
+      "title": "Offline messaging over sound",
       "urls": [
-        "https://google.github.io/mecari/"
+        "https://sparkyniner.github.io/undertone/"
       ],
-      "oneliner": "Open-source pronunciation tool runs offline with downloadable models for Japanese reading and pitch accent prediction."
+      "oneliner": "Experimental app sends encrypted nearby messages over near-ultrasonic audio, useful for offline peer-to-peer communication experiments."
     },
     {
-      "title": "Interactive polyhedra nets in SVG",
+      "title": "Why Go AI SDKs bloat",
       "urls": [
-        "https://erdos.dev/polyhedra/#cuboctahedron"
+        "https://jo3-l.dev/posts/chonky-sdk/"
       ],
-      "oneliner": "Drag, fold, and export polyhedron nets in the browser using a clean SVG and JavaScript implementation."
+      "oneliner": "Detailed teardown shows Anthropic and OpenAI Go SDKs adding 75 MB, helping teams choose leaner API client strategies."
     },
     {
-      "title": "Searchable Arm architecture reference",
+      "title": "ECC discrete log preprint code",
       "urls": [
-        "https://arm.jonpalmisc.com/?date=20261214"
+        "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
       ],
-      "oneliner": "Fast unofficial Armv8-A and Armv9-A reference lets you search instructions and registers without digging through PDFs."
+      "oneliner": "GitHub-hosted preprint gives cryptography engineers a concrete algorithm reference for elliptic curve discrete logarithms in subexponential time."
     }
   ],
   "keywords": [
     "shipped",
-    "blazing",
     "offline",
-    "open",
+    "blazing",
+    "unlocked",
     "local",
-    "verified",
+    "open",
     "instant"
   ],
   "tokenUsage": {
-    "promptTokens": 22562,
-    "completionTokens": 655,
-    "totalTokens": 23217,
-    "costUsd": 0.06623
+    "promptTokens": 7513,
+    "completionTokens": 668,
+    "totalTokens": 8181,
+    "costUsd": 0.0288025
   }
 }
