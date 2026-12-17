@@ -1,112 +1,107 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:47:47.137520+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:21:24.282314+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 120,
+  "totalItemsConsidered": 48,
   "items": [
     {
-      "title": "Google shipped four Gemini models",
+      "title": "Google shipped a frontier cyber model",
       "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       ],
-      "oneliner": "Google shipped Live, Duplex, Decision 2, and Titanium, signaling a full-stack push from voice UX to cyber defense.",
+      "oneliner": "Google says Titanium hit 63.5 on ExploitBench PLUS and helped researchers find 100 plus zero-days in 48 hours.",
       "emoji": "🤖"
     },
     {
-      "title": "DeepSeek Flash posted strong coding economics",
+      "title": "Mistral pushed million-token models",
       "urls": [
-        "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-        "https://www.youtube.com/watch?v=rU0xSQEai6g",
-        "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-        "https://www.youtube.com/watch?v=sJ4Kj0Lc-Ng"
+        "https://twitter.com/MistralAI/status/2133584867233268201",
+        "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
       ],
-      "oneliner": "DeepSeek V4.1 Flash hit 87.6% on Requesty coding tasks at $0.13 per solve, putting price pressure on premium models.",
-      "emoji": "⚡"
-    },
-    {
-      "title": "Meta launched Muse Ember 1.1",
-      "urls": [
-        "https://dev.meta.ai/models/muse-ember"
-      ],
-      "oneliner": "Meta positioned Muse Ember 1.1 for high-volume agents, betting enterprises want multimodal throughput more than frontier mystique.",
+      "oneliner": "Mistral's new Flash and Nano models bring 1 million token context, making long-document workflows cheaper to productize.",
       "emoji": "🧠"
     },
     {
-      "title": "Redis confirmed a customer data breach",
+      "title": "Anthropic opened an AI biology catalog",
       "urls": [
-        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        "https://www.anthropic.com/conjectures"
       ],
-      "oneliner": "Redis says attackers stole 8.4 MB of backups from 26 customer databases, a reminder dev systems are production risk.",
-      "emoji": "🔐"
+      "oneliner": "Anthropic published tens of thousands of biology conjectures and attached up to $100 million, turning agents into research pipeline inputs.",
+      "emoji": "⚡"
     },
     {
-      "title": "Two iOS security failures surfaced",
+      "title": "Linux exposed a root bug",
       "urls": [
-        "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-        "https://github.com/lostfnm/hotd0g"
+        "https://seclists.org/oss-sec/2026/q4/1214"
       ],
-      "oneliner": "One iOS bug bypassed camera denial, another zero-day escaped the sandbox, and both expose Apple's permission model strain.",
+      "oneliner": "Dirty Wrap lets unprivileged users become root on kernels from v4.20 onward, so patching just became an infrastructure fire drill.",
       "emoji": "⚠️"
     },
     {
-      "title": "AI attack tooling hit the real world",
+      "title": "PHP patched a command injection flaw",
       "urls": [
-        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+        "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
       ],
-      "oneliner": "AI attack platforms are automating exploit chains against neglected systems, and Missouri already declared a cyber emergency.",
+      "oneliner": "PHP fixed a shell escaping bypass affecting 8.2, 8.3, and 8.6 lines, with legacy charsets turning input bugs into RCE.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "1Password had two security wake-up calls",
+      "urls": [
+        "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      ],
+      "oneliner": "A fake interview led to source access in 21 minutes, while separate autofill leakage showed password managers remain attack surfaces.",
       "emoji": "🐛"
     },
     {
-      "title": "Google accepted a $1 billion settlement",
+      "title": "Canada pushed a VPN out",
       "urls": [
-        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
       ],
-      "oneliner": "Google will pay $1 billion and let schools disable AI mode, showing student data governance now has real teeth.",
+      "oneliner": "Windscribe is leaving Canada after Bill C-22 mandated six months of metadata retention, making privacy products themselves surveillance targets.",
       "emoji": "📊"
     },
     {
-      "title": "A Rust runtime targets CUDA on AMD",
+      "title": "Go 1.28 sped up builds",
       "urls": [
-        "https://github.com/cleett/amda"
+        "https://go.dev/doc/go1.28"
       ],
-      "oneliner": "AMDA runs CUDA binaries on AMD GPUs without ROCm, which could loosen Nvidia's software lock on inference stacks.",
-      "emoji": "💻"
-    },
-    {
-      "title": "LLM SDKs bloated Go binaries",
-      "urls": [
-        "https://jo3-l.dev/posts/chonky-sdk/"
-      ],
-      "oneliner": "Adding OpenAI and Anthropic SDKs inflated a Go binary by 75 MB, a costly tax on supposedly simple integrations.",
+      "oneliner": "Go 1.28 RC promises 20 percent faster builds and adds revocation checks plus post-quantum moves that backend teams will notice.",
       "emoji": "🛠️"
     },
     {
-      "title": "LLM compression got materially faster",
+      "title": "OpenCode dropped Electron for Rust",
       "urls": [
-        "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+        "https://opencode.ai/changelog/v2.6.0"
       ],
-      "oneliner": "Voyage says ilogs makes LLM-based lossless compression 26x faster and 1.4x better, which matters for exploding agent logs.",
-      "emoji": "💰"
+      "oneliner": "OpenCode claims up to 100x faster performance and 40 MB RAM after rewriting in Rust, which is a shot at bloated AI tooling.",
+      "emoji": "💻"
+    },
+    {
+      "title": "A Gemini policy flag took production down",
+      "urls": [
+        "https://canarics.com/blog/google-suspended-our-gcp-project"
+      ],
+      "oneliner": "Google suspended an entire GCP project over a suspected Gemini terms violation, exposing the operational risk of single-vendor AI stacks.",
+      "emoji": "🌐"
     }
   ],
   "keywords": [
-    "cracked",
-    "surpassed",
     "weaponized",
+    "surpassed",
+    "leaked",
     "autonomy",
     "scarcity",
-    "leaked",
-    "consolidation"
+    "crackdown",
+    "compressing"
   ],
   "tokenUsage": {
-    "promptTokens": 26953,
-    "completionTokens": 803,
-    "totalTokens": 27756,
-    "costUsd": 0.0794275
+    "promptTokens": 10002,
+    "completionTokens": 808,
+    "totalTokens": 10810,
+    "costUsd": 0.037125
   }
 }

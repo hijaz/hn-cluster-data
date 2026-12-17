@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:21:31.599088+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 48,
+  "items": [
+    {
+      "title": "Open USB LiDAR sensor stack",
+      "urls": [
+        "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+      ],
+      "oneliner": "Clone firmware, schematics, and web visualizer for a USB-C LiDAR plus IMU sensor built for SLAM."
+    },
+    {
+      "title": "Hand-drawn UI controls for apps",
+      "urls": [
+        "https://www.drawably.dev/"
+      ],
+      "oneliner": "Dependency-free UI control set that gives web apps a sketch style without custom canvas code."
+    },
+    {
+      "title": "Go 1.28 release candidate notes",
+      "urls": [
+        "https://go.dev/doc/go1.28"
+      ],
+      "oneliner": "Hands-on release notes covering 20% faster builds, SIMD APIs, and post-quantum TLS changes you can test now."
+    },
+    {
+      "title": "PHP command injection advisory",
+      "urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      ],
+      "oneliner": "Security advisory with affected versions and mitigation details for a PHP shell escaping bypass on legacy charsets."
+    },
+    {
+      "title": "Linux kernel root exploit details",
+      "urls": [
+        "https://seclists.org/oss-sec/2026/q4/1214"
+      ],
+      "oneliner": "Public write-up explains a root privilege escalation affecting kernels since 4.20, with fixes and mitigations to apply."
+    },
+    {
+      "title": "Astigmatism-friendly coding font walkthrough",
+      "urls": [
+        "https://healeycodes.com/evolving-a-coding-font-for-astigmatism"
+      ],
+      "oneliner": "Practical build log shows how to design and test a coding font against a simulated astigmatism blur model."
+    },
+    {
+      "title": "Meta deployment workflow with Kargo",
+      "urls": [
+        "https://akuity.io/blog/how-meta-ships-app-updates-in-minutes-with-kargo-and-argo-cd"
+      ],
+      "oneliner": "Concrete GitOps case study shows how Kargo and Argo CD ship routine app updates in minutes."
+    },
+    {
+      "title": "Bot detection for AI agents",
+      "urls": [
+        "https://fingerprint.com/blog/how-to-detect-ai-agents/"
+      ],
+      "oneliner": "Practical guide explains how to detect AI agents in production traffic using browser and device fingerprint signals."
+    },
+    {
+      "title": "1Password breach technical analysis",
+      "urls": [
+        "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
+      ],
+      "oneliner": "Detailed incident report traces a stolen GitHub token attack path and offers concrete lessons for developer workstation security."
+    },
+    {
+      "title": "GCP suspension recovery playbook",
+      "urls": [
+        "https://canarics.com/blog/google-suspended-our-gcp-project"
+      ],
+      "oneliner": "Useful postmortem shows how one team restored service after a GCP suspension by moving workloads and emulating Firestore."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "instant",
+    "offline",
+    "open",
+    "native",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 9827,
+    "completionTokens": 647,
+    "totalTokens": 10474,
+    "costUsd": 0.034272500000000004
+  }
+}

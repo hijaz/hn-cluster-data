@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:21:24.282314+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 48,
+  "items": [
+    {
+      "title": "Google shipped a frontier cyber model",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      ],
+      "oneliner": "Google says Titanium hit 63.5 on ExploitBench PLUS and helped researchers find 100 plus zero-days in 48 hours.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Mistral pushed million-token models",
+      "urls": [
+        "https://twitter.com/MistralAI/status/2133584867233268201",
+        "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+      ],
+      "oneliner": "Mistral's new Flash and Nano models bring 1 million token context, making long-document workflows cheaper to productize.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Anthropic opened an AI biology catalog",
+      "urls": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "oneliner": "Anthropic published tens of thousands of biology conjectures and attached up to $100 million, turning agents into research pipeline inputs.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Linux exposed a root bug",
+      "urls": [
+        "https://seclists.org/oss-sec/2026/q4/1214"
+      ],
+      "oneliner": "Dirty Wrap lets unprivileged users become root on kernels from v4.20 onward, so patching just became an infrastructure fire drill.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "PHP patched a command injection flaw",
+      "urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      ],
+      "oneliner": "PHP fixed a shell escaping bypass affecting 8.2, 8.3, and 8.6 lines, with legacy charsets turning input bugs into RCE.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "1Password had two security wake-up calls",
+      "urls": [
+        "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      ],
+      "oneliner": "A fake interview led to source access in 21 minutes, while separate autofill leakage showed password managers remain attack surfaces.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Canada pushed a VPN out",
+      "urls": [
+        "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
+      ],
+      "oneliner": "Windscribe is leaving Canada after Bill C-22 mandated six months of metadata retention, making privacy products themselves surveillance targets.",
+      "emoji": "📊"
+    },
+    {
+      "title": "Go 1.28 sped up builds",
+      "urls": [
+        "https://go.dev/doc/go1.28"
+      ],
+      "oneliner": "Go 1.28 RC promises 20 percent faster builds and adds revocation checks plus post-quantum moves that backend teams will notice.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "OpenCode dropped Electron for Rust",
+      "urls": [
+        "https://opencode.ai/changelog/v2.6.0"
+      ],
+      "oneliner": "OpenCode claims up to 100x faster performance and 40 MB RAM after rewriting in Rust, which is a shot at bloated AI tooling.",
+      "emoji": "💻"
+    },
+    {
+      "title": "A Gemini policy flag took production down",
+      "urls": [
+        "https://canarics.com/blog/google-suspended-our-gcp-project"
+      ],
+      "oneliner": "Google suspended an entire GCP project over a suspected Gemini terms violation, exposing the operational risk of single-vendor AI stacks.",
+      "emoji": "🌐"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "leaked",
+    "autonomy",
+    "scarcity",
+    "crackdown",
+    "compressing"
+  ],
+  "tokenUsage": {
+    "promptTokens": 10002,
+    "completionTokens": 808,
+    "totalTokens": 10810,
+    "costUsd": 0.037125
+  }
+}
