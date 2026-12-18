@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T18:12:42.715003+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 71,
+  "items": [
+    {
+      "title": "Verified systems language with fast compiler",
+      "urls": [
+        "https://github.com/anthropics/rattle"
+      ],
+      "oneliner": "Rust-like language proves correctness down to binaries and ships a self-hosted optimizing backend for low-level verified systems code."
+    },
+    {
+      "title": "ESP32 runs LTE without modem",
+      "urls": [
+        "https://github.com/jonathanmuller/NoModem"
+      ],
+      "oneliner": "Turns a 5 dollar ESP32-S3 into an LTE endpoint using SDR software, with no modem chip or SIM card."
+    },
+    {
+      "title": "Lightweight open desktop AI agent",
+      "urls": [
+        "https://github.com/web-casa/divemakeup"
+      ],
+      "oneliner": "30 MB Go app adds local screen annotation and voice-guided desktop automation without Electron or vendor lock-in."
+    },
+    {
+      "title": "Offline-first terminal browser for everything",
+      "urls": [
+        "https://offpunk.net/index.html",
+        "https://ploum.net/2026-12-17-5years-offpunk.html"
+      ],
+      "oneliner": "Command-line browser caches web, Gemini, Gopher, and RSS content for fully offline reading and scripted research workflows."
+    },
+    {
+      "title": "Experimental Haskell typechecker you can study",
+      "urls": [
+        "https://artingh.com/posts/introducing-htc/index.html"
+      ],
+      "oneliner": "Readable Haskell typechecker maps implementation to formal rules, making advanced type-system experiments easier to extend and understand."
+    },
+    {
+      "title": "Practical guide to broken AI benchmarks",
+      "urls": [
+        "https://hamel.dev/blog/posts/benchmarks/"
+      ],
+      "oneliner": "Concrete benchmark teardown shows why model scores disagree and helps teams avoid bad eval-driven purchasing decisions."
+    },
+    {
+      "title": "Go adds post-quantum crypto defaults",
+      "urls": [
+        "https://go.dev/blog/go-256ecc-pqc"
+      ],
+      "oneliner": "Explains the Go versions, TLS changes, and checksum updates needed to start shipping post-quantum safer services now."
+    },
+    {
+      "title": "Tiny FPGA plus MCU board walkthrough",
+      "urls": [
+        "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html"
+      ],
+      "oneliner": "Detailed build log shows how to design a dense FPGA plus MCU module with KiCad and low-cost HDI fabrication."
+    },
+    {
+      "title": "Open blueprint for crisis communications",
+      "urls": [
+        "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/"
+      ],
+      "oneliner": "Security-focused architecture outlines a verifiable messaging system and invites engineers to contribute to the open implementation."
+    },
+    {
+      "title": "Modernized high-performance Scheme compiler",
+      "urls": [
+        "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt"
+      ],
+      "oneliner": "Revives the Stalin Scheme-to-C compiler, preserving a famously fast whole-program optimizer developers can still build and study."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "open",
+    "instant",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 16334,
+    "completionTokens": 658,
+    "totalTokens": 16992,
+    "costUsd": 0.050705
+  }
+}
