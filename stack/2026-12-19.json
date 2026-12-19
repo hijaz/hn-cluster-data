@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:20:15.881566+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 44,
+  "items": [
+    {
+      "title": "Sparse MoE inference on one GPU",
+      "urls": [
+        "https://github.com/V3sr/chonk.cpp"
+      ],
+      "oneliner": "Run 95B sparse MoE models on one RTX 3090 at 107.9 tok/s with speculative decoding and PCIe overlap."
+    },
+    {
+      "title": "Local agent model with downloadable weights",
+      "urls": [
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://www.youtube.com/watch?v=P54ykxsAJ-U"
+      ],
+      "oneliner": "Apache-licensed 30B multimodal agent model with downloadable weights, vLLM support, and benchmarks for coding and tool use."
+    },
+    {
+      "title": "WebRTC speech leakage research repo",
+      "urls": [
+        "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
+      ],
+      "oneliner": "Research repo and scripts show how encrypted WebRTC calls still leak speaking activity through packet timing metadata."
+    },
+    {
+      "title": "MIT license excluding one company",
+      "urls": [
+        "https://github.com/the-shop/mitnc"
+      ],
+      "oneliner": "Copy-paste license repo for shipping MIT-style code while explicitly excluding Anthropic and affiliates from using it."
+    },
+    {
+      "title": "Post-quantum SSH on GitLab",
+      "urls": [
+        "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+      ],
+      "oneliner": "Hands-on GitLab guide shows how to generate and use post-quantum SSH keys with current OpenSSH builds."
+    },
+    {
+      "title": "Torrent health triage for preservation",
+      "urls": [
+        "https://project-elyx.github.io/ATor/"
+      ],
+      "oneliner": "Live dashboard and seed generator help you pick endangered torrents to reseed based on available disk space."
+    },
+    {
+      "title": "Fresh PureDarwin system release",
+      "urls": [
+        "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html"
+      ],
+      "oneliner": "New PureDarwin release combines modern XNU, FreeBSD driver support, and Linux binary execution for low-level OS experimentation."
+    },
+    {
+      "title": "DIY handheld computer build repo",
+      "urls": [
+        "https://github.com/drcode/lisperati-1000-diy"
+      ],
+      "oneliner": "Build a handheld computer from 3D-printed parts and off-the-shelf components using detailed assembly instructions and files."
+    },
+    {
+      "title": "Batch bird photo identifier walkthrough",
+      "urls": [
+        "https://johnlian.net/posts/wingdex/"
+      ],
+      "oneliner": "Practical build log shows how to create a batch bird-ID app with EXIF parsing and Cloudflare deployment."
+    },
+    {
+      "title": "ThinkPad 220 teardown guide",
+      "urls": [
+        "https://justanotherelectronicsblog.com/?p=1331"
+      ],
+      "oneliner": "Step-by-step teardown guide helps you safely disassemble a ThinkPad 220 and organize parts for reassembly."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "open",
+    "instant",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 9440,
+    "completionTokens": 664,
+    "totalTokens": 10104,
+    "costUsd": 0.033560000000000006
+  }
+}

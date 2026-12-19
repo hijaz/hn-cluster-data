@@ -1,105 +1,107 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T18:12:30.240031+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:20:04.852655+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 71,
+  "totalItemsConsidered": 44,
   "items": [
     {
-      "title": "Mistral shipped two efficiency-first frontier models",
+      "title": "Meta shipped a local agentic coding model",
       "urls": [
-        "https://mistral.ai/news/mistral-5/"
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://www.youtube.com/watch?v=P54ykxsAJ-U"
       ],
-      "oneliner": "Mistral unveiled 95B Nano and 422B Flash open weights, pushing serious capability into cheaper deployment envelopes.",
+      "oneliner": "Meta's 30B Muse Glimmer 1.5 brings Apache-licensed agentic coding to one GPU, pushing serious local automation into reach.",
       "emoji": "🤖"
     },
     {
-      "title": "Google introduced Gemini Helium for production workloads",
+      "title": "Thinking Machines launched a multitasking interaction model",
       "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+        "https://thinkingmachines.ai/news/inkling-interaction/"
       ],
-      "oneliner": "Google says Gemini Helium cuts output tokens by over 40%, which matters because inference bills now dominate model choice.",
+      "oneliner": "Inkling Interaction handles live audio and video while doing background work, which is the interface shift product teams should watch.",
       "emoji": "🧠"
     },
     {
-      "title": "OpenAI added full-duplex video to GPT-Live",
+      "title": "Anthropic is funding AI-generated science experiments",
       "urls": [
-        "https://openai.com/index/introducing-gpt-live-1-2/"
+        "https://www.anthropic.com/conjectures",
+        "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
       ],
-      "oneliner": "GPT-Live-1.2 adds full-duplex video, turning multimodal agents from demo theater into something product teams can actually wire up.",
+      "oneliner": "Anthropic says Claude produced 2.3 million leads, narrowed to 270 conjectures, and is backing validation with up to $100 million.",
       "emoji": "⚡"
     },
     {
-      "title": "Apple patched a major macOS keychain flaw",
+      "title": "Ex-employees accused frontier labs of cutting safety",
       "urls": [
-        "https://seriot.ch/security/macos_securityd_system.html"
+        "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "https://twitter.com/mark_k/status/2134189805395120497"
       ],
-      "oneliner": "A macOS bug let any local process extract the System keychain master key, making post-exploit credential theft far too easy.",
+      "oneliner": "Former OpenAI and Anthropic staff say launch pressure beat safety, which makes evals and deployment gates look increasingly performative.",
       "emoji": "⚠️"
     },
     {
-      "title": "Keycloak exposed an account takeover path",
+      "title": "Redis confirmed a GitHub supply-chain breach",
       "urls": [
-        "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+        "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
       ],
-      "oneliner": "Keycloak's authentication bypass means identity infrastructure itself became the blast radius, so patching cannot wait for maintenance windows.",
+      "oneliner": "Hijacked engineer accounts pushed malicious CI workflows across nine repos, a reminder that signing keys are only as safe as GitHub.",
       "emoji": "🔐"
     },
     {
-      "title": "Contabo disclosed a badly handled hosting breach",
+      "title": "Encrypted WebRTC still leaks speaking activity",
       "urls": [
-        "https://chalmovsky.com/posts/contabo"
+        "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
       ],
-      "oneliner": "Contabo warned customers a month late and still lacked breach details, which is exactly how infrastructure trust evaporates.",
+      "oneliner": "Researchers showed packet metadata can reveal when you are talking on encrypted WebRTC calls, so transport encryption is not privacy.",
       "emoji": "🐛"
     },
     {
-      "title": "Germany approved mandatory IP address retention",
+      "title": "GitLab added post-quantum SSH on GitLab.com",
       "urls": [
-        "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+        "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
       ],
-      "oneliner": "Germany approved three months of ISP IP retention, giving law enforcement more leverage and privacy teams another compliance headache.",
-      "emoji": "📊"
-    },
-    {
-      "title": "Go is preparing developers for post-quantum crypto",
-      "urls": [
-        "https://go.dev/blog/go-256ecc-pqc"
-      ],
-      "oneliner": "Go added ML-DSA-44 signatures and post-quantum TLS support, signaling that migration planning is now an engineering task.",
+      "oneliner": "GitLab now supports hybrid post-quantum SSH keys, giving security teams a practical migration path before quantum panic becomes procurement.",
       "emoji": "💻"
     },
     {
-      "title": "Discord redesigned outage traffic shedding",
+      "title": "CockroachDB is closing future source releases",
       "urls": [
-        "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong"
+        "https://www.cockroachlabs.com/blog/source-code-protection/"
       ],
-      "oneliner": "Discord now ranks features into traffic tiers, a practical reminder that resilience starts with deciding what deserves to survive.",
-      "emoji": "🏭"
+      "oneliner": "Cockroach Labs will stop publishing new CockroachDB source, signaling that AI-era code scraping is reshaping open-core economics.",
+      "emoji": "📦"
     },
     {
-      "title": "Public AI benchmarks took another credibility hit",
+      "title": "Sparse MoE inference got much faster locally",
       "urls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
+        "https://github.com/V3sr/chonk.cpp"
       ],
-      "oneliner": "Benchmark scores still drive model spend, but wildly inconsistent grading means many leaderboard wins are procurement theater.",
+      "oneliner": "chonk.cpp hit 107.9 tok/s on one RTX 3090 with a 95B sparse model, which changes the local inference math.",
       "emoji": "🛠️"
+    },
+    {
+      "title": "Micron committed billions to AI memory packaging",
+      "urls": [
+        "https://micron.gcs-web.com/node/51301/pdf"
+      ],
+      "oneliner": "Micron's $25 billion HBM packaging facility targets 2031, underscoring that AI bottlenecks are now memory and packaging, not just GPUs.",
+      "emoji": "🏭"
     }
   ],
   "keywords": [
-    "cracked",
-    "racing",
-    "surveillance",
+    "weaponized",
+    "surpassed",
+    "leaked",
     "autonomy",
-    "patched",
     "scarcity",
-    "weaponized"
+    "crackdown",
+    "racing"
   ],
   "tokenUsage": {
-    "promptTokens": 16509,
-    "completionTokens": 775,
-    "totalTokens": 17284,
-    "costUsd": 0.0528975
+    "promptTokens": 9615,
+    "completionTokens": 822,
+    "totalTokens": 10437,
+    "costUsd": 0.0363675
   }
 }

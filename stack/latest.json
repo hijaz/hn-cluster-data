@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T18:12:42.715003+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:20:15.881566+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 71,
+  "totalItemsConsidered": 44,
   "items": [
     {
-      "title": "Verified systems language with fast compiler",
+      "title": "Sparse MoE inference on one GPU",
       "urls": [
-        "https://github.com/anthropics/rattle"
+        "https://github.com/V3sr/chonk.cpp"
       ],
-      "oneliner": "Rust-like language proves correctness down to binaries and ships a self-hosted optimizing backend for low-level verified systems code."
+      "oneliner": "Run 95B sparse MoE models on one RTX 3090 at 107.9 tok/s with speculative decoding and PCIe overlap."
     },
     {
-      "title": "ESP32 runs LTE without modem",
+      "title": "Local agent model with downloadable weights",
       "urls": [
-        "https://github.com/jonathanmuller/NoModem"
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://www.youtube.com/watch?v=P54ykxsAJ-U"
       ],
-      "oneliner": "Turns a 5 dollar ESP32-S3 into an LTE endpoint using SDR software, with no modem chip or SIM card."
+      "oneliner": "Apache-licensed 30B multimodal agent model with downloadable weights, vLLM support, and benchmarks for coding and tool use."
     },
     {
-      "title": "Lightweight open desktop AI agent",
+      "title": "WebRTC speech leakage research repo",
       "urls": [
-        "https://github.com/web-casa/divemakeup"
+        "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
       ],
-      "oneliner": "30 MB Go app adds local screen annotation and voice-guided desktop automation without Electron or vendor lock-in."
+      "oneliner": "Research repo and scripts show how encrypted WebRTC calls still leak speaking activity through packet timing metadata."
     },
     {
-      "title": "Offline-first terminal browser for everything",
+      "title": "MIT license excluding one company",
       "urls": [
-        "https://offpunk.net/index.html",
-        "https://ploum.net/2026-12-17-5years-offpunk.html"
+        "https://github.com/the-shop/mitnc"
       ],
-      "oneliner": "Command-line browser caches web, Gemini, Gopher, and RSS content for fully offline reading and scripted research workflows."
+      "oneliner": "Copy-paste license repo for shipping MIT-style code while explicitly excluding Anthropic and affiliates from using it."
     },
     {
-      "title": "Experimental Haskell typechecker you can study",
+      "title": "Post-quantum SSH on GitLab",
       "urls": [
-        "https://artingh.com/posts/introducing-htc/index.html"
+        "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
       ],
-      "oneliner": "Readable Haskell typechecker maps implementation to formal rules, making advanced type-system experiments easier to extend and understand."
+      "oneliner": "Hands-on GitLab guide shows how to generate and use post-quantum SSH keys with current OpenSSH builds."
     },
     {
-      "title": "Practical guide to broken AI benchmarks",
+      "title": "Torrent health triage for preservation",
       "urls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
+        "https://project-elyx.github.io/ATor/"
       ],
-      "oneliner": "Concrete benchmark teardown shows why model scores disagree and helps teams avoid bad eval-driven purchasing decisions."
+      "oneliner": "Live dashboard and seed generator help you pick endangered torrents to reseed based on available disk space."
     },
     {
-      "title": "Go adds post-quantum crypto defaults",
+      "title": "Fresh PureDarwin system release",
       "urls": [
-        "https://go.dev/blog/go-256ecc-pqc"
+        "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html"
       ],
-      "oneliner": "Explains the Go versions, TLS changes, and checksum updates needed to start shipping post-quantum safer services now."
+      "oneliner": "New PureDarwin release combines modern XNU, FreeBSD driver support, and Linux binary execution for low-level OS experimentation."
     },
     {
-      "title": "Tiny FPGA plus MCU board walkthrough",
+      "title": "DIY handheld computer build repo",
       "urls": [
-        "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html"
+        "https://github.com/drcode/lisperati-1000-diy"
       ],
-      "oneliner": "Detailed build log shows how to design a dense FPGA plus MCU module with KiCad and low-cost HDI fabrication."
+      "oneliner": "Build a handheld computer from 3D-printed parts and off-the-shelf components using detailed assembly instructions and files."
     },
     {
-      "title": "Open blueprint for crisis communications",
+      "title": "Batch bird photo identifier walkthrough",
       "urls": [
-        "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/"
+        "https://johnlian.net/posts/wingdex/"
       ],
-      "oneliner": "Security-focused architecture outlines a verifiable messaging system and invites engineers to contribute to the open implementation."
+      "oneliner": "Practical build log shows how to create a batch bird-ID app with EXIF parsing and Cloudflare deployment."
     },
     {
-      "title": "Modernized high-performance Scheme compiler",
+      "title": "ThinkPad 220 teardown guide",
       "urls": [
-        "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt"
+        "https://justanotherelectronicsblog.com/?p=1331"
       ],
-      "oneliner": "Revives the Stalin Scheme-to-C compiler, preserving a famously fast whole-program optimizer developers can still build and study."
+      "oneliner": "Step-by-step teardown guide helps you safely disassemble a ThinkPad 220 and organize parts for reassembly."
     }
   ],
   "keywords": [
@@ -87,9 +87,9 @@
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 16334,
-    "completionTokens": 658,
-    "totalTokens": 16992,
-    "costUsd": 0.050705
+    "promptTokens": 9440,
+    "completionTokens": 664,
+    "totalTokens": 10104,
+    "costUsd": 0.033560000000000006
   }
 }
