@@ -1,107 +1,104 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T17:20:04.852655+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T17:55:39.088771+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 44,
+  "totalItemsConsidered": 70,
   "items": [
     {
-      "title": "Meta shipped a local agentic coding model",
+      "title": "NVIDIA shipped a serious local coding agent",
       "urls": [
-        "https://dev.meta.ai/models/muse-glimmer",
-        "https://www.youtube.com/watch?v=P54ykxsAJ-U"
+        "https://www.youtube.com/watch?v=zUsZln3IyXE"
       ],
-      "oneliner": "Meta's 30B Muse Glimmer 1.5 brings Apache-licensed agentic coding to one GPU, pushing serious local automation into reach.",
+      "oneliner": "NVIDIA's 30B MoE coding agent trained across nearly one million environments makes local agentic development newly credible.",
       "emoji": "🤖"
     },
     {
-      "title": "Thinking Machines launched a multitasking interaction model",
+      "title": "TypeScript can finally understand non-code files",
       "urls": [
-        "https://thinkingmachines.ai/news/inkling-interaction/"
+        "https://colinhacks.com/essays/typescript-content-mappers"
       ],
-      "oneliner": "Inkling Interaction handles live audio and video while doing background work, which is the interface shift product teams should watch.",
-      "emoji": "🧠"
-    },
-    {
-      "title": "Anthropic is funding AI-generated science experiments",
-      "urls": [
-        "https://www.anthropic.com/conjectures",
-        "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
-      ],
-      "oneliner": "Anthropic says Claude produced 2.3 million leads, narrowed to 270 conjectures, and is backing validation with up to $100 million.",
+      "oneliner": "TypeScript 7.1 Content Mappers turn SQL, TOML, and more into first-class inputs, killing years of brittle codegen hacks.",
       "emoji": "⚡"
     },
     {
-      "title": "Ex-employees accused frontier labs of cutting safety",
+      "title": "A new GIF encoder beat incumbents",
       "urls": [
-        "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "https://twitter.com/mark_k/status/2134189805395120497"
+        "https://github.com/jordanful/supergif"
       ],
-      "oneliner": "Former OpenAI and Anthropic staff say launch pressure beat safety, which makes evals and deployment gates look increasingly performative.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "Redis confirmed a GitHub supply-chain breach",
-      "urls": [
-        "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
-      ],
-      "oneliner": "Hijacked engineer accounts pushed malicious CI workflows across nine repos, a reminder that signing keys are only as safe as GitHub.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "Encrypted WebRTC still leaks speaking activity",
-      "urls": [
-        "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
-      ],
-      "oneliner": "Researchers showed packet metadata can reveal when you are talking on encrypted WebRTC calls, so transport encryption is not privacy.",
-      "emoji": "🐛"
-    },
-    {
-      "title": "GitLab added post-quantum SSH on GitLab.com",
-      "urls": [
-        "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
-      ],
-      "oneliner": "GitLab now supports hybrid post-quantum SSH keys, giving security teams a practical migration path before quantum panic becomes procurement.",
-      "emoji": "💻"
-    },
-    {
-      "title": "CockroachDB is closing future source releases",
-      "urls": [
-        "https://www.cockroachlabs.com/blog/source-code-protection/"
-      ],
-      "oneliner": "Cockroach Labs will stop publishing new CockroachDB source, signaling that AI-era code scraping is reshaping open-core economics.",
-      "emoji": "📦"
-    },
-    {
-      "title": "Sparse MoE inference got much faster locally",
-      "urls": [
-        "https://github.com/V3sr/chonk.cpp"
-      ],
-      "oneliner": "chonk.cpp hit 107.9 tok/s on one RTX 3090 with a 95B sparse model, which changes the local inference math.",
+      "oneliner": "Supergif cuts GIF sizes by 26 to 32 percent versus gifski, FFmpeg, and gifsicle without obvious quality tradeoffs.",
       "emoji": "🛠️"
     },
     {
-      "title": "Micron committed billions to AI memory packaging",
+      "title": "1Password got breached through a fake interview",
       "urls": [
-        "https://micron.gcs-web.com/node/51301/pdf"
+        "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
       ],
-      "oneliner": "Micron's $25 billion HBM packaging facility targets 2031, underscoring that AI bottlenecks are now memory and packaging, not just GPUs.",
+      "oneliner": "A fake recruiter led to code execution, source theft, and customer data exposure at 1Password; endpoint trust is failing.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Compiler Explorer published a hack postmortem",
+      "urls": [
+        "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593"
+      ],
+      "oneliner": "Compiler Explorer was hacked over three days, a reminder that beloved developer infrastructure is still soft-target territory.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Anthropic's verified parser still had bugs",
+      "urls": [
+        "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      ],
+      "oneliner": "Three bugs in Anthropic's formally verified Rattle parser show proofs are only as useful as the specification.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Git 3.0 is preparing the SHA-256 switch",
+      "urls": [
+        "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/"
+      ],
+      "oneliner": "Git 3.0 will make SHA-256 the default, forcing teams to finally plan around compatibility and supply-chain integrity.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Ruby 4.1 cut memory at the right time",
+      "urls": [
+        "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+      ],
+      "oneliner": "Ruby 4.1 drops railsbench memory to 96MB, a timely optimization when AI demand is making RAM everyone else's problem.",
+      "emoji": "💰"
+    },
+    {
+      "title": "A tiny SLAM camera targets robotics builders",
+      "urls": [
+        "https://mightycamera.com/pro"
+      ],
+      "oneliner": "A $199 camera combining RGB, LiDAR, and visual-inertial odometry lowers the entry cost for serious robotics perception.",
       "emoji": "🏭"
+    },
+    {
+      "title": "Rust SIMD is maturing into real infrastructure",
+      "urls": [
+        "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
+      ],
+      "oneliner": "Fearless SIMD jumped from 30 to 150 direct dependents, signaling Rust performance tooling is becoming production-grade.",
+      "emoji": "📦"
     }
   ],
   "keywords": [
-    "weaponized",
-    "surpassed",
-    "leaked",
+    "cracked",
+    "racing",
+    "breached",
+    "obsolete",
     "autonomy",
     "scarcity",
-    "crackdown",
-    "racing"
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 9615,
-    "completionTokens": 822,
-    "totalTokens": 10437,
-    "costUsd": 0.0363675
+    "promptTokens": 16079,
+    "completionTokens": 792,
+    "totalTokens": 16871,
+    "costUsd": 0.0520775
   }
 }

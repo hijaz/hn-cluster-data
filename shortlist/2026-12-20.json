@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T17:55:39.088771+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 70,
+  "items": [
+    {
+      "title": "NVIDIA shipped a serious local coding agent",
+      "urls": [
+        "https://www.youtube.com/watch?v=zUsZln3IyXE"
+      ],
+      "oneliner": "NVIDIA's 30B MoE coding agent trained across nearly one million environments makes local agentic development newly credible.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "TypeScript can finally understand non-code files",
+      "urls": [
+        "https://colinhacks.com/essays/typescript-content-mappers"
+      ],
+      "oneliner": "TypeScript 7.1 Content Mappers turn SQL, TOML, and more into first-class inputs, killing years of brittle codegen hacks.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "A new GIF encoder beat incumbents",
+      "urls": [
+        "https://github.com/jordanful/supergif"
+      ],
+      "oneliner": "Supergif cuts GIF sizes by 26 to 32 percent versus gifski, FFmpeg, and gifsicle without obvious quality tradeoffs.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "1Password got breached through a fake interview",
+      "urls": [
+        "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+      ],
+      "oneliner": "A fake recruiter led to code execution, source theft, and customer data exposure at 1Password; endpoint trust is failing.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Compiler Explorer published a hack postmortem",
+      "urls": [
+        "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593"
+      ],
+      "oneliner": "Compiler Explorer was hacked over three days, a reminder that beloved developer infrastructure is still soft-target territory.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Anthropic's verified parser still had bugs",
+      "urls": [
+        "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      ],
+      "oneliner": "Three bugs in Anthropic's formally verified Rattle parser show proofs are only as useful as the specification.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Git 3.0 is preparing the SHA-256 switch",
+      "urls": [
+        "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/"
+      ],
+      "oneliner": "Git 3.0 will make SHA-256 the default, forcing teams to finally plan around compatibility and supply-chain integrity.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Ruby 4.1 cut memory at the right time",
+      "urls": [
+        "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+      ],
+      "oneliner": "Ruby 4.1 drops railsbench memory to 96MB, a timely optimization when AI demand is making RAM everyone else's problem.",
+      "emoji": "💰"
+    },
+    {
+      "title": "A tiny SLAM camera targets robotics builders",
+      "urls": [
+        "https://mightycamera.com/pro"
+      ],
+      "oneliner": "A $199 camera combining RGB, LiDAR, and visual-inertial odometry lowers the entry cost for serious robotics perception.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Rust SIMD is maturing into real infrastructure",
+      "urls": [
+        "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
+      ],
+      "oneliner": "Fearless SIMD jumped from 30 to 150 direct dependents, signaling Rust performance tooling is becoming production-grade.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "breached",
+    "obsolete",
+    "autonomy",
+    "scarcity",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 16079,
+    "completionTokens": 792,
+    "totalTokens": 16871,
+    "costUsd": 0.0520775
+  }
+}

@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T17:20:15.881566+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T17:55:46.276160+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 44,
+  "totalItemsConsidered": 70,
   "items": [
     {
-      "title": "Sparse MoE inference on one GPU",
+      "title": "Rust GIF encoder beats incumbents",
       "urls": [
-        "https://github.com/V3sr/chonk.cpp"
+        "https://github.com/jordanful/supergif"
       ],
-      "oneliner": "Run 95B sparse MoE models on one RTX 3090 at 107.9 tok/s with speculative decoding and PCIe overlap."
+      "oneliner": "Rust GIF encoder cuts file sizes 26 to 32 percent versus gifski, FFmpeg, and gifsicle in published benchmarks."
     },
     {
-      "title": "Local agent model with downloadable weights",
+      "title": "TypeScript can type non-code files",
       "urls": [
-        "https://dev.meta.ai/models/muse-glimmer",
-        "https://www.youtube.com/watch?v=P54ykxsAJ-U"
+        "https://colinhacks.com/essays/typescript-content-mappers"
       ],
-      "oneliner": "Apache-licensed 30B multimodal agent model with downloadable weights, vLLM support, and benchmarks for coding and tool use."
+      "oneliner": "Content Mapper API lets TypeScript import SQL, TOML, and other files with first-party type generation over JSON-RPC."
     },
     {
-      "title": "WebRTC speech leakage research repo",
+      "title": "Model pricing benchmark for Claude alternatives",
       "urls": [
-        "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak"
+        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
       ],
-      "oneliner": "Research repo and scripts show how encrypted WebRTC calls still leak speaking activity through packet timing metadata."
+      "oneliner": "Cost-per-task comparison shows where Claude API pricing loses to cheaper models for real developer workloads."
     },
     {
-      "title": "MIT license excluding one company",
+      "title": "Block Anthropic crawler traffic",
       "urls": [
-        "https://github.com/the-shop/mitnc"
+        "https://github.com/LEXUGE/robotic"
       ],
-      "oneliner": "Copy-paste license repo for shipping MIT-style code while explicitly excluding Anthropic and affiliates from using it."
+      "oneliner": "GitHub repo provides nftables and Cloudflare rules to block Anthropic IP ranges from hitting your sites."
     },
     {
-      "title": "Post-quantum SSH on GitLab",
+      "title": "Host a Gemini capsule cheaply",
       "urls": [
-        "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+        "https://brennan.day/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown/",
+        "https://gary.place/post/gemini-capsule/"
       ],
-      "oneliner": "Hands-on GitLab guide shows how to generate and use post-quantum SSH keys with current OpenSSH builds."
+      "oneliner": "Step-by-step guide shows how to publish a Gemini capsule with sourcehut, lowdown, and Markdown files."
     },
     {
-      "title": "Torrent health triage for preservation",
+      "title": "Hear how blind developers code",
       "urls": [
-        "https://project-elyx.github.io/ATor/"
+        "https://quin.fyi/posts/what-code-looks-like.html"
       ],
-      "oneliner": "Live dashboard and seed generator help you pick endangered torrents to reseed based on available disk space."
+      "oneliner": "Practical walkthrough explains indentation tones and screen reader cues blind programmers use to navigate real code."
     },
     {
-      "title": "Fresh PureDarwin system release",
+      "title": "Rust SIMD crate keeps improving",
       "urls": [
-        "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html"
+        "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
       ],
-      "oneliner": "New PureDarwin release combines modern XNU, FreeBSD driver support, and Linux binary execution for low-level OS experimentation."
+      "oneliner": "Fearless SIMD adds safer intrinsics, better masks, and widening ops for faster Rust kernels across SSE2 and WASM."
     },
     {
-      "title": "DIY handheld computer build repo",
+      "title": "Ruby 4.1 memory gains explained",
       "urls": [
-        "https://github.com/drcode/lisperati-1000-diy"
+        "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
       ],
-      "oneliner": "Build a handheld computer from 3D-printed parts and off-the-shelf components using detailed assembly instructions and files."
+      "oneliner": "Railsbench data shows Ruby 4.1 using 96MB, with GC and hash changes cutting memory by 18.4MB."
     },
     {
-      "title": "Batch bird photo identifier walkthrough",
+      "title": "Register allocation implemented in Datalog",
       "urls": [
-        "https://johnlian.net/posts/wingdex/"
+        "https://bernsteinbear.com/blog/lsra-datalog/"
       ],
-      "oneliner": "Practical build log shows how to create a batch bird-ID app with EXIF parsing and Cloudflare deployment."
+      "oneliner": "Deep technical tutorial builds a linear scan register allocator in Datalog, including liveness and control flow encoding."
     },
     {
-      "title": "ThinkPad 220 teardown guide",
+      "title": "Cancellation scripts for subscription traps",
       "urls": [
-        "https://justanotherelectronicsblog.com/?p=1331"
+        "https://github.com/hitxueliang/cancel-without-pain"
       ],
-      "oneliner": "Step-by-step teardown guide helps you safely disassemble a ThinkPad 220 and organize parts for reassembly."
+      "oneliner": "Open repo collects 51 direct cancellation links and refund dispute scripts you can reuse against dark patterns."
     }
   ],
   "keywords": [
     "shipped",
-    "offline",
     "blazing",
-    "open",
     "instant",
+    "unlocked",
     "local",
-    "unlocked"
+    "open",
+    "practical"
   ],
   "tokenUsage": {
-    "promptTokens": 9440,
-    "completionTokens": 664,
-    "totalTokens": 10104,
-    "costUsd": 0.033560000000000006
+    "promptTokens": 15904,
+    "completionTokens": 655,
+    "totalTokens": 16559,
+    "costUsd": 0.049585000000000004
   }
 }

@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T17:55:46.276160+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 70,
+  "items": [
+    {
+      "title": "Rust GIF encoder beats incumbents",
+      "urls": [
+        "https://github.com/jordanful/supergif"
+      ],
+      "oneliner": "Rust GIF encoder cuts file sizes 26 to 32 percent versus gifski, FFmpeg, and gifsicle in published benchmarks."
+    },
+    {
+      "title": "TypeScript can type non-code files",
+      "urls": [
+        "https://colinhacks.com/essays/typescript-content-mappers"
+      ],
+      "oneliner": "Content Mapper API lets TypeScript import SQL, TOML, and other files with first-party type generation over JSON-RPC."
+    },
+    {
+      "title": "Model pricing benchmark for Claude alternatives",
+      "urls": [
+        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      ],
+      "oneliner": "Cost-per-task comparison shows where Claude API pricing loses to cheaper models for real developer workloads."
+    },
+    {
+      "title": "Block Anthropic crawler traffic",
+      "urls": [
+        "https://github.com/LEXUGE/robotic"
+      ],
+      "oneliner": "GitHub repo provides nftables and Cloudflare rules to block Anthropic IP ranges from hitting your sites."
+    },
+    {
+      "title": "Host a Gemini capsule cheaply",
+      "urls": [
+        "https://brennan.day/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown/",
+        "https://gary.place/post/gemini-capsule/"
+      ],
+      "oneliner": "Step-by-step guide shows how to publish a Gemini capsule with sourcehut, lowdown, and Markdown files."
+    },
+    {
+      "title": "Hear how blind developers code",
+      "urls": [
+        "https://quin.fyi/posts/what-code-looks-like.html"
+      ],
+      "oneliner": "Practical walkthrough explains indentation tones and screen reader cues blind programmers use to navigate real code."
+    },
+    {
+      "title": "Rust SIMD crate keeps improving",
+      "urls": [
+        "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
+      ],
+      "oneliner": "Fearless SIMD adds safer intrinsics, better masks, and widening ops for faster Rust kernels across SSE2 and WASM."
+    },
+    {
+      "title": "Ruby 4.1 memory gains explained",
+      "urls": [
+        "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
+      ],
+      "oneliner": "Railsbench data shows Ruby 4.1 using 96MB, with GC and hash changes cutting memory by 18.4MB."
+    },
+    {
+      "title": "Register allocation implemented in Datalog",
+      "urls": [
+        "https://bernsteinbear.com/blog/lsra-datalog/"
+      ],
+      "oneliner": "Deep technical tutorial builds a linear scan register allocator in Datalog, including liveness and control flow encoding."
+    },
+    {
+      "title": "Cancellation scripts for subscription traps",
+      "urls": [
+        "https://github.com/hitxueliang/cancel-without-pain"
+      ],
+      "oneliner": "Open repo collects 51 direct cancellation links and refund dispute scripts you can reuse against dark patterns."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "instant",
+    "unlocked",
+    "local",
+    "open",
+    "practical"
+  ],
+  "tokenUsage": {
+    "promptTokens": 15904,
+    "completionTokens": 655,
+    "totalTokens": 16559,
+    "costUsd": 0.049585000000000004
+  }
+}
