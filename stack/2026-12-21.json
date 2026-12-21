@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:33:53.198829+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 65,
+  "items": [
+    {
+      "title": "YubiKey agent adds post-quantum SSH",
+      "urls": [
+        "https://words.filippo.io/yubikey-agent-pqc/"
+      ],
+      "oneliner": "CLI agent generates multiple post-quantum SSH keys on YubiKeys for mixed server support and safer long-term authentication."
+    },
+    {
+      "title": "Rust Temporal reaches stable v1.0",
+      "urls": [
+        "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
+      ],
+      "oneliner": "Production-ready Rust date-time library implements ECMAScript Temporal with time zones, calendars, UTF-16 parsing, and faster ZonedDateTime access."
+    },
+    {
+      "title": "Darktable adds film simulation and MCP",
+      "urls": [
+        "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+      ],
+      "oneliner": "Open-source RAW editor adds analog film tone mapping, better HDR alignment, and an MCP server for AI-driven editing workflows."
+    },
+    {
+      "title": "Vending-Bench 3 tests long-horizon agents",
+      "urls": [
+        "https://andonlabs.com/evals/vending-bench-3"
+      ],
+      "oneliner": "Benchmark simulates a year running vending machines, exposing which models grow profitably and which ones go bankrupt."
+    },
+    {
+      "title": "Database WHERE filter simplification comparison",
+      "urls": [
+        "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
+      ],
+      "oneliner": "Hands-on database comparison shows which query engines simplify WHERE filters well enough to materially improve execution speed."
+    },
+    {
+      "title": "OpenTofu migration guide from Terraform",
+      "urls": [
+        "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/"
+      ],
+      "oneliner": "Practical migration writeup covers moving 3,000 resources from HCP Terraform to OpenTofu with S3-backed state."
+    },
+    {
+      "title": "NetBSD virtualization setup with Xen and NVMM",
+      "urls": [
+        "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/"
+      ],
+      "oneliner": "Detailed walkthrough shows how to run Xen, NVMM, QEMU, and ZFS together on NetBSD with real commands."
+    },
+    {
+      "title": "Git 2.98 ships a new tutorial",
+      "urls": [
+        "https://lwn.net/Articles/1115628/"
+      ],
+      "oneliner": "Latest Git release adds a squash subcommand and a comprehensive new tutorial useful for onboarding and daily CLI work."
+    },
+    {
+      "title": "Hindsight analyzes Hacker News comment history",
+      "urls": [
+        "https://abixb.github.io/hindsight/"
+      ],
+      "oneliner": "Browser tool exports and analyzes your Hacker News comments locally to surface themes, blind spots, and writing patterns."
+    },
+    {
+      "title": "Free the Firmware reverse-engineering hub",
+      "urls": [
+        "https://freethefirmware.org/"
+      ],
+      "oneliner": "Community project organizes reverse-engineering of freely licensed binary firmware into readable source and contributor documentation."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "instant",
+    "blazing",
+    "offline",
+    "open",
+    "embedded",
+    "replaced"
+  ],
+  "tokenUsage": {
+    "promptTokens": 12897,
+    "completionTokens": 679,
+    "totalTokens": 13576,
+    "costUsd": 0.0424275
+  }
+}
