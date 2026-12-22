@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:33:53.198829+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T19:36:48.056604+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 65,
+  "totalItemsConsidered": 67,
   "items": [
     {
-      "title": "YubiKey agent adds post-quantum SSH",
+      "title": "Self-hosted collaborative Markdown editor",
       "urls": [
-        "https://words.filippo.io/yubikey-agent-pqc/"
+        "https://github.com/mr-karan/paraph"
       ],
-      "oneliner": "CLI agent generates multiple post-quantum SSH keys on YubiKeys for mixed server support and safer long-term authentication."
+      "oneliner": "Rust-based docs editor adds real-time collaboration, suggestions, comments, approvals, and version history for teams avoiding Google Docs."
     },
     {
-      "title": "Rust Temporal reaches stable v1.0",
+      "title": "Linux installer for Apple Silicon",
       "urls": [
-        "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
+        "https://aurorasilicon.org/"
       ],
-      "oneliner": "Production-ready Rust date-time library implements ECMAScript Temporal with time zones, calendars, UTF-16 parsing, and faster ZonedDateTime access."
+      "oneliner": "Installer boots Linux on M1 through M6 Macs and supports multiple distros without piecing together Asahi setup manually."
     },
     {
-      "title": "Darktable adds film simulation and MCP",
+      "title": "Bosch heat pump developer APIs",
       "urls": [
-        "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+        "https://developer.bosch-homecomfortgroup.com/"
       ],
-      "oneliner": "Open-source RAW editor adds analog film tone mapping, better HDR alignment, and an MCP server for AI-driven editing workflows."
+      "oneliner": "Official local and remote APIs let you read status, change modes, and automate Bosch heat pumps from your stack."
     },
     {
-      "title": "Vending-Bench 3 tests long-horizon agents",
+      "title": "Native macOS app for Immich",
       "urls": [
-        "https://andonlabs.com/evals/vending-bench-3"
+        "https://semblense.ricobeck.de"
       ],
-      "oneliner": "Benchmark simulates a year running vending machines, exposing which models grow profitably and which ones go bankrupt."
+      "oneliner": "Native macOS client adds offline browsing, album management, and detailed media inspection for self-hosted Immich photo libraries."
     },
     {
-      "title": "Database WHERE filter simplification comparison",
+      "title": "Interactive quantifier elimination engine",
       "urls": [
-        "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
+        "https://www.strandmark.net/noquant.html"
       ],
-      "oneliner": "Hands-on database comparison shows which query engines simplify WHERE filters well enough to materially improve execution speed."
+      "oneliner": "Browser-based engine rewrites quantified real-number formulas into equivalent simpler forms for geometry, optimization, and symbolic math experiments."
     },
     {
-      "title": "OpenTofu migration guide from Terraform",
+      "title": "Self-hosted music streaming with Navidrome",
       "urls": [
-        "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/"
+        "https://shortsongs.ca/navi/"
       ],
-      "oneliner": "Practical migration writeup covers moving 3,000 resources from HCP Terraform to OpenTofu with S3-backed state."
+      "oneliner": "Practical walkthrough shows how to stream your own music library from home using Navidrome instead of Spotify."
     },
     {
-      "title": "NetBSD virtualization setup with Xen and NVMM",
+      "title": "Critical OpenWrt security update",
       "urls": [
-        "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/"
+        "https://lwn.net/Articles/1115634/"
       ],
-      "oneliner": "Detailed walkthrough shows how to run Xen, NVMM, QEMU, and ZFS together on NetBSD with real commands."
+      "oneliner": "Upgrade guide covers a root-level uHTTPd vulnerability fix and newer image workflows for securing exposed OpenWrt devices."
     },
     {
-      "title": "Git 2.98 ships a new tutorial",
+      "title": "Filtering AI scraper click spam",
       "urls": [
-        "https://lwn.net/Articles/1115628/"
+        "https://lars.ingebrigtsen.no/2026/12/21/ai-scrapers-have-found-a-new-way-to-be-annoying/"
       ],
-      "oneliner": "Latest Git release adds a squash subcommand and a comprehensive new tutorial useful for onboarding and daily CLI work."
+      "oneliner": "Hands-on post explains how to detect and filter scraper-generated fake clicks using AS-number based traffic rules."
     },
     {
-      "title": "Hindsight analyzes Hacker News comment history",
+      "title": "US place renaming data map",
       "urls": [
-        "https://abixb.github.io/hindsight/"
+        "https://www.beautifulpublicdata.com/places-renamed/"
       ],
-      "oneliner": "Browser tool exports and analyzes your Hacker News comments locally to surface themes, blind spots, and writing patterns."
+      "oneliner": "Explore nearly 40,000 renamed US places in a usable public dataset and map for geospatial analysis projects."
     },
     {
-      "title": "Free the Firmware reverse-engineering hub",
+      "title": "Interactive tour of early Apple",
       "urls": [
-        "https://freethefirmware.org/"
+        "https://www.designshippers.com/apple/#walk"
       ],
-      "oneliner": "Community project organizes reverse-engineering of freely licensed binary firmware into readable source and contributor documentation."
+      "oneliner": "Walk through a researched 3D recreation of Apple's first offices built in Blender for design and history inspiration."
     }
   ],
   "keywords": [
     "shipped",
     "instant",
     "blazing",
-    "offline",
+    "unlocked",
+    "local",
     "open",
-    "embedded",
-    "replaced"
+    "embedded"
   ],
   "tokenUsage": {
-    "promptTokens": 12897,
-    "completionTokens": 679,
-    "totalTokens": 13576,
-    "costUsd": 0.0424275
+    "promptTokens": 13618,
+    "completionTokens": 654,
+    "totalTokens": 14272,
+    "costUsd": 0.043855
   }
 }

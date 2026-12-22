@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T19:36:39.303237+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 67,
+  "items": [
+    {
+      "title": "Anthropic shipped Claude 5.6 with tradeoffs",
+      "urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://claude.com/changelog/claude-opus-5-6-data-retention"
+      ],
+      "oneliner": "Claude 5.6 improves self-checking, but Opus now requires data retention by default, complicating enterprise privacy promises.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Frontier model access is becoming enterprise-only",
+      "urls": [
+        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+      ],
+      "oneliner": "OpenAI and Anthropic discussed nine-figure access deals, signaling the best unreleased models may bypass public APIs entirely.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "The Senate tightened AI chip exports",
+      "urls": [
+        "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+      ],
+      "oneliner": "The Senate passed tougher AI chip export controls, turning compute access into a geopolitical constraint, not just a budget line.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "W3C disclosed a serious internal breach",
+      "urls": [
+        "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      ],
+      "oneliner": "A Nu HTML Checker flaw let attackers reach W3C internal systems and hashed passwords, proving standards bodies are attack surfaces too.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "OpenWrt patched a root-level router flaw",
+      "urls": [
+        "https://lwn.net/Articles/1115634/"
+      ],
+      "oneliner": "OpenWrt 25.12.7 fixes an unauthenticated root command execution bug in uHTTPd, so exposed routers need updates immediately.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Suntory halted shipments after a cyberattack",
+      "urls": [
+        "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/"
+      ],
+      "oneliner": "A cyberattack knocked out Suntory's shipping systems, a reminder that operational AI ambitions still depend on brittle enterprise plumbing.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "AI scrapers are now faking clicks",
+      "urls": [
+        "https://lars.ingebrigtsen.no/2026/12/21/ai-scrapers-have-found-a-new-way-to-be-annoying/"
+      ],
+      "oneliner": "AI scrapers now simulate repeated link clicks from rotating IPs, corrupting analytics and making bot filtering much harder.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Small decision models are getting practical",
+      "urls": [
+        "https://www.gradiated.com/library/train-your-own-decision-model/"
+      ],
+      "oneliner": "Gradiated says decision models now drive 21% of OpenRouter requests, validating smaller task-specific models over general chatbots.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Bosch opened heat pump APIs",
+      "urls": [
+        "https://developer.bosch-homecomfortgroup.com/"
+      ],
+      "oneliner": "Bosch launched official local and remote heat pump APIs, pushing industrial control surfaces further into mainstream developer workflows.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Mistral launched a science-focused AI initiative",
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ],
+      "oneliner": "Mistral Discovery bets open frontier models can become scientific infrastructure, not just copilots for chat and code.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "crackdown",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 13793,
+    "completionTokens": 787,
+    "totalTokens": 14580,
+    "costUsd": 0.0462875
+  }
+}

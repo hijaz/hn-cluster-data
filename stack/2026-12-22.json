@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T19:36:48.056604+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 67,
+  "items": [
+    {
+      "title": "Self-hosted collaborative Markdown editor",
+      "urls": [
+        "https://github.com/mr-karan/paraph"
+      ],
+      "oneliner": "Rust-based docs editor adds real-time collaboration, suggestions, comments, approvals, and version history for teams avoiding Google Docs."
+    },
+    {
+      "title": "Linux installer for Apple Silicon",
+      "urls": [
+        "https://aurorasilicon.org/"
+      ],
+      "oneliner": "Installer boots Linux on M1 through M6 Macs and supports multiple distros without piecing together Asahi setup manually."
+    },
+    {
+      "title": "Bosch heat pump developer APIs",
+      "urls": [
+        "https://developer.bosch-homecomfortgroup.com/"
+      ],
+      "oneliner": "Official local and remote APIs let you read status, change modes, and automate Bosch heat pumps from your stack."
+    },
+    {
+      "title": "Native macOS app for Immich",
+      "urls": [
+        "https://semblense.ricobeck.de"
+      ],
+      "oneliner": "Native macOS client adds offline browsing, album management, and detailed media inspection for self-hosted Immich photo libraries."
+    },
+    {
+      "title": "Interactive quantifier elimination engine",
+      "urls": [
+        "https://www.strandmark.net/noquant.html"
+      ],
+      "oneliner": "Browser-based engine rewrites quantified real-number formulas into equivalent simpler forms for geometry, optimization, and symbolic math experiments."
+    },
+    {
+      "title": "Self-hosted music streaming with Navidrome",
+      "urls": [
+        "https://shortsongs.ca/navi/"
+      ],
+      "oneliner": "Practical walkthrough shows how to stream your own music library from home using Navidrome instead of Spotify."
+    },
+    {
+      "title": "Critical OpenWrt security update",
+      "urls": [
+        "https://lwn.net/Articles/1115634/"
+      ],
+      "oneliner": "Upgrade guide covers a root-level uHTTPd vulnerability fix and newer image workflows for securing exposed OpenWrt devices."
+    },
+    {
+      "title": "Filtering AI scraper click spam",
+      "urls": [
+        "https://lars.ingebrigtsen.no/2026/12/21/ai-scrapers-have-found-a-new-way-to-be-annoying/"
+      ],
+      "oneliner": "Hands-on post explains how to detect and filter scraper-generated fake clicks using AS-number based traffic rules."
+    },
+    {
+      "title": "US place renaming data map",
+      "urls": [
+        "https://www.beautifulpublicdata.com/places-renamed/"
+      ],
+      "oneliner": "Explore nearly 40,000 renamed US places in a usable public dataset and map for geospatial analysis projects."
+    },
+    {
+      "title": "Interactive tour of early Apple",
+      "urls": [
+        "https://www.designshippers.com/apple/#walk"
+      ],
+      "oneliner": "Walk through a researched 3D recreation of Apple's first offices built in Blender for design and history inspiration."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "instant",
+    "blazing",
+    "unlocked",
+    "local",
+    "open",
+    "embedded"
+  ],
+  "tokenUsage": {
+    "promptTokens": 13618,
+    "completionTokens": 654,
+    "totalTokens": 14272,
+    "costUsd": 0.043855
+  }
+}
