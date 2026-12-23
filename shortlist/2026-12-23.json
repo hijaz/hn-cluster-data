@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:28:45.789454+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 63,
+  "items": [
+    {
+      "title": "Kimi ships a 1M-token Flash model",
+      "urls": [
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      ],
+      "oneliner": "Moonshot's Kimi K3.2 Flash brings 1M context and benchmark wins, pushing long-context throughput into production territory.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Claude dropped guaranteed JSON outputs",
+      "urls": [
+        "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "https://www.youtube.com/watch?v=lUzcXzdtUBE"
+      ],
+      "oneliner": "Anthropic removed guaranteed JSON in Claude 5.6, so developers now pay for schema failures they must catch themselves.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Apple Silicon runs a 95B MoE locally",
+      "urls": [
+        "https://github.com/erfanzar/inferrex"
+      ],
+      "oneliner": "Inferrax claims a 95B MoE in 23 GiB on Apple Silicon, making serious local inference less absurd.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Anthropic tested a two-week model slowdown",
+      "urls": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "oneliner": "Anthropic trialed a 14-day delay before researchers could use stronger models, turning safety policy into an actual workflow constraint.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Anthropic's scanner flooded open source maintainers",
+      "urls": [
+        "https://www.anthropic.com/research/oss-scanner-dec-2026"
+      ],
+      "oneliner": "Anthropic's OSS Scanner sent 85,077 reports in two months, and maintainers only fixed 36% of high-severity findings.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "LLM-written bug reports are swamping maintainers",
+      "urls": [
+        "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
+      ],
+      "oneliner": "Hyper received 86 security reports this year, mostly low quality, showing AI can now DDoS maintainers with paperwork.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Intel secured major China AI chip interest",
+      "urls": [
+        "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+      ],
+      "oneliner": "Intel reportedly won commitments for 2 million AI chips in China, a reminder that Nvidia's grip still has geopolitical cracks.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Baseten is formalizing decision-model inference",
+      "urls": [
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+      ],
+      "oneliner": "Baseten argues decision models need their own inference stack, because routing and web actions care more about latency than prose.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "ClickHouse launched a cross-libc benchmark",
+      "urls": [
+        "https://libcbench.clickhouse.com/"
+      ],
+      "oneliner": "libcBench makes memcpy and strlen performance comparable across libcs and CPUs, which is catnip for systems teams chasing real bottlenecks.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Rust is taking a swing at CUDA",
+      "urls": [
+        "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+      ],
+      "oneliner": "VectorWare says ordinary Rust can beat optimized CUDA, challenging the idea that GPU performance still requires Nvidia's native stack.",
+      "emoji": "🏭"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "brittle",
+    "surpassed",
+    "autonomy",
+    "scarcity",
+    "weaponized"
+  ],
+  "tokenUsage": {
+    "promptTokens": 13639,
+    "completionTokens": 797,
+    "totalTokens": 14436,
+    "costUsd": 0.0460525
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:28:55.530407+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 63,
+  "items": [
+    {
+      "title": "Apple Silicon LLM engine ships",
+      "urls": [
+        "https://github.com/erfanzar/inferrex"
+      ],
+      "oneliner": "Rust and Metal engine runs 95B MoE models in 23 GiB on Apple Silicon without Python or llama.cpp."
+    },
+    {
+      "title": "Libc string benchmarks are explorable",
+      "urls": [
+        "https://libcbench.clickhouse.com/"
+      ],
+      "oneliner": "Interactive benchmark compares memcpy and string routines across glibc, musl, ISA levels, sizes, alignments, and threads."
+    },
+    {
+      "title": "Decision model inference guide lands",
+      "urls": [
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
+      ],
+      "oneliner": "Hands-on guide explains low-latency decision model serving and links five open models you can deploy now."
+    },
+    {
+      "title": "UTM adds disposable VM snapshots",
+      "urls": [
+        "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+      ],
+      "oneliner": "Open source Apple virtualization app now supports snapshots, disposable VMs, USB passthrough, and newer graphics paths."
+    },
+    {
+      "title": "Caliper local coding walkthrough",
+      "urls": [
+        "https://www.youtube.com/watch?v=YgIbzw13ODU"
+      ],
+      "oneliner": "Terminal coding agent tutorial shows install, staged task planning, code edits, and test loops for local models."
+    },
+    {
+      "title": "Galois fields tutorial starts practical",
+      "urls": [
+        "https://xorvoid.com/galois_fields_for_great_good_00.html"
+      ],
+      "oneliner": "Step-by-step finite fields tutorial teaches the math behind crypto and coding theory with programmer-friendly examples."
+    },
+    {
+      "title": "ISO week algorithms get faster",
+      "urls": [
+        "https://www.benjoffe.com/fast-iso-week-date"
+      ],
+      "oneliner": "Detailed writeup presents faster ISO week date algorithms for strict parsers and calendar libraries handling year boundaries."
+    },
+    {
+      "title": "Zen 3 forwarding gets decoded",
+      "urls": [
+        "https://hexrat.cc/pages/blog/2026_12_23"
+      ],
+      "oneliner": "Microarchitecture deep dive shows predictive store forwarding cutting loop latency and how to write code that triggers it."
+    },
+    {
+      "title": "Excel physics hack is reproducible",
+      "urls": [
+        "https://www.youtube.com/watch?v=2v4gI2tIaNg"
+      ],
+      "oneliner": "Video walkthrough shows how to build jiggle physics in Excel using formulas, making spreadsheets act like simulations."
+    },
+    {
+      "title": "Tree rotations counted analytically",
+      "urls": [
+        "https://enesunal.github.io/19states/"
+      ],
+      "oneliner": "Interactive demo explains how to count required tree rotations without mutating the tree, useful for diff-like structures."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "local",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 13464,
+    "completionTokens": 644,
+    "totalTokens": 14108,
+    "costUsd": 0.043320000000000004
+  }
+}

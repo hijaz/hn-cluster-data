@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T19:36:39.303237+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:28:45.789454+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 67,
+  "totalItemsConsidered": 63,
   "items": [
     {
-      "title": "Anthropic shipped Claude 5.6 with tradeoffs",
+      "title": "Kimi ships a 1M-token Flash model",
       "urls": [
-        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
       ],
-      "oneliner": "Claude 5.6 improves self-checking, but Opus now requires data retention by default, complicating enterprise privacy promises.",
+      "oneliner": "Moonshot's Kimi K3.2 Flash brings 1M context and benchmark wins, pushing long-context throughput into production territory.",
       "emoji": "🤖"
     },
     {
-      "title": "Frontier model access is becoming enterprise-only",
+      "title": "Claude dropped guaranteed JSON outputs",
       "urls": [
-        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+        "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "https://www.youtube.com/watch?v=lUzcXzdtUBE"
       ],
-      "oneliner": "OpenAI and Anthropic discussed nine-figure access deals, signaling the best unreleased models may bypass public APIs entirely.",
+      "oneliner": "Anthropic removed guaranteed JSON in Claude 5.6, so developers now pay for schema failures they must catch themselves.",
       "emoji": "🧠"
     },
     {
-      "title": "The Senate tightened AI chip exports",
+      "title": "Apple Silicon runs a 95B MoE locally",
       "urls": [
-        "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+        "https://github.com/erfanzar/inferrex"
       ],
-      "oneliner": "The Senate passed tougher AI chip export controls, turning compute access into a geopolitical constraint, not just a budget line.",
+      "oneliner": "Inferrax claims a 95B MoE in 23 GiB on Apple Silicon, making serious local inference less absurd.",
       "emoji": "⚡"
     },
     {
-      "title": "W3C disclosed a serious internal breach",
+      "title": "Anthropic tested a two-week model slowdown",
       "urls": [
-        "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
       ],
-      "oneliner": "A Nu HTML Checker flaw let attackers reach W3C internal systems and hashed passwords, proving standards bodies are attack surfaces too.",
+      "oneliner": "Anthropic trialed a 14-day delay before researchers could use stronger models, turning safety policy into an actual workflow constraint.",
       "emoji": "🔐"
     },
     {
-      "title": "OpenWrt patched a root-level router flaw",
+      "title": "Anthropic's scanner flooded open source maintainers",
       "urls": [
-        "https://lwn.net/Articles/1115634/"
+        "https://www.anthropic.com/research/oss-scanner-dec-2026"
       ],
-      "oneliner": "OpenWrt 25.12.7 fixes an unauthenticated root command execution bug in uHTTPd, so exposed routers need updates immediately.",
+      "oneliner": "Anthropic's OSS Scanner sent 85,077 reports in two months, and maintainers only fixed 36% of high-severity findings.",
       "emoji": "⚠️"
     },
     {
-      "title": "Suntory halted shipments after a cyberattack",
+      "title": "LLM-written bug reports are swamping maintainers",
       "urls": [
-        "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/"
+        "https://seanmonstar.com/blog/rising-cost-of-hyper-security/"
       ],
-      "oneliner": "A cyberattack knocked out Suntory's shipping systems, a reminder that operational AI ambitions still depend on brittle enterprise plumbing.",
+      "oneliner": "Hyper received 86 security reports this year, mostly low quality, showing AI can now DDoS maintainers with paperwork.",
       "emoji": "🐛"
     },
     {
-      "title": "AI scrapers are now faking clicks",
+      "title": "Intel secured major China AI chip interest",
       "urls": [
-        "https://lars.ingebrigtsen.no/2026/12/21/ai-scrapers-have-found-a-new-way-to-be-annoying/"
+        "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
       ],
-      "oneliner": "AI scrapers now simulate repeated link clicks from rotating IPs, corrupting analytics and making bot filtering much harder.",
-      "emoji": "🔍"
+      "oneliner": "Intel reportedly won commitments for 2 million AI chips in China, a reminder that Nvidia's grip still has geopolitical cracks.",
+      "emoji": "💰"
     },
     {
-      "title": "Small decision models are getting practical",
+      "title": "Baseten is formalizing decision-model inference",
       "urls": [
-        "https://www.gradiated.com/library/train-your-own-decision-model/"
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
       ],
-      "oneliner": "Gradiated says decision models now drive 21% of OpenRouter requests, validating smaller task-specific models over general chatbots.",
+      "oneliner": "Baseten argues decision models need their own inference stack, because routing and web actions care more about latency than prose.",
       "emoji": "🛠️"
     },
     {
-      "title": "Bosch opened heat pump APIs",
+      "title": "ClickHouse launched a cross-libc benchmark",
       "urls": [
-        "https://developer.bosch-homecomfortgroup.com/"
+        "https://libcbench.clickhouse.com/"
       ],
-      "oneliner": "Bosch launched official local and remote heat pump APIs, pushing industrial control surfaces further into mainstream developer workflows.",
-      "emoji": "🏭"
+      "oneliner": "libcBench makes memcpy and strlen performance comparable across libcs and CPUs, which is catnip for systems teams chasing real bottlenecks.",
+      "emoji": "💻"
     },
     {
-      "title": "Mistral launched a science-focused AI initiative",
+      "title": "Rust is taking a swing at CUDA",
       "urls": [
-        "https://mistral.ai/news/mistral-discovery/"
+        "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
       ],
-      "oneliner": "Mistral Discovery bets open frontier models can become scientific infrastructure, not just copilots for chat and code.",
-      "emoji": "📦"
+      "oneliner": "VectorWare says ordinary Rust can beat optimized CUDA, challenging the idea that GPU performance still requires Nvidia's native stack.",
+      "emoji": "🏭"
     }
   ],
   "keywords": [
-    "weaponized",
+    "cracked",
+    "racing",
+    "brittle",
     "surpassed",
-    "crackdown",
     "autonomy",
     "scarcity",
-    "leaked",
-    "consolidation"
+    "weaponized"
   ],
   "tokenUsage": {
-    "promptTokens": 13793,
-    "completionTokens": 787,
-    "totalTokens": 14580,
-    "costUsd": 0.0462875
+    "promptTokens": 13639,
+    "completionTokens": 797,
+    "totalTokens": 14436,
+    "costUsd": 0.0460525
   }
 }

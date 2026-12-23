@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T19:36:48.056604+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:28:55.530407+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 67,
+  "totalItemsConsidered": 63,
   "items": [
     {
-      "title": "Self-hosted collaborative Markdown editor",
+      "title": "Apple Silicon LLM engine ships",
       "urls": [
-        "https://github.com/mr-karan/paraph"
+        "https://github.com/erfanzar/inferrex"
       ],
-      "oneliner": "Rust-based docs editor adds real-time collaboration, suggestions, comments, approvals, and version history for teams avoiding Google Docs."
+      "oneliner": "Rust and Metal engine runs 95B MoE models in 23 GiB on Apple Silicon without Python or llama.cpp."
     },
     {
-      "title": "Linux installer for Apple Silicon",
+      "title": "Libc string benchmarks are explorable",
       "urls": [
-        "https://aurorasilicon.org/"
+        "https://libcbench.clickhouse.com/"
       ],
-      "oneliner": "Installer boots Linux on M1 through M6 Macs and supports multiple distros without piecing together Asahi setup manually."
+      "oneliner": "Interactive benchmark compares memcpy and string routines across glibc, musl, ISA levels, sizes, alignments, and threads."
     },
     {
-      "title": "Bosch heat pump developer APIs",
+      "title": "Decision model inference guide lands",
       "urls": [
-        "https://developer.bosch-homecomfortgroup.com/"
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
       ],
-      "oneliner": "Official local and remote APIs let you read status, change modes, and automate Bosch heat pumps from your stack."
+      "oneliner": "Hands-on guide explains low-latency decision model serving and links five open models you can deploy now."
     },
     {
-      "title": "Native macOS app for Immich",
+      "title": "UTM adds disposable VM snapshots",
       "urls": [
-        "https://semblense.ricobeck.de"
+        "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
       ],
-      "oneliner": "Native macOS client adds offline browsing, album management, and detailed media inspection for self-hosted Immich photo libraries."
+      "oneliner": "Open source Apple virtualization app now supports snapshots, disposable VMs, USB passthrough, and newer graphics paths."
     },
     {
-      "title": "Interactive quantifier elimination engine",
+      "title": "Caliper local coding walkthrough",
       "urls": [
-        "https://www.strandmark.net/noquant.html"
+        "https://www.youtube.com/watch?v=YgIbzw13ODU"
       ],
-      "oneliner": "Browser-based engine rewrites quantified real-number formulas into equivalent simpler forms for geometry, optimization, and symbolic math experiments."
+      "oneliner": "Terminal coding agent tutorial shows install, staged task planning, code edits, and test loops for local models."
     },
     {
-      "title": "Self-hosted music streaming with Navidrome",
+      "title": "Galois fields tutorial starts practical",
       "urls": [
-        "https://shortsongs.ca/navi/"
+        "https://xorvoid.com/galois_fields_for_great_good_00.html"
       ],
-      "oneliner": "Practical walkthrough shows how to stream your own music library from home using Navidrome instead of Spotify."
+      "oneliner": "Step-by-step finite fields tutorial teaches the math behind crypto and coding theory with programmer-friendly examples."
     },
     {
-      "title": "Critical OpenWrt security update",
+      "title": "ISO week algorithms get faster",
       "urls": [
-        "https://lwn.net/Articles/1115634/"
+        "https://www.benjoffe.com/fast-iso-week-date"
       ],
-      "oneliner": "Upgrade guide covers a root-level uHTTPd vulnerability fix and newer image workflows for securing exposed OpenWrt devices."
+      "oneliner": "Detailed writeup presents faster ISO week date algorithms for strict parsers and calendar libraries handling year boundaries."
     },
     {
-      "title": "Filtering AI scraper click spam",
+      "title": "Zen 3 forwarding gets decoded",
       "urls": [
-        "https://lars.ingebrigtsen.no/2026/12/21/ai-scrapers-have-found-a-new-way-to-be-annoying/"
+        "https://hexrat.cc/pages/blog/2026_12_23"
       ],
-      "oneliner": "Hands-on post explains how to detect and filter scraper-generated fake clicks using AS-number based traffic rules."
+      "oneliner": "Microarchitecture deep dive shows predictive store forwarding cutting loop latency and how to write code that triggers it."
     },
     {
-      "title": "US place renaming data map",
+      "title": "Excel physics hack is reproducible",
       "urls": [
-        "https://www.beautifulpublicdata.com/places-renamed/"
+        "https://www.youtube.com/watch?v=2v4gI2tIaNg"
       ],
-      "oneliner": "Explore nearly 40,000 renamed US places in a usable public dataset and map for geospatial analysis projects."
+      "oneliner": "Video walkthrough shows how to build jiggle physics in Excel using formulas, making spreadsheets act like simulations."
     },
     {
-      "title": "Interactive tour of early Apple",
+      "title": "Tree rotations counted analytically",
       "urls": [
-        "https://www.designshippers.com/apple/#walk"
+        "https://enesunal.github.io/19states/"
       ],
-      "oneliner": "Walk through a researched 3D recreation of Apple's first offices built in Blender for design and history inspiration."
+      "oneliner": "Interactive demo explains how to count required tree rotations without mutating the tree, useful for diff-like structures."
     }
   ],
   "keywords": [
     "shipped",
-    "instant",
     "blazing",
-    "unlocked",
-    "local",
+    "offline",
     "open",
-    "embedded"
+    "local",
+    "instant",
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 13618,
-    "completionTokens": 654,
-    "totalTokens": 14272,
-    "costUsd": 0.043855
+    "promptTokens": 13464,
+    "completionTokens": 644,
+    "totalTokens": 14108,
+    "costUsd": 0.043320000000000004
   }
 }
