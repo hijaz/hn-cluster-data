@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:18:31.282268+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 67,
+  "items": [
+    {
+      "title": "Build native apps with React",
+      "urls": [
+        "https://github.com/margelo/nitro-ui"
+      ],
+      "oneliner": "React and TypeScript framework that renders real UIKit and Android views with typed Swift and Kotlin bindings."
+    },
+    {
+      "title": "Set up event sneakernet messaging",
+      "urls": [
+        "https://drewdevault.com/blog/Sneakernet-at-40c3/"
+      ],
+      "oneliner": "Hands-on guide with install commands for sneakermail and sneakernews before hacker events with no reliable internet."
+    },
+    {
+      "title": "Start running open models locally",
+      "urls": [
+        "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      ],
+      "oneliner": "Practical guide to choose open-weight models, agent harnesses, and hardware tradeoffs before spending on local inference."
+    },
+    {
+      "title": "Install a phonetic English font",
+      "urls": [
+        "https://adam.am/saysans/"
+      ],
+      "oneliner": "Free open font that visualizes English pronunciation, useful for language tools, educational apps, and readable phonetic demos."
+    },
+    {
+      "title": "Explore places through Wikipedia cards",
+      "urls": [
+        "https://wikimile.com/"
+      ],
+      "oneliner": "Free mobile app turns walking into Wikipedia discovery with GPS-based card collection, badges, and downloadable Android APK."
+    },
+    {
+      "title": "Build live sports commentary with vision",
+      "urls": [
+        "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+      ],
+      "oneliner": "Detailed iPhone and OpenCV build log for tracking table hockey, generating highlights, and adding real-time commentary."
+    },
+    {
+      "title": "Walk a reconstructed Berlin Wall",
+      "urls": [
+        "https://mackgrenfell.com/berlin-wall"
+      ],
+      "oneliner": "Interactive 3D reconstruction of 5.3 km of the 1984 Berlin Wall with clickable graffiti and historical context."
+    },
+    {
+      "title": "Share self-hosted photos as a couple",
+      "urls": [
+        "https://mossward.li/notes/immich-for-couples/"
+      ],
+      "oneliner": "Practical Immich setup notes for shared photo libraries, timeline browsing, and private syncing outside big tech ecosystems."
+    },
+    {
+      "title": "Compare laptop-ready open model progress",
+      "urls": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "oneliner": "Benchmark analysis shows small open models are closing capability gaps in 11.2 months, useful for local deployment planning."
+    },
+    {
+      "title": "See temperature drift in a time server",
+      "urls": [
+        "https://www.tabsoverspaces.com/233986-my-time-server-knows-i-left-the-door-open"
+      ],
+      "oneliner": "Real charts show oscillator frequency shifting with room temperature, a useful hardware lesson for timing and Chrony setups."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "local",
+    "blazing",
+    "open",
+    "instant",
+    "embedded",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 14531,
+    "completionTokens": 649,
+    "totalTokens": 15180,
+    "costUsd": 0.0460625
+  }
+}

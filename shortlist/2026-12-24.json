@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:18:23.510057+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 67,
+  "items": [
+    {
+      "title": "Neutrino-2 shrinks frontier reasoning to laptops",
+      "urls": [
+        "https://www.fermionresearch.com/research/neutrino-2/"
+      ],
+      "oneliner": "Neutrino-2 packs 26.4B reasoning into 4.8 GB at 98.8% accuracy, making serious local inference newly practical.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Thinking Machines ships an interactive model",
+      "urls": [
+        "https://thinkingmachines.ai/news/inkling-interaction/"
+      ],
+      "oneliner": "Inkling Interaction bakes real-time collaboration into the model itself, pushing agents beyond turn-taking chat toward continuous assistance.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Small models are catching frontier systems",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/",
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "oneliner": "Epoch says small models close capability gaps in 11.2 months, while Google shows Gemma-class compression down to 1 GB.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Dutch court blocks Meta smart glasses",
+      "urls": [
+        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      ],
+      "oneliner": "A Dutch court halted Meta smart glasses sales, signaling Europe may treat always-on cameras as a product-level privacy violation.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Nurses strike over unsafe clinical AI",
+      "urls": [
+        "https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/"
+      ],
+      "oneliner": "California nurses demanded the right to refuse unsafe AI tools, turning model risk from policy debate into labor action.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "AI chip export rules remain unsettled",
+      "urls": [
+        "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+      ],
+      "oneliner": "Trump's hesitation on AI chip restrictions leaves Nvidia and cloud buyers planning around policy risk instead of clear supply assumptions.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Open-source AI is organizing in Washington",
+      "urls": [
+        "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      ],
+      "oneliner": "Open-model backers are building a DC coalition, because the next moat may be regulation, not benchmarks.",
+      "emoji": "🌐"
+    },
+    {
+      "title": "Mistral teams up with CERN",
+      "urls": [
+        "https://mistral.ai/news/mistral-discovery/"
+      ],
+      "oneliner": "Mistral's CERN partnership is a reminder that scientific AI may become a strategic distribution channel, not just a prestige demo.",
+      "emoji": "📊"
+    },
+    {
+      "title": "Devin says benchmarks missed the winner",
+      "urls": [
+        "https://devin.ai/blog/neon-vs-opus"
+      ],
+      "oneliner": "Devin found Gemini 4 Neon beat Opus in real coding sessions, proving user friction matters more than benchmark parity.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Open models still carry hidden costs",
+      "urls": [
+        "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      ],
+      "oneliner": "Open weights are not cheap by default; serious self-hosting still means expensive hardware, harness complexity, and operational tradeoffs.",
+      "emoji": "💻"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "banned",
+    "compressed",
+    "autonomy",
+    "scarcity",
+    "weaponized"
+  ],
+  "tokenUsage": {
+    "promptTokens": 14706,
+    "completionTokens": 774,
+    "totalTokens": 15480,
+    "costUsd": 0.048375
+  }
+}
