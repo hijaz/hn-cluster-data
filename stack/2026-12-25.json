@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T19:10:46.450598+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 64,
+  "items": [
+    {
+      "title": "Fast macOS editor for huge files",
+      "urls": [
+        "https://github.com/ErikHellman/kiri/"
+      ],
+      "oneliner": "Native macOS editor opens gigabyte files fast, edits over SSH, and previews Markdown live without Electron overhead."
+    },
+    {
+      "title": "Distrobox becomes a single binary",
+      "urls": [
+        "https://www.phoronix.com/news/Distrobox-2.0-Released"
+      ],
+      "oneliner": "Run other Linux distros from your terminal with a Go rewrite, one binary, and better NVIDIA and ROCm integration."
+    },
+    {
+      "title": "Go WiFi supplicant for gokrazy",
+      "urls": [
+        "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/"
+      ],
+      "oneliner": "Practical walkthrough shows how gokrazy now joins WPA-PSK WiFi using a Go userspace supplicant on Raspberry Pi."
+    },
+    {
+      "title": "Convert coordinates into OSM tiles",
+      "urls": [
+        "https://code.mendhak.com/convert-openstreetmap-to-tiles/"
+      ],
+      "oneliner": "Hands-on guide turns latitude and longitude into OpenStreetMap tile URLs with formulas you can drop into mapping code."
+    },
+    {
+      "title": "Edit open models without finetuning",
+      "urls": [
+        "https://github.com/italianconcerto/roguelm"
+      ],
+      "oneliner": "This repo rewires refusal behavior in open-weight LLMs using Givens rotations, without gradients or full finetuning."
+    },
+    {
+      "title": "Modern IRC protocol docs",
+      "urls": [
+        "https://ircdocs.horse/"
+      ],
+      "oneliner": "Clear IRC specifications, numerics, and testing links make this the fastest way to build or debug IRC clients."
+    },
+    {
+      "title": "Browsable Scheme standard index",
+      "urls": [
+        "https://scheme-index.aartaka.me/r7rs_all.html"
+      ],
+      "oneliner": "Static R7RS and SRFI index gives Scheme developers instant lookup without JavaScript-heavy docs or broken search."
+    },
+    {
+      "title": "Build an ASan runtime in Zig",
+      "urls": [
+        "https://dzfrias.dev/blog/asan-zig-0/"
+      ],
+      "oneliner": "Deep technical tutorial walks through AddressSanitizer internals while implementing a custom runtime in Zig."
+    },
+    {
+      "title": "mGBA adds richer Lua scripting",
+      "urls": [
+        "https://mgba.io/2026/12/23/mgba-0.11.0/"
+      ],
+      "oneliner": "Emulator update adds image, painter, and canvas APIs so you can script overlays, text, and real-time effects."
+    },
+    {
+      "title": "Timestamp videos from electrical hum",
+      "urls": [
+        "https://www.tomdco.com/projects/chronos"
+      ],
+      "oneliner": "This project infers when audio or video was recorded by matching mains hum and light flicker to grid records."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "instant",
+    "blazing",
+    "offline",
+    "open",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 14373,
+    "completionTokens": 663,
+    "totalTokens": 15036,
+    "costUsd": 0.0458775
+  }
+}
