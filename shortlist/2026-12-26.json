@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T18:06:54.409236+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 24,
+  "items": [
+    {
+      "title": "A 72.9M model reset small-model expectations",
+      "urls": [
+        "https://github.com/CyberTofue/Superintelligence-1"
+      ],
+      "oneliner": "Superintelligence-1 claims SOTA reasoning under 100M parameters, reminding teams that architecture and data still beat brute-force scale.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Laptop-sized open models are catching up",
+      "urls": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "oneliner": "Epoch says laptop-run open models trail frontier systems by 11.2 months, shrinking the cloud advantage faster than expected.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Agentic coding is breaking old assumptions",
+      "urls": [
+        "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+      ],
+      "oneliner": "GPT-6-era agents are now decompiling games and porting software across platforms, which changes what counts as impossible engineering.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Blizzard halted StarCraft 2 map publishing",
+      "urls": [
+        "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
+      ],
+      "oneliner": "Blizzard disabled StarCraft 2 Arcade publishing after malware-tainted maps surfaced, a reminder that mod ecosystems are attack surfaces.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Blackboard went dark after a security incident",
+      "urls": [
+        "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+      ],
+      "oneliner": "Blackboard took its global LMS offline over a security incident, showing how cyber failures now become operational shutdowns.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Gem revoked credentials after an incident",
+      "urls": [
+        "https://status.gem.com"
+      ],
+      "oneliner": "Gem forced logouts and revoked API credentials during a security incident, which is exactly the blast-radius playbook SaaS teams need.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "glibc's cube root breaks monotonicity",
+      "urls": [
+        "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+      ],
+      "oneliner": "glibc's cbrt can violate monotonic ordering on nearby floats, so numerical shortcuts in production code deserve another audit.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Niobium phosphide beat copper at nanoscale",
+      "urls": [
+        "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+      ],
+      "oneliner": "Stanford says NbP nanowires outperform copper in tiny interconnects, which matters because scaling chips now depends on materials breakthroughs.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Data center growth hit eminent domain",
+      "urls": [
+        "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+      ],
+      "oneliner": "A Georgia family says eminent domain took their home for a data center, putting AI infrastructure's local political costs in view.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Firefox is testing Happy Eyeballs v3",
+      "urls": [
+        "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+      ],
+      "oneliner": "Firefox's Happy Eyeballs v3 work targets faster IPv4 and IPv6 fallback, the kind of invisible reliability users actually notice.",
+      "emoji": "💻"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 6266,
+    "completionTokens": 792,
+    "totalTokens": 7058,
+    "costUsd": 0.027545
+  }
+}

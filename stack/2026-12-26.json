@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T18:07:02.162054+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 24,
+  "items": [
+    {
+      "title": "Build Home Assistant touch panels",
+      "urls": [
+        "https://github.com/MaxGramser/homeassistant_espscreen"
+      ],
+      "oneliner": "ESPHome and LVGL templates turn cheap ESP touchscreens into Home Assistant control panels with install docs and camera support."
+    },
+    {
+      "title": "Run a tiny reasoning model",
+      "urls": [
+        "https://github.com/CyberTofue/Superintelligence-1"
+      ],
+      "oneliner": "Clone weights and code for a 72.9M parameter reasoning model that posts strong GSM8K and MATH-500 results."
+    },
+    {
+      "title": "Try a 3D browser book reader",
+      "urls": [
+        "https://github.com/resarytrew/bookworm"
+      ],
+      "oneliner": "WebGL reader opens PDF, EPUB, FB2, TXT, and CBZ files with page turns, annotations, and syncable libraries."
+    },
+    {
+      "title": "Convert USB-B devices to USB-C",
+      "urls": [
+        "https://github.com/1c3d1v3r/C-Portify"
+      ],
+      "oneliner": "Open hardware PCB files let you retrofit old USB-B devices with USB-C using gerbers, BOM, and assembly guidance."
+    },
+    {
+      "title": "See a real glibc math bug",
+      "urls": [
+        "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+      ],
+      "oneliner": "Concrete repro shows glibc cbrt breaks monotonic ordering, which matters if you sort or bucket floats by cube root."
+    },
+    {
+      "title": "Benchmark laptop-sized open models",
+      "urls": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "oneliner": "ECI analysis compares local open models against frontier systems and quantifies the current capability gap on 48GB laptops."
+    },
+    {
+      "title": "Study Happy Eyeballs v3 behavior",
+      "urls": [
+        "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+      ],
+      "oneliner": "Firefox implementation slides show concrete IPv4 and IPv6 connection tuning ideas for engineers working on network latency."
+    },
+    {
+      "title": "Watch a Nix alternative emerge",
+      "urls": [
+        "https://namios.dev/"
+      ],
+      "oneliner": "Declarative package and dotfile manager for Linux and macOS promises atomic rollbacks and multi-source installs in one workflow."
+    },
+    {
+      "title": "Inspect an interactive story game",
+      "urls": [
+        "https://last-page-game.vercel.app"
+      ],
+      "oneliner": "Playable browser narrative is useful inspiration for developers exploring lightweight game loops, branching flows, and polished web UX."
+    },
+    {
+      "title": "Browse a KDE design system proposal",
+      "urls": [
+        "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+      ],
+      "oneliner": "Detailed UI spec with materials, mockups, and component ideas is practical reference material for desktop theming experiments."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "unlocked",
+    "local",
+    "open",
+    "instant"
+  ],
+  "tokenUsage": {
+    "promptTokens": 6091,
+    "completionTokens": 671,
+    "totalTokens": 6762,
+    "costUsd": 0.025292500000000002
+  }
+}

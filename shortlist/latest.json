@@ -1,107 +1,104 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T19:10:38.563425+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T18:06:54.409236+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 64,
+  "totalItemsConsidered": 24,
   "items": [
     {
-      "title": "Ruby 4.1 ships faster and leaner",
+      "title": "A 72.9M model reset small-model expectations",
       "urls": [
-        "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-        "https://nithinbekal.com/posts/ruby-4-1/",
-        "https://codewithrails.com/blog/ruby-4-1-whats-new/"
+        "https://github.com/CyberTofue/Superintelligence-1"
       ],
-      "oneliner": "Ruby 4.1 cuts memory 16% and adds ZJIT, making mature stacks faster without a rewrite.",
+      "oneliner": "Superintelligence-1 claims SOTA reasoning under 100M parameters, reminding teams that architecture and data still beat brute-force scale.",
       "emoji": "🤖"
     },
     {
-      "title": "AirDrop became a zero-click iPhone risk",
+      "title": "Laptop-sized open models are catching up",
       "urls": [
-        "https://calif.io/research/airdrop"
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
       ],
-      "oneliner": "Researchers turned a TLS MITM into a zero-click AirDrop iPhone takeover, even with Contacts Only enabled.",
-      "emoji": "⚠️"
+      "oneliner": "Epoch says laptop-run open models trail frontier systems by 11.2 months, shrinking the cloud advantage faster than expected.",
+      "emoji": "🧠"
     },
     {
-      "title": "Anacron shipped a hidden root backdoor",
+      "title": "Agentic coding is breaking old assumptions",
       "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+        "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
       ],
-      "oneliner": "Anacron versions 2.3-46 through 2.3-53 carried a root backdoor for nearly a year. Supply chain review still fails.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "ZeroTier disclosed a serious security incident",
-      "urls": [
-        "https://status.zerotier.com/posts/details/PEAUZTB"
-      ],
-      "oneliner": "ZeroTier says attackers may have reached billing data and controller keys, forcing users to recreate networks and rotate MFA.",
-      "emoji": "🐛"
-    },
-    {
-      "title": "KFC Japan exposed 17.45 million accounts",
-      "urls": [
-        "https://japan.kfc.co.jp/news_release/8208"
-      ],
-      "oneliner": "KFC Japan says 17.45 million app accounts may be exposed, a reminder that loyalty apps are giant breach surfaces.",
-      "emoji": "📊"
-    },
-    {
-      "title": "France halted online fine payments",
-      "urls": [
-        "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
-      ],
-      "oneliner": "France suspended online fine payments after ANSSI confirmed a compromise, showing government cyber incidents now hit public services directly.",
-      "emoji": "🔍"
-    },
-    {
-      "title": "Futhark 1.0 finally landed",
-      "urls": [
-        "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
-      ],
-      "oneliner": "After nearly a decade, Futhark 1.0 can compile all well-typed programs, including nasty nested parallel GPU cases.",
-      "emoji": "💻"
-    },
-    {
-      "title": "Rust 1.101 gives Cargo sharper controls",
-      "urls": [
-        "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
-      ],
-      "oneliner": "Rust 1.101 adds configurable default Cargo profiles and per-function optimization, giving teams finer control over build tradeoffs.",
-      "emoji": "🛠️"
-    },
-    {
-      "title": "Zig rewrote floating point parsing",
-      "urls": [
-        "https://ziglang.org/devlog/2026/?2026-12-24=#2026-12-24"
-      ],
-      "oneliner": "Zig's new float parser and formatter roughly doubles formatting speed, proving core runtime details still buy real performance.",
+      "oneliner": "GPT-6-era agents are now decompiling games and porting software across platforms, which changes what counts as impossible engineering.",
       "emoji": "⚡"
     },
     {
-      "title": "Windows 11 is finally getting native NVMe",
+      "title": "Blizzard halted StarCraft 2 map publishing",
       "urls": [
-        "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+        "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305"
       ],
-      "oneliner": "Microsoft's native Windows 11 NVMe driver showed random read gains up to 64.89% while cutting CPU overhead.",
+      "oneliner": "Blizzard disabled StarCraft 2 Arcade publishing after malware-tainted maps surfaced, a reminder that mod ecosystems are attack surfaces.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Blackboard went dark after a security incident",
+      "urls": [
+        "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+      ],
+      "oneliner": "Blackboard took its global LMS offline over a security incident, showing how cyber failures now become operational shutdowns.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Gem revoked credentials after an incident",
+      "urls": [
+        "https://status.gem.com"
+      ],
+      "oneliner": "Gem forced logouts and revoked API credentials during a security incident, which is exactly the blast-radius playbook SaaS teams need.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "glibc's cube root breaks monotonicity",
+      "urls": [
+        "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+      ],
+      "oneliner": "glibc's cbrt can violate monotonic ordering on nearby floats, so numerical shortcuts in production code deserve another audit.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Niobium phosphide beat copper at nanoscale",
+      "urls": [
+        "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+      ],
+      "oneliner": "Stanford says NbP nanowires outperform copper in tiny interconnects, which matters because scaling chips now depends on materials breakthroughs.",
       "emoji": "🏭"
+    },
+    {
+      "title": "Data center growth hit eminent domain",
+      "urls": [
+        "https://twitter.com/Ansleysgarden/status/2135831753877016946"
+      ],
+      "oneliner": "A Georgia family says eminent domain took their home for a data center, putting AI infrastructure's local political costs in view.",
+      "emoji": "💰"
+    },
+    {
+      "title": "Firefox is testing Happy Eyeballs v3",
+      "urls": [
+        "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+      ],
+      "oneliner": "Firefox's Happy Eyeballs v3 work targets faster IPv4 and IPv6 fallback, the kind of invisible reliability users actually notice.",
+      "emoji": "💻"
     }
   ],
   "keywords": [
     "cracked",
-    "racing",
-    "breached",
-    "autonomy",
     "surpassed",
+    "weaponized",
+    "autonomy",
     "scarcity",
-    "weaponized"
+    "leaked",
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 14548,
-    "completionTokens": 796,
-    "totalTokens": 15344,
-    "costUsd": 0.04831
+    "promptTokens": 6266,
+    "completionTokens": 792,
+    "totalTokens": 7058,
+    "costUsd": 0.027545
   }
 }
