@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T18:07:02.162054+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T18:28:08.281438+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 24,
+  "totalItemsConsidered": 71,
   "items": [
     {
-      "title": "Build Home Assistant touch panels",
+      "title": "Tiny remote desktop over WebRTC",
       "urls": [
-        "https://github.com/MaxGramser/homeassistant_espscreen"
+        "https://github.com/LewisOrton/tailremote"
       ],
-      "oneliner": "ESPHome and LVGL templates turn cheap ESP touchscreens into Home Assistant control panels with install docs and camera support."
+      "oneliner": "Peer-to-peer remote desktop fits in 0.5 MB and streams up to 120 FPS on Windows, macOS, and Linux."
     },
     {
-      "title": "Run a tiny reasoning model",
+      "title": "Offline neural ebook vault",
       "urls": [
-        "https://github.com/CyberTofue/Superintelligence-1"
+        "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/"
       ],
-      "oneliner": "Clone weights and code for a 72.9M parameter reasoning model that posts strong GSM8K and MATH-500 results."
+      "oneliner": "Rust ebook vault compresses 5,676 books to 626.99 MB with fast offline search and integer-only decoding."
     },
     {
-      "title": "Try a 3D browser book reader",
+      "title": "Verified Lean proof checker",
       "urls": [
-        "https://github.com/resarytrew/bookworm"
+        "https://leanprover.github.io/doppio/"
       ],
-      "oneliner": "WebGL reader opens PDF, EPUB, FB2, TXT, and CBZ files with page turns, annotations, and syncable libraries."
+      "oneliner": "Lean proof checker in x86-64 beats 15 alternatives on Mathlib while preserving verified correctness guarantees."
     },
     {
-      "title": "Convert USB-B devices to USB-C",
+      "title": "Fast IP routing table library",
       "urls": [
-        "https://github.com/1c3d1v3r/C-Portify"
+        "https://gaissmai.github.io/bart/"
       ],
-      "oneliner": "Open hardware PCB files let you retrofit old USB-B devices with USB-C using gerbers, BOM, and assembly guidance."
+      "oneliner": "Go routing table library stores millions of CIDR prefixes and performs longest-prefix lookups with memory-efficient compression."
     },
     {
-      "title": "See a real glibc math bug",
+      "title": "Static Git repository publisher",
       "urls": [
-        "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+        "https://alexwlchan.net/2026/static-git/"
       ],
-      "oneliner": "Concrete repro shows glibc cbrt breaks monotonic ordering, which matters if you sort or bucket floats by cube root."
+      "oneliner": "This walkthrough shows how to turn Git repos into static HTML with README, commit history, and file browsing."
     },
     {
-      "title": "Benchmark laptop-sized open models",
+      "title": "GPU JSON parsing algorithm",
       "urls": [
-        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "http://chunkofcoal.com/posts/gpu-json/"
       ],
-      "oneliner": "ECI analysis compares local open models against frontier systems and quantifies the current capability gap on 48GB laptops."
+      "oneliner": "Deep dive explains a GPU JSON parser in Rust, including tokenization, grammar checks, and parallel execution strategy."
     },
     {
-      "title": "Study Happy Eyeballs v3 behavior",
+      "title": "Human-like mouse automation guide",
       "urls": [
-        "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
+        "https://sylvestre.dev/blog/human-mouse-movement"
       ],
-      "oneliner": "Firefox implementation slides show concrete IPv4 and IPv6 connection tuning ideas for engineers working on network latency."
+      "oneliner": "Hands-on anti-bot tutorial shows why naive mouse events fail and how timing and trajectories affect detection."
     },
     {
-      "title": "Watch a Nix alternative emerge",
+      "title": "False sharing performance investigation",
       "urls": [
-        "https://namios.dev/"
+        "https://orlp.net/blog/spooky-false-sharing/"
       ],
-      "oneliner": "Declarative package and dotfile manager for Linux and macOS promises atomic rollbacks and multi-source installs in one workflow."
+      "oneliner": "Excellent concurrency write-up shows 3x to 4x slowdowns from false sharing, with concrete cache-line mitigation tactics."
     },
     {
-      "title": "Inspect an interactive story game",
+      "title": "BPlusTree implementation notes",
       "urls": [
-        "https://last-page-game.vercel.app"
+        "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/"
       ],
-      "oneliner": "Playable browser narrative is useful inspiration for developers exploring lightweight game loops, branching flows, and polished web UX."
+      "oneliner": "Detailed database systems walkthrough covers BPlusTree inserts, deletes, tombstones, and a browser visualizer for debugging."
     },
     {
-      "title": "Browse a KDE design system proposal",
+      "title": "Tiny software catalog archive",
       "urls": [
-        "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"
+        "https://tinyapps.org/"
       ],
-      "oneliner": "Detailed UI spec with materials, mockups, and component ideas is practical reference material for desktop theming experiments."
+      "oneliner": "Curated archive of sub-1.44 MB apps helps developers find lightweight utilities, old-school tools, and portable binaries fast."
     }
   ],
   "keywords": [
     "shipped",
     "offline",
     "blazing",
-    "unlocked",
-    "local",
     "open",
-    "instant"
+    "native",
+    "instant",
+    "replaced"
   ],
   "tokenUsage": {
-    "promptTokens": 6091,
-    "completionTokens": 671,
-    "totalTokens": 6762,
-    "costUsd": 0.025292500000000002
+    "promptTokens": 15159,
+    "completionTokens": 647,
+    "totalTokens": 15806,
+    "costUsd": 0.0476025
   }
 }

@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T18:28:01.702562+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 71,
+  "items": [
+    {
+      "title": "Nvidia is eating EUV capacity",
+      "urls": [
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      ],
+      "oneliner": "Nvidia now consumes 6 to 9 percent of global EUV capacity. AI demand is becoming a hard manufacturing bottleneck.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "Intel is pitching a memory-heavy AI GPU",
+      "urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+      ],
+      "oneliner": "Intel says its D270 packs up to 480GB at 350W. Memory capacity is now the real frontier-model constraint.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Dutch court banned Meta smart glasses",
+      "urls": [
+        "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+      ],
+      "oneliner": "A Dutch court banned Meta's smart glasses sales. Regulators are finally targeting AI data collection at the device level.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Google tightened Gemini cryptanalysis safeguards",
+      "urls": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      ],
+      "oneliner": "Google added Gemini safeguards against cryptanalysis abuse. Frontier models are now treated as potential offensive security infrastructure.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Researchers pushed SHA-512 collisions further",
+      "urls": [
+        "https://eprint.iacr.org/2026/3595"
+      ],
+      "oneliner": "Researchers demonstrated practical 37 and 38-step SHA-512 collisions. Not a break yet, but the safety margin keeps shrinking.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Bot detection now watches your mouse",
+      "urls": [
+        "https://sylvestre.dev/blog/human-mouse-movement"
+      ],
+      "oneliner": "One developer spent four days faking human mouse movement. Anti-bot systems increasingly inspect behavior, not just browser fingerprints.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Small sites are fighting scraper traffic",
+      "urls": [
+        "https://bruceediger.com/posts/got-offended/"
+      ],
+      "oneliner": "A single rogue user agent made 10,375 image requests in months. The scraping tax on independent sites is getting real.",
+      "emoji": "📊"
+    },
+    {
+      "title": "GPU JSON parsing is getting serious",
+      "urls": [
+        "http://chunkofcoal.com/posts/gpu-json/"
+      ],
+      "oneliner": "JSON Huang shows how to parse JSON on GPUs. Data ingestion is starting to move onto the same accelerators as inference.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "AWS researchers sped up Lean proof checking",
+      "urls": [
+        "https://leanprover.github.io/doppio/"
+      ],
+      "oneliner": "Doppio checked Mathlib with fewer instructions than 15 alternatives. Verified optimization is becoming a practical systems technique.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Remote desktop shrank below one megabyte",
+      "urls": [
+        "https://github.com/LewisOrton/tailremote"
+      ],
+      "oneliner": "TailRemote delivers WebRTC desktop streaming in 0.5 MB. Developer tools keep getting smaller while expectations keep getting bigger.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "racing",
+    "banned",
+    "scarcity",
+    "weaponized",
+    "autonomy",
+    "surpassed"
+  ],
+  "tokenUsage": {
+    "promptTokens": 15334,
+    "completionTokens": 766,
+    "totalTokens": 16100,
+    "costUsd": 0.049825
+  }
+}
