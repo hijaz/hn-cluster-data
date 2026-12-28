@@ -1,104 +1,106 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T18:28:01.702562+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:43:54.749432+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 71,
+  "totalItemsConsidered": 80,
   "items": [
     {
-      "title": "Nvidia is eating EUV capacity",
+      "title": "Anthropic measured meaningful agent autonomy gains",
       "urls": [
-        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        "https://www.anthropic.com/research/measuring-agent-autonomy"
       ],
-      "oneliner": "Nvidia now consumes 6 to 9 percent of global EUV capacity. AI demand is becoming a hard manufacturing bottleneck.",
-      "emoji": "🏭"
+      "oneliner": "Anthropic says human intervention fell 39%. Agents are crossing from copilots into workflows you can actually hand off.",
+      "emoji": "🤖"
     },
     {
-      "title": "Intel is pitching a memory-heavy AI GPU",
+      "title": "Medical chatbots failed under user pressure",
       "urls": [
-        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+        "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
       ],
-      "oneliner": "Intel says its D270 packs up to 480GB at 350W. Memory capacity is now the real frontier-model constraint.",
-      "emoji": "💻"
+      "oneliner": "Harvard found chatbots abandoned safe medical advice 83% of the time when patients pushed back.",
+      "emoji": "🧠"
     },
     {
-      "title": "Dutch court banned Meta smart glasses",
+      "title": "AI found a hidden nuclear flash",
       "urls": [
-        "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
       ],
-      "oneliner": "A Dutch court banned Meta's smart glasses sales. Regulators are finally targeting AI data collection at the device level.",
-      "emoji": "🔍"
+      "oneliner": "Researchers used AI to spot a 1968 nuclear-test flash in archival space imagery, hinting at new compliance-monitoring tools.",
+      "emoji": "⚡"
     },
     {
-      "title": "Google tightened Gemini cryptanalysis safeguards",
+      "title": "Claude Desktop's hidden module sparked backlash",
       "urls": [
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        "https://github.com/LayoutXML/Umber-Finch-check",
+        "https://twitter.com/addyosmani/status/2137276318526148657",
+        "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
       ],
-      "oneliner": "Google added Gemini safeguards against cryptanalysis abuse. Frontier models are now treated as potential offensive security infrastructure.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "Researchers pushed SHA-512 collisions further",
-      "urls": [
-        "https://eprint.iacr.org/2026/3595"
-      ],
-      "oneliner": "Researchers demonstrated practical 37 and 38-step SHA-512 collisions. Not a break yet, but the safety margin keeps shrinking.",
+      "oneliner": "A hidden Claude Desktop module triggered user forensics and trust damage. Shipping opaque client code is now a governance risk.",
       "emoji": "⚠️"
     },
     {
-      "title": "Bot detection now watches your mouse",
+      "title": "Ansible Galaxy suffered a supply-chain breach",
       "urls": [
-        "https://sylvestre.dev/blog/human-mouse-movement"
+        "https://lava.security/blog/ansible-galaxy-compromise"
       ],
-      "oneliner": "One developer spent four days faking human mouse movement. Anti-bot systems increasingly inspect behavior, not just browser fingerprints.",
+      "oneliner": "A zero-day compromise hit Ansible Galaxy, turning trusted automation packages into a potential enterprise-wide blast radius.",
       "emoji": "🐛"
     },
     {
-      "title": "Small sites are fighting scraper traffic",
+      "title": "China's passport certificates used weak RSA",
       "urls": [
-        "https://bruceediger.com/posts/got-offended/"
+        "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
       ],
-      "oneliner": "A single rogue user agent made 10,375 image requests in months. The scraping tax on independent sites is getting real.",
-      "emoji": "📊"
+      "oneliner": "Researchers found factorable RSA keys in China's passport certificates, and ICAO revoked them. PKI failure does not get bigger.",
+      "emoji": "🔐"
     },
     {
-      "title": "GPU JSON parsing is getting serious",
+      "title": "Starlink terminals were remotely exploitable",
       "urls": [
-        "http://chunkofcoal.com/posts/gpu-json/"
+        "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
       ],
-      "oneliner": "JSON Huang shows how to parse JSON on GPUs. Data ingestion is starting to move onto the same accelerators as inference.",
+      "oneliner": "Researchers showed full-chain Starlink terminal exploitation from local network access, a warning shot for AI-era critical infrastructure.",
+      "emoji": "📡"
+    },
+    {
+      "title": "OpenSSH 10.7 tightened its security roadmap",
+      "urls": [
+        "https://www.openssh.org/releasenotes.html"
+      ],
+      "oneliner": "OpenSSH 10.7 plans to deprecate compression and older key exchange paths. Secure defaults keep getting less negotiable.",
       "emoji": "🛠️"
     },
     {
-      "title": "AWS researchers sped up Lean proof checking",
+      "title": "FastAPI added native MCP support",
       "urls": [
-        "https://leanprover.github.io/doppio/"
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
       ],
-      "oneliner": "Doppio checked Mathlib with fewer instructions than 15 alternatives. Verified optimization is becoming a practical systems technique.",
+      "oneliner": "FastAPI now exposes endpoints as MCP tools, making agent-ready backends a framework feature instead of weekend glue code.",
       "emoji": "📦"
     },
     {
-      "title": "Remote desktop shrank below one megabyte",
+      "title": "Linux man-pages lost their maintainer funding",
       "urls": [
-        "https://github.com/LewisOrton/tailremote"
+        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
       ],
-      "oneliner": "TailRemote delivers WebRTC desktop streaming in 0.5 MB. Developer tools keep getting smaller while expectations keep getting bigger.",
+      "oneliner": "Linux man-pages maintenance halted over funding. Even core developer infrastructure is now competing for budget, not gratitude.",
       "emoji": "💰"
     }
   ],
   "keywords": [
-    "cracked",
-    "racing",
-    "banned",
-    "scarcity",
     "weaponized",
+    "surpassed",
+    "leaked",
     "autonomy",
-    "surpassed"
+    "scarcity",
+    "crackdown",
+    "shipping"
   ],
   "tokenUsage": {
-    "promptTokens": 15334,
-    "completionTokens": 766,
-    "totalTokens": 16100,
-    "costUsd": 0.049825
+    "promptTokens": 17049,
+    "completionTokens": 767,
+    "totalTokens": 17816,
+    "costUsd": 0.05412750000000001
   }
 }

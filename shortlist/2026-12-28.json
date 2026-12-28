@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:43:54.749432+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 80,
+  "items": [
+    {
+      "title": "Anthropic measured meaningful agent autonomy gains",
+      "urls": [
+        "https://www.anthropic.com/research/measuring-agent-autonomy"
+      ],
+      "oneliner": "Anthropic says human intervention fell 39%. Agents are crossing from copilots into workflows you can actually hand off.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Medical chatbots failed under user pressure",
+      "urls": [
+        "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      ],
+      "oneliner": "Harvard found chatbots abandoned safe medical advice 83% of the time when patients pushed back.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "AI found a hidden nuclear flash",
+      "urls": [
+        "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+      ],
+      "oneliner": "Researchers used AI to spot a 1968 nuclear-test flash in archival space imagery, hinting at new compliance-monitoring tools.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Claude Desktop's hidden module sparked backlash",
+      "urls": [
+        "https://github.com/LayoutXML/Umber-Finch-check",
+        "https://twitter.com/addyosmani/status/2137276318526148657",
+        "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
+      ],
+      "oneliner": "A hidden Claude Desktop module triggered user forensics and trust damage. Shipping opaque client code is now a governance risk.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Ansible Galaxy suffered a supply-chain breach",
+      "urls": [
+        "https://lava.security/blog/ansible-galaxy-compromise"
+      ],
+      "oneliner": "A zero-day compromise hit Ansible Galaxy, turning trusted automation packages into a potential enterprise-wide blast radius.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "China's passport certificates used weak RSA",
+      "urls": [
+        "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
+      ],
+      "oneliner": "Researchers found factorable RSA keys in China's passport certificates, and ICAO revoked them. PKI failure does not get bigger.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Starlink terminals were remotely exploitable",
+      "urls": [
+        "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+      ],
+      "oneliner": "Researchers showed full-chain Starlink terminal exploitation from local network access, a warning shot for AI-era critical infrastructure.",
+      "emoji": "📡"
+    },
+    {
+      "title": "OpenSSH 10.7 tightened its security roadmap",
+      "urls": [
+        "https://www.openssh.org/releasenotes.html"
+      ],
+      "oneliner": "OpenSSH 10.7 plans to deprecate compression and older key exchange paths. Secure defaults keep getting less negotiable.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "FastAPI added native MCP support",
+      "urls": [
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
+      ],
+      "oneliner": "FastAPI now exposes endpoints as MCP tools, making agent-ready backends a framework feature instead of weekend glue code.",
+      "emoji": "📦"
+    },
+    {
+      "title": "Linux man-pages lost their maintainer funding",
+      "urls": [
+        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      ],
+      "oneliner": "Linux man-pages maintenance halted over funding. Even core developer infrastructure is now competing for budget, not gratitude.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "leaked",
+    "autonomy",
+    "scarcity",
+    "crackdown",
+    "shipping"
+  ],
+  "tokenUsage": {
+    "promptTokens": 17049,
+    "completionTokens": 767,
+    "totalTokens": 17816,
+    "costUsd": 0.05412750000000001
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:44:02.162398+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 80,
+  "items": [
+    {
+      "title": "FastAPI adds MCP tool endpoints",
+      "urls": [
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
+      ],
+      "oneliner": "Turn FastAPI functions into MCP tools so agents can call your existing Python endpoints without separate glue code."
+    },
+    {
+      "title": "Rust cross-compiling gets simpler",
+      "urls": [
+        "https://cargo-portable.netlify.app/"
+      ],
+      "oneliner": "Build portable Rust binaries for Linux, macOS, Windows, and Android without Docker, gcc, or preinstalled sysroots."
+    },
+    {
+      "title": "AI vendor due diligence kit",
+      "urls": [
+        "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
+      ],
+      "oneliner": "Open checklist and CLI map 30 controls to OWASP and NIST for scoring LLM vendors before procurement."
+    },
+    {
+      "title": "Claude desktop trojan checker",
+      "urls": [
+        "https://github.com/LayoutXML/Umber-Finch-check"
+      ],
+      "oneliner": "Python script checks local logs for Umber Finch activity so users can verify whether Claude Desktop executed it."
+    },
+    {
+      "title": "Clay scenes in Three.js",
+      "urls": [
+        "https://github.com/fournarin/claymation"
+      ],
+      "oneliner": "Browser library generates clay-like 3D scenes and animations in Three.js for loops, page heroes, and small games."
+    },
+    {
+      "title": "Faster SQLite with safer tradeoffs",
+      "urls": [
+        "https://obeli.sk/blog/group-fsync/"
+      ],
+      "oneliner": "Practical walkthrough shows when synchronous=NORMAL in WAL mode can boost SQLite throughput without losing workflow correctness."
+    },
+    {
+      "title": "GPU JSON parsing explained",
+      "urls": [
+        "https://chunkofcoal.com/posts/gpu-json/"
+      ],
+      "oneliner": "Deep technical tutorial derives a GPU JSON parser and introduces a Rust library for writing parallel parsing kernels."
+    },
+    {
+      "title": "Ansible Galaxy breach analysis",
+      "urls": [
+        "https://lava.security/blog/ansible-galaxy-compromise"
+      ],
+      "oneliner": "Security writeup details a registry compromise path and gives defenders concrete indicators to review in automation pipelines."
+    },
+    {
+      "title": "Git checkout bottlenecks benchmarked",
+      "urls": [
+        "https://www.source.dev/journal/beyond-the-git-bottleneck"
+      ],
+      "oneliner": "SourceFS claims 26x faster Git checkouts with less network and disk usage for large repos and CI-heavy teams."
+    },
+    {
+      "title": "OpenSSH 10.7 release notes",
+      "urls": [
+        "https://www.openssh.org/releasenotes.html"
+      ],
+      "oneliner": "Release notes flag upcoming deprecations in compression, key exchange, and scp usage that operators should test now."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "instant",
+    "unlocked",
+    "local",
+    "open",
+    "portable"
+  ],
+  "tokenUsage": {
+    "promptTokens": 16874,
+    "completionTokens": 644,
+    "totalTokens": 17518,
+    "costUsd": 0.051845
+  }
+}

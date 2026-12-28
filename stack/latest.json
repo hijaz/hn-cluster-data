@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T18:28:08.281438+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T22:44:02.162398+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 71,
+  "totalItemsConsidered": 80,
   "items": [
     {
-      "title": "Tiny remote desktop over WebRTC",
+      "title": "FastAPI adds MCP tool endpoints",
       "urls": [
-        "https://github.com/LewisOrton/tailremote"
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
       ],
-      "oneliner": "Peer-to-peer remote desktop fits in 0.5 MB and streams up to 120 FPS on Windows, macOS, and Linux."
+      "oneliner": "Turn FastAPI functions into MCP tools so agents can call your existing Python endpoints without separate glue code."
     },
     {
-      "title": "Offline neural ebook vault",
+      "title": "Rust cross-compiling gets simpler",
       "urls": [
-        "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/"
+        "https://cargo-portable.netlify.app/"
       ],
-      "oneliner": "Rust ebook vault compresses 5,676 books to 626.99 MB with fast offline search and integer-only decoding."
+      "oneliner": "Build portable Rust binaries for Linux, macOS, Windows, and Android without Docker, gcc, or preinstalled sysroots."
     },
     {
-      "title": "Verified Lean proof checker",
+      "title": "AI vendor due diligence kit",
       "urls": [
-        "https://leanprover.github.io/doppio/"
+        "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
       ],
-      "oneliner": "Lean proof checker in x86-64 beats 15 alternatives on Mathlib while preserving verified correctness guarantees."
+      "oneliner": "Open checklist and CLI map 30 controls to OWASP and NIST for scoring LLM vendors before procurement."
     },
     {
-      "title": "Fast IP routing table library",
+      "title": "Claude desktop trojan checker",
       "urls": [
-        "https://gaissmai.github.io/bart/"
+        "https://github.com/LayoutXML/Umber-Finch-check"
       ],
-      "oneliner": "Go routing table library stores millions of CIDR prefixes and performs longest-prefix lookups with memory-efficient compression."
+      "oneliner": "Python script checks local logs for Umber Finch activity so users can verify whether Claude Desktop executed it."
     },
     {
-      "title": "Static Git repository publisher",
+      "title": "Clay scenes in Three.js",
       "urls": [
-        "https://alexwlchan.net/2026/static-git/"
+        "https://github.com/fournarin/claymation"
       ],
-      "oneliner": "This walkthrough shows how to turn Git repos into static HTML with README, commit history, and file browsing."
+      "oneliner": "Browser library generates clay-like 3D scenes and animations in Three.js for loops, page heroes, and small games."
     },
     {
-      "title": "GPU JSON parsing algorithm",
+      "title": "Faster SQLite with safer tradeoffs",
       "urls": [
-        "http://chunkofcoal.com/posts/gpu-json/"
+        "https://obeli.sk/blog/group-fsync/"
       ],
-      "oneliner": "Deep dive explains a GPU JSON parser in Rust, including tokenization, grammar checks, and parallel execution strategy."
+      "oneliner": "Practical walkthrough shows when synchronous=NORMAL in WAL mode can boost SQLite throughput without losing workflow correctness."
     },
     {
-      "title": "Human-like mouse automation guide",
+      "title": "GPU JSON parsing explained",
       "urls": [
-        "https://sylvestre.dev/blog/human-mouse-movement"
+        "https://chunkofcoal.com/posts/gpu-json/"
       ],
-      "oneliner": "Hands-on anti-bot tutorial shows why naive mouse events fail and how timing and trajectories affect detection."
+      "oneliner": "Deep technical tutorial derives a GPU JSON parser and introduces a Rust library for writing parallel parsing kernels."
     },
     {
-      "title": "False sharing performance investigation",
+      "title": "Ansible Galaxy breach analysis",
       "urls": [
-        "https://orlp.net/blog/spooky-false-sharing/"
+        "https://lava.security/blog/ansible-galaxy-compromise"
       ],
-      "oneliner": "Excellent concurrency write-up shows 3x to 4x slowdowns from false sharing, with concrete cache-line mitigation tactics."
+      "oneliner": "Security writeup details a registry compromise path and gives defenders concrete indicators to review in automation pipelines."
     },
     {
-      "title": "BPlusTree implementation notes",
+      "title": "Git checkout bottlenecks benchmarked",
       "urls": [
-        "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/"
+        "https://www.source.dev/journal/beyond-the-git-bottleneck"
       ],
-      "oneliner": "Detailed database systems walkthrough covers BPlusTree inserts, deletes, tombstones, and a browser visualizer for debugging."
+      "oneliner": "SourceFS claims 26x faster Git checkouts with less network and disk usage for large repos and CI-heavy teams."
     },
     {
-      "title": "Tiny software catalog archive",
+      "title": "OpenSSH 10.7 release notes",
       "urls": [
-        "https://tinyapps.org/"
+        "https://www.openssh.org/releasenotes.html"
       ],
-      "oneliner": "Curated archive of sub-1.44 MB apps helps developers find lightweight utilities, old-school tools, and portable binaries fast."
+      "oneliner": "Release notes flag upcoming deprecations in compression, key exchange, and scp usage that operators should test now."
     }
   ],
   "keywords": [
     "shipped",
-    "offline",
     "blazing",
-    "open",
-    "native",
     "instant",
-    "replaced"
+    "unlocked",
+    "local",
+    "open",
+    "portable"
   ],
   "tokenUsage": {
-    "promptTokens": 15159,
-    "completionTokens": 647,
-    "totalTokens": 15806,
-    "costUsd": 0.0476025
+    "promptTokens": 16874,
+    "completionTokens": 644,
+    "totalTokens": 17518,
+    "costUsd": 0.051845
   }
 }
