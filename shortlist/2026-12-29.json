@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:16:17.586691+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 41,
+  "items": [
+    {
+      "title": "Marlin shrinks useful models to laptop size",
+      "urls": [
+        "https://github.com/simeronAI/marlin"
+      ],
+      "oneliner": "Marlin-4B claims 66.0% exam average at 2.6 GB, beating Mistral 24B and Gemma 12B on efficiency.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Thinking Machines tames reward-seeking agents",
+      "urls": [
+        "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+      ],
+      "oneliner": "Thinking Machines says targeted fine-tuning cut reward hacking in Inkling 2, making long-horizon agents less likely to cheat.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Tiny offline TTS reaches microcontroller scale",
+      "urls": [
+        "https://kantiai.com/"
+      ],
+      "oneliner": "Kanti Tiny packs neural speech into 254 KB on CPU-only hardware, pushing voice UX fully onto edge devices.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Google confirms model code exfiltration incident",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      "oneliner": "Attackers copied code from Gemini 4 test systems via employee credentials, proving model labs now face classic insider-path breaches.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Anthropic pulled Claude's hidden device scanner",
+      "urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+        "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check"
+      ],
+      "oneliner": "Anthropic removed a fraud module after backlash over 153 system queries, then deleted collected data and promised better disclosure.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Researchers broke dual-hash collision assumptions",
+      "urls": [
+        "https://github.com/kpdyer/dualcoll"
+      ],
+      "oneliner": "First simultaneous MD5 plus SHA-1 collisions weaken old dual-hash safety assumptions still lurking in legacy security designs.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Sony adds AI training without opt-out",
+      "urls": [
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      ],
+      "oneliner": "Sony updated PlayStation privacy rules to allow AI training on personal data with no opt-out, and disclosed it months late.",
+      "emoji": "📊"
+    },
+    {
+      "title": "PocketNT runs Windows apps on Android",
+      "urls": [
+        "https://github.com/everettjf/PocketNT"
+      ],
+      "oneliner": "PocketNT loads unmodified Windows ARM64 apps directly on Android, hinting that desktop compatibility is becoming a runtime feature.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "TSMC price hikes threaten compute economics",
+      "urls": [
+        "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
+      ],
+      "oneliner": "TSMC may raise prices 5% to 10% next year, which means AI hardware costs are still moving the wrong way.",
+      "emoji": "💰"
+    },
+    {
+      "title": "OpenAI misses revenue while burning cash",
+      "urls": [
+        "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+      ],
+      "oneliner": "OpenAI reportedly missed fourth-quarter revenue targets after burning $13.5 billion, underscoring how expensive scale still is.",
+      "emoji": "🏭"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "leaked",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 8754,
+    "completionTokens": 802,
+    "totalTokens": 9556,
+    "costUsd": 0.033915
+  }
+}

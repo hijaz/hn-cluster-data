@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T22:44:02.162398+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:16:26.211960+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 80,
+  "totalItemsConsidered": 41,
   "items": [
     {
-      "title": "FastAPI adds MCP tool endpoints",
+      "title": "Tiny local model with real speed",
       "urls": [
-        "https://fastapi.tiangolo.com/tutorial/mcp/"
+        "https://github.com/simeronAI/marlin"
       ],
-      "oneliner": "Turn FastAPI functions into MCP tools so agents can call your existing Python endpoints without separate glue code."
+      "oneliner": "Apache-2.0 4B model runs at 114.9 tok/s and beats larger Mistral 24B and Gemma 12B checkpoints."
     },
     {
-      "title": "Rust cross-compiling gets simpler",
+      "title": "Windows apps run natively on Android",
       "urls": [
-        "https://cargo-portable.netlify.app/"
+        "https://github.com/everettjf/PocketNT"
       ],
-      "oneliner": "Build portable Rust binaries for Linux, macOS, Windows, and Android without Docker, gcc, or preinstalled sysroots."
+      "oneliner": "Loads unmodified Windows ARM64 apps on Android without a VM, with Prism support for x64 and 32-bit programs."
     },
     {
-      "title": "AI vendor due diligence kit",
+      "title": "Legacy BIOS boots on UEFI hardware",
       "urls": [
-        "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist"
+        "https://github.com/ReBIOS-Project/ReBIOS"
       ],
-      "oneliner": "Open checklist and CLI map 30 controls to OWASP and NIST for scoring LLM vendors before procurement."
+      "oneliner": "Minimal hypervisor restores BIOS-only OS booting on UEFI machines using SeaBIOS and hardware virtualization passthrough."
     },
     {
-      "title": "Claude desktop trojan checker",
+      "title": "Dual hash collision proof code",
       "urls": [
-        "https://github.com/LayoutXML/Umber-Finch-check"
+        "https://github.com/kpdyer/dualcoll"
       ],
-      "oneliner": "Python script checks local logs for Umber Finch activity so users can verify whether Claude Desktop executed it."
+      "oneliner": "Research repo reproduces simultaneous MD5 plus SHA-1 collisions on 16 CPU cores, useful for crypto audits and demos."
     },
     {
-      "title": "Clay scenes in Three.js",
+      "title": "SBCL gets better debugging support",
       "urls": [
-        "https://github.com/fournarin/claymation"
+        "https://sbcl.org/news.html#2.7.0"
       ],
-      "oneliner": "Browser library generates clay-like 3D scenes and animations in Three.js for loops, page heroes, and small games."
+      "oneliner": "Common Lisp 2.7.0 adds breakpoint-based single stepping, better Windows event handling, and expanded architecture support."
     },
     {
-      "title": "Faster SQLite with safer tradeoffs",
+      "title": "C++ build system with modules",
       "urls": [
-        "https://obeli.sk/blog/group-fsync/"
+        "https://ozgurakkurt.com/blog/cpp-build-system/"
       ],
-      "oneliner": "Practical walkthrough shows when synchronous=NORMAL in WAL mode can boost SQLite throughput without losing workflow correctness."
+      "oneliner": "Hands-on writeup and code show a Cargo-like C++ build system with modules, fuzzing, formatting, and profiling built in."
     },
     {
-      "title": "GPU JSON parsing explained",
+      "title": "Generate C4 docs from source",
       "urls": [
-        "https://chunkofcoal.com/posts/gpu-json/"
+        "https://www.youtube.com/watch?v=i15hYZLT_5Y"
       ],
-      "oneliner": "Deep technical tutorial derives a GPU JSON parser and introduces a Rust library for writing parallel parsing kernels."
+      "oneliner": "Rust tool turns codebases into Markdown C4 architecture docs with local models, useful for onboarding and legacy system mapping."
     },
     {
-      "title": "Ansible Galaxy breach analysis",
+      "title": "Microcontroller TTS that runs offline",
       "urls": [
-        "https://lava.security/blog/ansible-galaxy-compromise"
+        "https://kantiai.com/"
       ],
-      "oneliner": "Security writeup details a registry compromise path and gives defenders concrete indicators to review in automation pipelines."
+      "oneliner": "Open-source 254KB neural TTS runs on CPU-only devices like ESP32-C3 and generates 24 kHz speech fully offline."
     },
     {
-      "title": "Git checkout bottlenecks benchmarked",
+      "title": "Quick AI hardware fit checker",
       "urls": [
-        "https://www.source.dev/journal/beyond-the-git-bottleneck"
+        "https://redlinecortex.itch.io/fitcheck"
       ],
-      "oneliner": "SourceFS claims 26x faster Git checkouts with less network and disk usage for large repos and CI-heavy teams."
+      "oneliner": "Small utility helps estimate whether a machine can run specific AI models before you waste time downloading them."
     },
     {
-      "title": "OpenSSH 10.7 release notes",
+      "title": "Math repo for deep exploration",
       "urls": [
-        "https://www.openssh.org/releasenotes.html"
+        "https://github.com/constantterm/gln"
       ],
-      "oneliner": "Release notes flag upcoming deprecations in compression, key exchange, and scp usage that operators should test now."
+      "oneliner": "Apache-2.0 repository collects Langlands, automorphic forms, and GRH materials for developers building math-heavy research tooling."
     }
   ],
   "keywords": [
     "shipped",
+    "offline",
     "blazing",
     "instant",
-    "unlocked",
     "local",
     "open",
-    "portable"
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 16874,
-    "completionTokens": 644,
-    "totalTokens": 17518,
-    "costUsd": 0.051845
+    "promptTokens": 8579,
+    "completionTokens": 685,
+    "totalTokens": 9264,
+    "costUsd": 0.0317225
   }
 }

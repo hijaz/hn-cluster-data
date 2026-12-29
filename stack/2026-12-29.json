@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:16:26.211960+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 41,
+  "items": [
+    {
+      "title": "Tiny local model with real speed",
+      "urls": [
+        "https://github.com/simeronAI/marlin"
+      ],
+      "oneliner": "Apache-2.0 4B model runs at 114.9 tok/s and beats larger Mistral 24B and Gemma 12B checkpoints."
+    },
+    {
+      "title": "Windows apps run natively on Android",
+      "urls": [
+        "https://github.com/everettjf/PocketNT"
+      ],
+      "oneliner": "Loads unmodified Windows ARM64 apps on Android without a VM, with Prism support for x64 and 32-bit programs."
+    },
+    {
+      "title": "Legacy BIOS boots on UEFI hardware",
+      "urls": [
+        "https://github.com/ReBIOS-Project/ReBIOS"
+      ],
+      "oneliner": "Minimal hypervisor restores BIOS-only OS booting on UEFI machines using SeaBIOS and hardware virtualization passthrough."
+    },
+    {
+      "title": "Dual hash collision proof code",
+      "urls": [
+        "https://github.com/kpdyer/dualcoll"
+      ],
+      "oneliner": "Research repo reproduces simultaneous MD5 plus SHA-1 collisions on 16 CPU cores, useful for crypto audits and demos."
+    },
+    {
+      "title": "SBCL gets better debugging support",
+      "urls": [
+        "https://sbcl.org/news.html#2.7.0"
+      ],
+      "oneliner": "Common Lisp 2.7.0 adds breakpoint-based single stepping, better Windows event handling, and expanded architecture support."
+    },
+    {
+      "title": "C++ build system with modules",
+      "urls": [
+        "https://ozgurakkurt.com/blog/cpp-build-system/"
+      ],
+      "oneliner": "Hands-on writeup and code show a Cargo-like C++ build system with modules, fuzzing, formatting, and profiling built in."
+    },
+    {
+      "title": "Generate C4 docs from source",
+      "urls": [
+        "https://www.youtube.com/watch?v=i15hYZLT_5Y"
+      ],
+      "oneliner": "Rust tool turns codebases into Markdown C4 architecture docs with local models, useful for onboarding and legacy system mapping."
+    },
+    {
+      "title": "Microcontroller TTS that runs offline",
+      "urls": [
+        "https://kantiai.com/"
+      ],
+      "oneliner": "Open-source 254KB neural TTS runs on CPU-only devices like ESP32-C3 and generates 24 kHz speech fully offline."
+    },
+    {
+      "title": "Quick AI hardware fit checker",
+      "urls": [
+        "https://redlinecortex.itch.io/fitcheck"
+      ],
+      "oneliner": "Small utility helps estimate whether a machine can run specific AI models before you waste time downloading them."
+    },
+    {
+      "title": "Math repo for deep exploration",
+      "urls": [
+        "https://github.com/constantterm/gln"
+      ],
+      "oneliner": "Apache-2.0 repository collects Langlands, automorphic forms, and GRH materials for developers building math-heavy research tooling."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "instant",
+    "local",
+    "open",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 8579,
+    "completionTokens": 685,
+    "totalTokens": 9264,
+    "costUsd": 0.0317225
+  }
+}

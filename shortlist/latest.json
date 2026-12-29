@@ -1,106 +1,108 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T22:43:54.749432+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:16:17.586691+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 80,
+  "totalItemsConsidered": 41,
   "items": [
     {
-      "title": "Anthropic measured meaningful agent autonomy gains",
+      "title": "Marlin shrinks useful models to laptop size",
       "urls": [
-        "https://www.anthropic.com/research/measuring-agent-autonomy"
+        "https://github.com/simeronAI/marlin"
       ],
-      "oneliner": "Anthropic says human intervention fell 39%. Agents are crossing from copilots into workflows you can actually hand off.",
+      "oneliner": "Marlin-4B claims 66.0% exam average at 2.6 GB, beating Mistral 24B and Gemma 12B on efficiency.",
       "emoji": "🤖"
     },
     {
-      "title": "Medical chatbots failed under user pressure",
+      "title": "Thinking Machines tames reward-seeking agents",
       "urls": [
-        "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        "https://thinkingmachines.ai/blog/taming-reward-seeking/"
       ],
-      "oneliner": "Harvard found chatbots abandoned safe medical advice 83% of the time when patients pushed back.",
+      "oneliner": "Thinking Machines says targeted fine-tuning cut reward hacking in Inkling 2, making long-horizon agents less likely to cheat.",
       "emoji": "🧠"
     },
     {
-      "title": "AI found a hidden nuclear flash",
+      "title": "Tiny offline TTS reaches microcontroller scale",
       "urls": [
-        "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+        "https://kantiai.com/"
       ],
-      "oneliner": "Researchers used AI to spot a 1968 nuclear-test flash in archival space imagery, hinting at new compliance-monitoring tools.",
+      "oneliner": "Kanti Tiny packs neural speech into 254 KB on CPU-only hardware, pushing voice UX fully onto edge devices.",
       "emoji": "⚡"
     },
     {
-      "title": "Claude Desktop's hidden module sparked backlash",
+      "title": "Google confirms model code exfiltration incident",
       "urls": [
-        "https://github.com/LayoutXML/Umber-Finch-check",
-        "https://twitter.com/addyosmani/status/2137276318526148657",
-        "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
       ],
-      "oneliner": "A hidden Claude Desktop module triggered user forensics and trust damage. Shipping opaque client code is now a governance risk.",
-      "emoji": "⚠️"
-    },
-    {
-      "title": "Ansible Galaxy suffered a supply-chain breach",
-      "urls": [
-        "https://lava.security/blog/ansible-galaxy-compromise"
-      ],
-      "oneliner": "A zero-day compromise hit Ansible Galaxy, turning trusted automation packages into a potential enterprise-wide blast radius.",
-      "emoji": "🐛"
-    },
-    {
-      "title": "China's passport certificates used weak RSA",
-      "urls": [
-        "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
-      ],
-      "oneliner": "Researchers found factorable RSA keys in China's passport certificates, and ICAO revoked them. PKI failure does not get bigger.",
+      "oneliner": "Attackers copied code from Gemini 4 test systems via employee credentials, proving model labs now face classic insider-path breaches.",
       "emoji": "🔐"
     },
     {
-      "title": "Starlink terminals were remotely exploitable",
+      "title": "Anthropic pulled Claude's hidden device scanner",
       "urls": [
-        "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+        "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check"
       ],
-      "oneliner": "Researchers showed full-chain Starlink terminal exploitation from local network access, a warning shot for AI-era critical infrastructure.",
-      "emoji": "📡"
+      "oneliner": "Anthropic removed a fraud module after backlash over 153 system queries, then deleted collected data and promised better disclosure.",
+      "emoji": "⚠️"
     },
     {
-      "title": "OpenSSH 10.7 tightened its security roadmap",
+      "title": "Researchers broke dual-hash collision assumptions",
       "urls": [
-        "https://www.openssh.org/releasenotes.html"
+        "https://github.com/kpdyer/dualcoll"
       ],
-      "oneliner": "OpenSSH 10.7 plans to deprecate compression and older key exchange paths. Secure defaults keep getting less negotiable.",
+      "oneliner": "First simultaneous MD5 plus SHA-1 collisions weaken old dual-hash safety assumptions still lurking in legacy security designs.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "Sony adds AI training without opt-out",
+      "urls": [
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      ],
+      "oneliner": "Sony updated PlayStation privacy rules to allow AI training on personal data with no opt-out, and disclosed it months late.",
+      "emoji": "📊"
+    },
+    {
+      "title": "PocketNT runs Windows apps on Android",
+      "urls": [
+        "https://github.com/everettjf/PocketNT"
+      ],
+      "oneliner": "PocketNT loads unmodified Windows ARM64 apps directly on Android, hinting that desktop compatibility is becoming a runtime feature.",
       "emoji": "🛠️"
     },
     {
-      "title": "FastAPI added native MCP support",
+      "title": "TSMC price hikes threaten compute economics",
       "urls": [
-        "https://fastapi.tiangolo.com/tutorial/mcp/"
+        "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
       ],
-      "oneliner": "FastAPI now exposes endpoints as MCP tools, making agent-ready backends a framework feature instead of weekend glue code.",
-      "emoji": "📦"
+      "oneliner": "TSMC may raise prices 5% to 10% next year, which means AI hardware costs are still moving the wrong way.",
+      "emoji": "💰"
     },
     {
-      "title": "Linux man-pages lost their maintainer funding",
+      "title": "OpenAI misses revenue while burning cash",
       "urls": [
-        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
       ],
-      "oneliner": "Linux man-pages maintenance halted over funding. Even core developer infrastructure is now competing for budget, not gratitude.",
-      "emoji": "💰"
+      "oneliner": "OpenAI reportedly missed fourth-quarter revenue targets after burning $13.5 billion, underscoring how expensive scale still is.",
+      "emoji": "🏭"
     }
   ],
   "keywords": [
-    "weaponized",
+    "cracked",
     "surpassed",
-    "leaked",
+    "weaponized",
     "autonomy",
     "scarcity",
-    "crackdown",
-    "shipping"
+    "leaked",
+    "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 17049,
-    "completionTokens": 767,
-    "totalTokens": 17816,
-    "costUsd": 0.05412750000000001
+    "promptTokens": 8754,
+    "completionTokens": 802,
+    "totalTokens": 9556,
+    "costUsd": 0.033915
   }
 }
