@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T19:52:37.676687+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 70,
+  "items": [
+    {
+      "title": "Rust compiles get dramatically faster",
+      "urls": [
+        "https://github.com/eisbaw/rustc-brr"
+      ],
+      "oneliner": "Patched Rust toolchain cuts full builds by 3.9x and edit rebuilds by 18.6x using Cranelift."
+    },
+    {
+      "title": "A boot sector C compiler runs",
+      "urls": [
+        "https://github.com/xorvoid/sectorc"
+      ],
+      "oneliner": "This 512-byte x86 boot sector C compiler includes examples for graphics, sound, variables, functions, and control flow."
+    },
+    {
+      "title": "A prompt mutation repo for agents",
+      "urls": [
+        "https://github.com/xraymemory/shrooms.md"
+      ],
+      "oneliner": "MIT-licensed repo experiments with psychedelic-style prompt transformations for agents, useful if you test creativity and behavior shifts."
+    },
+    {
+      "title": "A statically typed shell prototype",
+      "urls": [
+        "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
+      ],
+      "oneliner": "This typed shell adds live type checking, autocomplete, and safer command composition for developers tired of brittle scripts."
+    },
+    {
+      "title": "A practical SSH key upgrade guide",
+      "urls": [
+        "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
+      ],
+      "oneliner": "Hands-on walkthrough shows how to audit weak SSH keys and replace them with stronger algorithms using real commands."
+    },
+    {
+      "title": "A visual guide to LLM internals",
+      "urls": [
+        "https://www.jonathanlhuang.com/llms/"
+      ],
+      "oneliner": "This tutorial explains tokens, bigrams, and next-word prediction with diagrams that make transformer basics click fast."
+    },
+    {
+      "title": "A code-first ImageNet alternative",
+      "urls": [
+        "https://trinkle23897.github.io/beating-neural-nets/"
+      ],
+      "oneliner": "Heuristic program hits 66.0% ImageNet top-1 without neural nets, making it worth reading for non-LLM search ideas."
+    },
+    {
+      "title": "A live list of holiday shutdowns",
+      "urls": [
+        "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+      ],
+      "oneliner": "GitHub-backed tracker logs 138 holiday website shutdowns, giving security teams concrete incident patterns to study."
+    },
+    {
+      "title": "A sharp lesson on string parsing",
+      "urls": [
+        "https://boppreh.com/strings"
+      ],
+      "oneliner": "Concrete examples show why split-based parsing fails for CSV, paths, and protocols, with safer implementation patterns."
+    },
+    {
+      "title": "A neat chess engine bit trick",
+      "urls": [
+        "https://wayne.conniptions.org/2026/08/17/cool-chess-engine-bit-twiddling-trick.html"
+      ],
+      "oneliner": "Tiny tutorial shows how ep_square = to_square ^ 8 simplifies en passant handling in fast chess engines."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "blazing",
+    "offline",
+    "open",
+    "native",
+    "unlocked",
+    "instant"
+  ],
+  "tokenUsage": {
+    "promptTokens": 16004,
+    "completionTokens": 665,
+    "totalTokens": 16669,
+    "costUsd": 0.049985
+  }
+}

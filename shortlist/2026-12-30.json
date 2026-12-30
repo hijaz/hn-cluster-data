@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T19:52:28.964444+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 70,
+  "items": [
+    {
+      "title": "SpaceX reportedly used Anthropic to train Grok",
+      "urls": [
+        "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      ],
+      "oneliner": "If true, xAI trained on a rival's models. Frontier labs are now suppliers, not just competitors.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Heuristic code beat old ImageNet baselines",
+      "urls": [
+        "https://trinkle23897.github.io/beating-neural-nets/"
+      ],
+      "oneliner": "Astra hit 66.0% ImageNet top-1 without neural nets, reviving the case for code-driven learning systems.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "A verified Wasm compiler looks practical",
+      "urls": [
+        "https://arxiv.org/abs/2612.42643"
+      ],
+      "oneliner": "Unute pairs formal verification with 2x vWasm speed, making trustworthy WebAssembly tooling look less academic.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "Linux shipped a serious remote TCP bug",
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+      ],
+      "oneliner": "ConfusedTCP enables remote kernel memory corruption on default Linux setups from v3.6 through v7.4.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "A 26-year-old glibc bug grants root",
+      "urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "oneliner": "A glibc environment-variable flaw can hand attackers root without a password across major Linux distributions.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "A kid-safe phone service exposed kids",
+      "urls": [
+        "https://pentester.ca/blog/troomi"
+      ],
+      "oneliner": "Troomi's API let users access other families' call logs and settings, shredding its military-grade security pitch.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Holiday shutdowns became a cyber defense tactic",
+      "urls": [
+        "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+      ],
+      "oneliner": "At least 138 organizations across 18 countries took websites offline for the holidays to reduce attack surface.",
+      "emoji": "📊"
+    },
+    {
+      "title": "Linux man-pages lost their maintainer funding",
+      "urls": [
+        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/"
+      ],
+      "oneliner": "Core Linux documentation is now effectively unfunded, exposing how fragile critical developer infrastructure really is.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Rust compile times got dramatically faster",
+      "urls": [
+        "https://github.com/eisbaw/rustc-brr"
+      ],
+      "oneliner": "rustc-brr claims up to 3.9x faster full builds and 18.6x faster edit builds by swapping LLVM for Cranelift.",
+      "emoji": "💻"
+    },
+    {
+      "title": "A statically typed shell is taking shape",
+      "urls": [
+        "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
+      ],
+      "oneliner": "EYG adds live type checking and typed autocomplete to shell scripting, targeting one of engineering's most dangerous workflows.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "autonomy",
+    "scarcity",
+    "patched",
+    "consolidation"
+  ],
+  "tokenUsage": {
+    "promptTokens": 16179,
+    "completionTokens": 769,
+    "totalTokens": 16948,
+    "costUsd": 0.0519825
+  }
+}

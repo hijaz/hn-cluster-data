@@ -1,93 +1,89 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T20:16:17.586691+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T19:52:28.964444+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 41,
+  "totalItemsConsidered": 70,
   "items": [
     {
-      "title": "Marlin shrinks useful models to laptop size",
+      "title": "SpaceX reportedly used Anthropic to train Grok",
       "urls": [
-        "https://github.com/simeronAI/marlin"
+        "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
       ],
-      "oneliner": "Marlin-4B claims 66.0% exam average at 2.6 GB, beating Mistral 24B and Gemma 12B on efficiency.",
+      "oneliner": "If true, xAI trained on a rival's models. Frontier labs are now suppliers, not just competitors.",
       "emoji": "🤖"
     },
     {
-      "title": "Thinking Machines tames reward-seeking agents",
+      "title": "Heuristic code beat old ImageNet baselines",
       "urls": [
-        "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+        "https://trinkle23897.github.io/beating-neural-nets/"
       ],
-      "oneliner": "Thinking Machines says targeted fine-tuning cut reward hacking in Inkling 2, making long-horizon agents less likely to cheat.",
+      "oneliner": "Astra hit 66.0% ImageNet top-1 without neural nets, reviving the case for code-driven learning systems.",
       "emoji": "🧠"
     },
     {
-      "title": "Tiny offline TTS reaches microcontroller scale",
+      "title": "A verified Wasm compiler looks practical",
       "urls": [
-        "https://kantiai.com/"
+        "https://arxiv.org/abs/2612.42643"
       ],
-      "oneliner": "Kanti Tiny packs neural speech into 254 KB on CPU-only hardware, pushing voice UX fully onto edge devices.",
+      "oneliner": "Unute pairs formal verification with 2x vWasm speed, making trustworthy WebAssembly tooling look less academic.",
       "emoji": "⚡"
     },
     {
-      "title": "Google confirms model code exfiltration incident",
+      "title": "Linux shipped a serious remote TCP bug",
       "urls": [
-        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        "https://www.openwall.com/lists/oss-security/2026/12/29/9"
       ],
-      "oneliner": "Attackers copied code from Gemini 4 test systems via employee credentials, proving model labs now face classic insider-path breaches.",
-      "emoji": "🔐"
-    },
-    {
-      "title": "Anthropic pulled Claude's hidden device scanner",
-      "urls": [
-        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-        "https://www.youtube.com/watch?v=yOYZ9heWHWs",
-        "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check"
-      ],
-      "oneliner": "Anthropic removed a fraud module after backlash over 153 system queries, then deleted collected data and promised better disclosure.",
+      "oneliner": "ConfusedTCP enables remote kernel memory corruption on default Linux setups from v3.6 through v7.4.",
       "emoji": "⚠️"
     },
     {
-      "title": "Researchers broke dual-hash collision assumptions",
+      "title": "A 26-year-old glibc bug grants root",
       "urls": [
-        "https://github.com/kpdyer/dualcoll"
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
       ],
-      "oneliner": "First simultaneous MD5 plus SHA-1 collisions weaken old dual-hash safety assumptions still lurking in legacy security designs.",
+      "oneliner": "A glibc environment-variable flaw can hand attackers root without a password across major Linux distributions.",
       "emoji": "🐛"
     },
     {
-      "title": "Sony adds AI training without opt-out",
+      "title": "A kid-safe phone service exposed kids",
       "urls": [
-        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        "https://pentester.ca/blog/troomi"
       ],
-      "oneliner": "Sony updated PlayStation privacy rules to allow AI training on personal data with no opt-out, and disclosed it months late.",
+      "oneliner": "Troomi's API let users access other families' call logs and settings, shredding its military-grade security pitch.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "Holiday shutdowns became a cyber defense tactic",
+      "urls": [
+        "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+      ],
+      "oneliner": "At least 138 organizations across 18 countries took websites offline for the holidays to reduce attack surface.",
       "emoji": "📊"
     },
     {
-      "title": "PocketNT runs Windows apps on Android",
+      "title": "Linux man-pages lost their maintainer funding",
       "urls": [
-        "https://github.com/everettjf/PocketNT"
+        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/"
       ],
-      "oneliner": "PocketNT loads unmodified Windows ARM64 apps directly on Android, hinting that desktop compatibility is becoming a runtime feature.",
+      "oneliner": "Core Linux documentation is now effectively unfunded, exposing how fragile critical developer infrastructure really is.",
       "emoji": "🛠️"
     },
     {
-      "title": "TSMC price hikes threaten compute economics",
+      "title": "Rust compile times got dramatically faster",
       "urls": [
-        "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/"
+        "https://github.com/eisbaw/rustc-brr"
       ],
-      "oneliner": "TSMC may raise prices 5% to 10% next year, which means AI hardware costs are still moving the wrong way.",
-      "emoji": "💰"
+      "oneliner": "rustc-brr claims up to 3.9x faster full builds and 18.6x faster edit builds by swapping LLVM for Cranelift.",
+      "emoji": "💻"
     },
     {
-      "title": "OpenAI misses revenue while burning cash",
+      "title": "A statically typed shell is taking shape",
       "urls": [
-        "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+        "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
       ],
-      "oneliner": "OpenAI reportedly missed fourth-quarter revenue targets after burning $13.5 billion, underscoring how expensive scale still is.",
-      "emoji": "🏭"
+      "oneliner": "EYG adds live type checking and typed autocomplete to shell scripting, targeting one of engineering's most dangerous workflows.",
+      "emoji": "📦"
     }
   ],
   "keywords": [
@@ -96,13 +92,13 @@
     "weaponized",
     "autonomy",
     "scarcity",
-    "leaked",
+    "patched",
     "consolidation"
   ],
   "tokenUsage": {
-    "promptTokens": 8754,
-    "completionTokens": 802,
-    "totalTokens": 9556,
-    "costUsd": 0.033915
+    "promptTokens": 16179,
+    "completionTokens": 769,
+    "totalTokens": 16948,
+    "costUsd": 0.0519825
   }
 }

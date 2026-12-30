@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T20:16:26.211960+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T19:52:37.676687+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 41,
+  "totalItemsConsidered": 70,
   "items": [
     {
-      "title": "Tiny local model with real speed",
+      "title": "Rust compiles get dramatically faster",
       "urls": [
-        "https://github.com/simeronAI/marlin"
+        "https://github.com/eisbaw/rustc-brr"
       ],
-      "oneliner": "Apache-2.0 4B model runs at 114.9 tok/s and beats larger Mistral 24B and Gemma 12B checkpoints."
+      "oneliner": "Patched Rust toolchain cuts full builds by 3.9x and edit rebuilds by 18.6x using Cranelift."
     },
     {
-      "title": "Windows apps run natively on Android",
+      "title": "A boot sector C compiler runs",
       "urls": [
-        "https://github.com/everettjf/PocketNT"
+        "https://github.com/xorvoid/sectorc"
       ],
-      "oneliner": "Loads unmodified Windows ARM64 apps on Android without a VM, with Prism support for x64 and 32-bit programs."
+      "oneliner": "This 512-byte x86 boot sector C compiler includes examples for graphics, sound, variables, functions, and control flow."
     },
     {
-      "title": "Legacy BIOS boots on UEFI hardware",
+      "title": "A prompt mutation repo for agents",
       "urls": [
-        "https://github.com/ReBIOS-Project/ReBIOS"
+        "https://github.com/xraymemory/shrooms.md"
       ],
-      "oneliner": "Minimal hypervisor restores BIOS-only OS booting on UEFI machines using SeaBIOS and hardware virtualization passthrough."
+      "oneliner": "MIT-licensed repo experiments with psychedelic-style prompt transformations for agents, useful if you test creativity and behavior shifts."
     },
     {
-      "title": "Dual hash collision proof code",
+      "title": "A statically typed shell prototype",
       "urls": [
-        "https://github.com/kpdyer/dualcoll"
+        "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
       ],
-      "oneliner": "Research repo reproduces simultaneous MD5 plus SHA-1 collisions on 16 CPU cores, useful for crypto audits and demos."
+      "oneliner": "This typed shell adds live type checking, autocomplete, and safer command composition for developers tired of brittle scripts."
     },
     {
-      "title": "SBCL gets better debugging support",
+      "title": "A practical SSH key upgrade guide",
       "urls": [
-        "https://sbcl.org/news.html#2.7.0"
+        "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
       ],
-      "oneliner": "Common Lisp 2.7.0 adds breakpoint-based single stepping, better Windows event handling, and expanded architecture support."
+      "oneliner": "Hands-on walkthrough shows how to audit weak SSH keys and replace them with stronger algorithms using real commands."
     },
     {
-      "title": "C++ build system with modules",
+      "title": "A visual guide to LLM internals",
       "urls": [
-        "https://ozgurakkurt.com/blog/cpp-build-system/"
+        "https://www.jonathanlhuang.com/llms/"
       ],
-      "oneliner": "Hands-on writeup and code show a Cargo-like C++ build system with modules, fuzzing, formatting, and profiling built in."
+      "oneliner": "This tutorial explains tokens, bigrams, and next-word prediction with diagrams that make transformer basics click fast."
     },
     {
-      "title": "Generate C4 docs from source",
+      "title": "A code-first ImageNet alternative",
       "urls": [
-        "https://www.youtube.com/watch?v=i15hYZLT_5Y"
+        "https://trinkle23897.github.io/beating-neural-nets/"
       ],
-      "oneliner": "Rust tool turns codebases into Markdown C4 architecture docs with local models, useful for onboarding and legacy system mapping."
+      "oneliner": "Heuristic program hits 66.0% ImageNet top-1 without neural nets, making it worth reading for non-LLM search ideas."
     },
     {
-      "title": "Microcontroller TTS that runs offline",
+      "title": "A live list of holiday shutdowns",
       "urls": [
-        "https://kantiai.com/"
+        "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
       ],
-      "oneliner": "Open-source 254KB neural TTS runs on CPU-only devices like ESP32-C3 and generates 24 kHz speech fully offline."
+      "oneliner": "GitHub-backed tracker logs 138 holiday website shutdowns, giving security teams concrete incident patterns to study."
     },
     {
-      "title": "Quick AI hardware fit checker",
+      "title": "A sharp lesson on string parsing",
       "urls": [
-        "https://redlinecortex.itch.io/fitcheck"
+        "https://boppreh.com/strings"
       ],
-      "oneliner": "Small utility helps estimate whether a machine can run specific AI models before you waste time downloading them."
+      "oneliner": "Concrete examples show why split-based parsing fails for CSV, paths, and protocols, with safer implementation patterns."
     },
     {
-      "title": "Math repo for deep exploration",
+      "title": "A neat chess engine bit trick",
       "urls": [
-        "https://github.com/constantterm/gln"
+        "https://wayne.conniptions.org/2026/08/17/cool-chess-engine-bit-twiddling-trick.html"
       ],
-      "oneliner": "Apache-2.0 repository collects Langlands, automorphic forms, and GRH materials for developers building math-heavy research tooling."
+      "oneliner": "Tiny tutorial shows how ep_square = to_square ^ 8 simplifies en passant handling in fast chess engines."
     }
   ],
   "keywords": [
     "shipped",
-    "offline",
     "blazing",
-    "instant",
-    "local",
+    "offline",
     "open",
-    "unlocked"
+    "native",
+    "unlocked",
+    "instant"
   ],
   "tokenUsage": {
-    "promptTokens": 8579,
-    "completionTokens": 685,
-    "totalTokens": 9264,
-    "costUsd": 0.0317225
+    "promptTokens": 16004,
+    "completionTokens": 665,
+    "totalTokens": 16669,
+    "costUsd": 0.049985
   }
 }
