@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T19:52:37.676687+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:21:30.415352+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 70,
+  "totalItemsConsidered": 69,
   "items": [
     {
-      "title": "Rust compiles get dramatically faster",
+      "title": "Search images from the terminal",
       "urls": [
-        "https://github.com/eisbaw/rustc-brr"
+        "https://github.com/sunmodza/picgrep"
       ],
-      "oneliner": "Patched Rust toolchain cuts full builds by 3.9x and edit rebuilds by 18.6x using Cranelift."
+      "oneliner": "Offline CLI searches local images with OCR, CLIP, object counts, and spatial queries using ripgrep-style syntax."
     },
     {
-      "title": "A boot sector C compiler runs",
+      "title": "Rebuild PyTorch core from scratch",
       "urls": [
-        "https://github.com/xorvoid/sectorc"
+        "https://github.com/pgmesa/raxis"
       ],
-      "oneliner": "This 512-byte x86 boot sector C compiler includes examples for graphics, sound, variables, functions, and control flow."
+      "oneliner": "Tiny PyTorch-like framework exposes autograd and tensor internals so you can read, run, and extend the core."
     },
     {
-      "title": "A prompt mutation repo for agents",
+      "title": "Explore a 9502-language quine relay",
       "urls": [
-        "https://github.com/xraymemory/shrooms.md"
+        "https://ghuntley.com/quine/"
       ],
-      "oneliner": "MIT-licensed repo experiments with psychedelic-style prompt transformations for agents, useful if you test creativity and behavior shifts."
+      "oneliner": "GitHub repo and visualizer let you inspect an offline self-reproducing loop spanning 9,502 programming languages."
     },
     {
-      "title": "A statically typed shell prototype",
+      "title": "Build a tiny proof checker",
       "urls": [
-        "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
+        "https://bernsteinbear.com/blog/tiny-proof/"
       ],
-      "oneliner": "This typed shell adds live type checking, autocomplete, and safer command composition for developers tired of brittle scripts."
+      "oneliner": "Hands-on walkthrough implements a minimal proof checker and demystifies Lean-style reasoning with runnable code."
     },
     {
-      "title": "A practical SSH key upgrade guide",
+      "title": "Install Anubis on SteamOS",
       "urls": [
-        "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
+        "https://xeiaso.net/blog/2026/anubis-steam-deck/"
       ],
-      "oneliner": "Hands-on walkthrough shows how to audit weak SSH keys and replace them with stronger algorithms using real commands."
+      "oneliner": "Practical guide shows how to run the anti-scraper reverse proxy on immutable SteamOS without breaking updates."
     },
     {
-      "title": "A visual guide to LLM internals",
+      "title": "Inspect Claude desktop tracking evidence",
       "urls": [
-        "https://www.jonathanlhuang.com/llms/"
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       ],
-      "oneliner": "This tutorial explains tokens, bigrams, and next-word prediction with diagrams that make transformer basics click fast."
+      "oneliner": "Repo includes raw cache artifacts and verification steps for auditing plaintext chat metadata sent to Sift."
     },
     {
-      "title": "A code-first ImageNet alternative",
+      "title": "Use prompts for performance work",
       "urls": [
-        "https://trinkle23897.github.io/beating-neural-nets/"
+        "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
       ],
-      "oneliner": "Heuristic program hits 66.0% ImageNet top-1 without neural nets, making it worth reading for non-LLM search ideas."
+      "oneliner": "Concrete prompt patterns help engineers analyze CPU profiles, propose optimizations, and standardize performance reviews."
     },
     {
-      "title": "A live list of holiday shutdowns",
+      "title": "Learn hyperdimensional computing in Janet",
       "urls": [
-        "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+        "https://alexalejandre.com/programming/lisp/gistish-intro/"
       ],
-      "oneliner": "GitHub-backed tracker logs 138 holiday website shutdowns, giving security teams concrete incident patterns to study."
+      "oneliner": "Tutorial introduces a Janet library for vector symbolic reasoning with examples for binding, bundling, and similarity search."
     },
     {
-      "title": "A sharp lesson on string parsing",
+      "title": "Draw vector-like shapes with SDFs",
       "urls": [
-        "https://boppreh.com/strings"
+        "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/"
       ],
-      "oneliner": "Concrete examples show why split-based parsing fails for CSV, paths, and protocols, with safer implementation patterns."
+      "oneliner": "Shader tutorial shows how to build layered 2D signed distance field graphics like a vector editor."
     },
     {
-      "title": "A neat chess engine bit trick",
+      "title": "Review the Ruby 4.1 changes",
       "urls": [
-        "https://wayne.conniptions.org/2026/08/17/cool-chess-engine-bit-twiddling-trick.html"
+        "https://rubyreferences.github.io/rubychanges/4.1.html"
       ],
-      "oneliner": "Tiny tutorial shows how ep_square = to_square ^ 8 simplifies en passant handling in fast chess engines."
+      "oneliner": "Developer-focused changelog explains Ruby 4.1 features, deprecations, and migration details you can apply immediately."
     }
   ],
   "keywords": [
     "shipped",
-    "blazing",
     "offline",
+    "blazing",
     "open",
-    "native",
-    "unlocked",
-    "instant"
+    "local",
+    "instant",
+    "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 16004,
-    "completionTokens": 665,
-    "totalTokens": 16669,
-    "costUsd": 0.049985
+    "promptTokens": 14146,
+    "completionTokens": 649,
+    "totalTokens": 14795,
+    "costUsd": 0.0451
   }
 }

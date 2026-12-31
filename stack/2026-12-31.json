@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:21:30.415352+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 69,
+  "items": [
+    {
+      "title": "Search images from the terminal",
+      "urls": [
+        "https://github.com/sunmodza/picgrep"
+      ],
+      "oneliner": "Offline CLI searches local images with OCR, CLIP, object counts, and spatial queries using ripgrep-style syntax."
+    },
+    {
+      "title": "Rebuild PyTorch core from scratch",
+      "urls": [
+        "https://github.com/pgmesa/raxis"
+      ],
+      "oneliner": "Tiny PyTorch-like framework exposes autograd and tensor internals so you can read, run, and extend the core."
+    },
+    {
+      "title": "Explore a 9502-language quine relay",
+      "urls": [
+        "https://ghuntley.com/quine/"
+      ],
+      "oneliner": "GitHub repo and visualizer let you inspect an offline self-reproducing loop spanning 9,502 programming languages."
+    },
+    {
+      "title": "Build a tiny proof checker",
+      "urls": [
+        "https://bernsteinbear.com/blog/tiny-proof/"
+      ],
+      "oneliner": "Hands-on walkthrough implements a minimal proof checker and demystifies Lean-style reasoning with runnable code."
+    },
+    {
+      "title": "Install Anubis on SteamOS",
+      "urls": [
+        "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+      ],
+      "oneliner": "Practical guide shows how to run the anti-scraper reverse proxy on immutable SteamOS without breaking updates."
+    },
+    {
+      "title": "Inspect Claude desktop tracking evidence",
+      "urls": [
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      ],
+      "oneliner": "Repo includes raw cache artifacts and verification steps for auditing plaintext chat metadata sent to Sift."
+    },
+    {
+      "title": "Use prompts for performance work",
+      "urls": [
+        "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+      ],
+      "oneliner": "Concrete prompt patterns help engineers analyze CPU profiles, propose optimizations, and standardize performance reviews."
+    },
+    {
+      "title": "Learn hyperdimensional computing in Janet",
+      "urls": [
+        "https://alexalejandre.com/programming/lisp/gistish-intro/"
+      ],
+      "oneliner": "Tutorial introduces a Janet library for vector symbolic reasoning with examples for binding, bundling, and similarity search."
+    },
+    {
+      "title": "Draw vector-like shapes with SDFs",
+      "urls": [
+        "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/"
+      ],
+      "oneliner": "Shader tutorial shows how to build layered 2D signed distance field graphics like a vector editor."
+    },
+    {
+      "title": "Review the Ruby 4.1 changes",
+      "urls": [
+        "https://rubyreferences.github.io/rubychanges/4.1.html"
+      ],
+      "oneliner": "Developer-focused changelog explains Ruby 4.1 features, deprecations, and migration details you can apply immediately."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "offline",
+    "blazing",
+    "open",
+    "local",
+    "instant",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 14146,
+    "completionTokens": 649,
+    "totalTokens": 14795,
+    "costUsd": 0.0451
+  }
+}

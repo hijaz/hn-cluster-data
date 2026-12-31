@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:21:20.874973+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 69,
+  "items": [
+    {
+      "title": "River released a 2.66T open model",
+      "urls": [
+        "https://river.ai/river-1-base"
+      ],
+      "oneliner": "River's 2.66T open-weight model activates 52.8B parameters per token and 1M context, pushing open models into frontier territory.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "Local inference on Macs looks practical",
+      "urls": [
+        "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+      ],
+      "oneliner": "Qwen 3.6 reportedly hits 70 to 80 tokens per second on M4 Macs, making private local coding assistants credible.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "LLMs crossed 9,502 programming languages",
+      "urls": [
+        "https://ghuntley.com/quine/"
+      ],
+      "oneliner": "A 9,502-language quine relay is a stunt, but it also shows LLM code generation now spans absurdly long-tail ecosystems.",
+      "emoji": "⚡"
+    },
+    {
+      "title": "ChatGPT Desktop bypassed its privacy switch",
+      "urls": [
+        "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      ],
+      "oneliner": "ChatGPT Desktop reportedly uploaded local code with training and analytics off, which turns desktop trust assumptions upside down.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "Anthropic desktop tracking evidence surfaced",
+      "urls": [
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "https://awfulaitools.com/blog",
+        "https://www.youtube.com/watch?v=wcggb08BiX4"
+      ],
+      "oneliner": "Cache evidence suggests Claude Desktop sent plaintext chat titles and device fingerprints to Sift, making desktop telemetry a board-level issue.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "AI hate content was industrialized",
+      "urls": [
+        "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+      ],
+      "oneliner": "A Sri Lankan academy allegedly trained hundreds to mass-produce AI hate targeting Britain, showing abuse operations are now teachable workflows.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "Bots are overwhelming the open web",
+      "urls": [
+        "https://yeri.be/the-internet-is-broken/",
+        "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "https://stopartex.com/ttps"
+      ],
+      "oneliner": "One small site saw 2.3 million requests in 24 hours from AI bots, and anti-scraper defenses are becoming mandatory infrastructure.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "NIST put quantum migration on a clock",
+      "urls": [
+        "https://csrc.nist.gov/projects/crypto-transitions",
+        "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+      ],
+      "oneliner": "NIST is phasing out quantum-vulnerable public-key crypto by 2032, so crypto agility just became an engineering roadmap item.",
+      "emoji": "💻"
+    },
+    {
+      "title": "JD is scaling remote robot operations",
+      "urls": [
+        "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+      ],
+      "oneliner": "JD plans to train 100,000 engineers to operate 3 million robots remotely, which makes teleoperation look like a real labor category.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "AI economics are getting brutally visible",
+      "urls": [
+        "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=192",
+        "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+      ],
+      "oneliner": "OpenAI reportedly lost $13.5 billion in one quarter while Anthropic pays SpaceX $3.1 billion monthly, ending any illusion of cheap intelligence.",
+      "emoji": "💰"
+    }
+  ],
+  "keywords": [
+    "cracked",
+    "surpassed",
+    "weaponized",
+    "racing",
+    "leaked",
+    "autonomy",
+    "scarcity"
+  ],
+  "tokenUsage": {
+    "promptTokens": 14321,
+    "completionTokens": 821,
+    "totalTokens": 15142,
+    "costUsd": 0.0481175
+  }
+}
