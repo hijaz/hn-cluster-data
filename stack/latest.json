@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T20:21:30.415352+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:08:08.638815+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 69,
+  "totalItemsConsidered": 38,
   "items": [
     {
-      "title": "Search images from the terminal",
+      "title": "Vision model inside H.264",
       "urls": [
-        "https://github.com/sunmodza/picgrep"
+        "https://github.com/dimentary/dino-mp4"
       ],
-      "oneliner": "Offline CLI searches local images with OCR, CLIP, object counts, and spatial queries using ripgrep-style syntax."
+      "oneliner": "Tiny vision model runs through FFmpeg and H.264 instructions for tracking, segmentation, and depth with almost no dependencies."
     },
     {
-      "title": "Rebuild PyTorch core from scratch",
+      "title": "Self-hosted AI dungeon master",
       "urls": [
-        "https://github.com/pgmesa/raxis"
+        "https://opengamemaster.com/"
       ],
-      "oneliner": "Tiny PyTorch-like framework exposes autograd and tensor internals so you can read, run, and extend the core."
+      "oneliner": "Run a local DnD 5E server with AI or human game masters, multiplayer voice, and rules enforcement."
     },
     {
-      "title": "Explore a 9502-language quine relay",
+      "title": "Disposable email blocklist repo",
       "urls": [
-        "https://ghuntley.com/quine/"
+        "https://github.com/disposable-email-domains/disposable-email-domains"
       ],
-      "oneliner": "GitHub repo and visualizer let you inspect an offline self-reproducing loop spanning 9,502 programming languages."
+      "oneliner": "CC0 domain list helps block throwaway email signups and abuse, with active updates and validation scripts."
     },
     {
-      "title": "Build a tiny proof checker",
+      "title": "Muon-detecting ornament build files",
       "urls": [
-        "https://bernsteinbear.com/blog/tiny-proof/"
+        "https://github.com/idlehandsdev/the-bell"
       ],
-      "oneliner": "Hands-on walkthrough implements a minimal proof checker and demystifies Lean-style reasoning with runnable code."
+      "oneliner": "Clone the hardware repo for a scintillator ornament that rings when cosmic-ray muons pass through it."
     },
     {
-      "title": "Install Anubis on SteamOS",
+      "title": "Interactive CPU execution simulator",
       "urls": [
-        "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+        "https://ooopsie.dev/#program=sum-array"
       ],
-      "oneliner": "Practical guide shows how to run the anti-scraper reverse proxy on immutable SteamOS without breaking updates."
+      "oneliner": "Step through modern CPU execution visually, including caches, registers, branch prediction, and out-of-order behavior."
     },
     {
-      "title": "Inspect Claude desktop tracking evidence",
+      "title": "Hands-on monad learning path",
       "urls": [
-        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        "https://vitez.me/functor-applicative-monad"
       ],
-      "oneliner": "Repo includes raw cache artifacts and verification steps for auditing plaintext chat metadata sent to Sift."
+      "oneliner": "Practical functional programming tutorial teaches functors, applicatives, and monads through exercises instead of passive explanations."
     },
     {
-      "title": "Use prompts for performance work",
+      "title": "Localhost subdomains without hosts edits",
       "urls": [
-        "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+        "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
       ],
-      "oneliner": "Concrete prompt patterns help engineers analyze CPU profiles, propose optimizations, and standardize performance reviews."
+      "oneliner": "Use any nested localhost subdomain for local multi-domain testing without touching /etc/hosts or local DNS."
     },
     {
-      "title": "Learn hyperdimensional computing in Janet",
+      "title": "Toy firmware reverse engineering walkthrough",
       "urls": [
-        "https://alexalejandre.com/programming/lisp/gistish-intro/"
+        "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
       ],
-      "oneliner": "Tutorial introduces a Janet library for vector symbolic reasoning with examples for binding, bundling, and similarity search."
+      "oneliner": "Detailed teardown shows how hidden firmware checked in remotely and sent texts, with practical analysis steps."
     },
     {
-      "title": "Draw vector-like shapes with SDFs",
+      "title": "Exhaustive 3x3 2048 analysis",
       "urls": [
-        "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/"
+        "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/"
       ],
-      "oneliner": "Shader tutorial shows how to build layered 2D signed distance field graphics like a vector editor."
+      "oneliner": "Interactive analysis explores every 3x3 2048 game state to show what perfect play can actually achieve."
     },
     {
-      "title": "Review the Ruby 4.1 changes",
+      "title": "Apple II disk preservation guide",
       "urls": [
-        "https://rubyreferences.github.io/rubychanges/4.1.html"
+        "https://norsewanderer.com/blog/BlogDSK9.html"
       ],
-      "oneliner": "Developer-focused changelog explains Ruby 4.1 features, deprecations, and migration details you can apply immediately."
+      "oneliner": "Useful archival guide explains why protected Apple II floppies look corrupt and when to use NIB versus WOZ."
     }
   ],
   "keywords": [
     "shipped",
+    "instant",
     "offline",
     "blazing",
     "open",
     "local",
-    "instant",
     "unlocked"
   ],
   "tokenUsage": {
-    "promptTokens": 14146,
-    "completionTokens": 649,
-    "totalTokens": 14795,
-    "costUsd": 0.0451
+    "promptTokens": 7597,
+    "completionTokens": 648,
+    "totalTokens": 8245,
+    "costUsd": 0.028712500000000002
   }
 }

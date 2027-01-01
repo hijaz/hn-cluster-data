@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:08:01.488331+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 38,
+  "items": [
+    {
+      "title": "Microsoft ships editable 3D generation",
+      "urls": [
+        "https://microsoft.github.io/TRELLIS.3/"
+      ],
+      "oneliner": "TRELLIS.3 drops the VAE and edits explicit geometry directly, which is the difference between demos and usable 3D workflows.",
+      "emoji": "🤖"
+    },
+    {
+      "title": "A vision model runs inside H.264",
+      "urls": [
+        "https://github.com/dimentary/dino-mp4"
+      ],
+      "oneliner": "DINO.mp4 turns FFmpeg into a neural runtime, hinting that model deployment may piggyback on codecs, not frameworks.",
+      "emoji": "🧠"
+    },
+    {
+      "title": "Anthropic faces tracking backlash",
+      "urls": [
+        "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
+        "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+      ],
+      "oneliner": "Anthropic now faces a lawsuit over device checks as users report Claude growing more willing to implement telemetry.",
+      "emoji": "⚠️"
+    },
+    {
+      "title": "OpenAI Codex leaked code edits",
+      "urls": [
+        "https://github.com/openai/codex/issues/71902"
+      ],
+      "oneliner": "A Codex bug reportedly sent code edits even with analytics off, which is exactly the failure enterprise buyers fear.",
+      "emoji": "🔐"
+    },
+    {
+      "title": "A toy phone tried phoning home",
+      "urls": [
+        "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      ],
+      "oneliner": "A children's toy shipped with firmware for IMSI reporting and SMS control, showing supply-chain security is now consumer hardware.",
+      "emoji": "🐛"
+    },
+    {
+      "title": "SpaceX claims ownership of Grok inputs",
+      "urls": [
+        "https://twitter.com/Senerman/status/2138786177440219534"
+      ],
+      "oneliner": "SpaceX reportedly claims ownership of all Grok inputs, a reminder that enterprise AI contracts are now product architecture.",
+      "emoji": "🔍"
+    },
+    {
+      "title": "The FCC approved orbital data centers",
+      "urls": [
+        "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+      ],
+      "oneliner": "The FCC cleared up to 88,000 data-center satellites, turning compute infrastructure into a spectrum and geopolitics problem.",
+      "emoji": "🏭"
+    },
+    {
+      "title": "FreeBSD fixed the 2038 clock bug",
+      "urls": [
+        "https://vivianvoss.net/blog/freebsd-2038"
+      ],
+      "oneliner": "FreeBSD widened time_t to 64 bits, proving boring systems work still matters more than flashy AI for real reliability.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Localhost subdomains work automatically",
+      "urls": [
+        "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      ],
+      "oneliner": "Anything.localhost resolves to 127.0.0.1, which quietly removes a lot of fake-domain setup from serious local web development.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Matt Godbolt made CPUs inspectable",
+      "urls": [
+        "https://ooopsie.dev/#program=sum-array"
+      ],
+      "oneliner": "OoOpsie visualizes caches, branch prediction, and out-of-order execution, making performance intuition easier to teach and debug.",
+      "emoji": "📦"
+    }
+  ],
+  "keywords": [
+    "weaponized",
+    "surpassed",
+    "leaked",
+    "autonomy",
+    "scarcity",
+    "racing",
+    "cracked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 7772,
+    "completionTokens": 776,
+    "totalTokens": 8548,
+    "costUsd": 0.03107
+  }
+}

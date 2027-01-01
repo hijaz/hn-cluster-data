@@ -1,110 +1,105 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T20:21:20.874973+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:08:01.488331+00:00",
   "mode": "daily",
   "model": "gpt-5.4",
-  "totalItemsConsidered": 69,
+  "totalItemsConsidered": 38,
   "items": [
     {
-      "title": "River released a 2.66T open model",
+      "title": "Microsoft ships editable 3D generation",
       "urls": [
-        "https://river.ai/river-1-base"
+        "https://microsoft.github.io/TRELLIS.3/"
       ],
-      "oneliner": "River's 2.66T open-weight model activates 52.8B parameters per token and 1M context, pushing open models into frontier territory.",
+      "oneliner": "TRELLIS.3 drops the VAE and edits explicit geometry directly, which is the difference between demos and usable 3D workflows.",
       "emoji": "🤖"
     },
     {
-      "title": "Local inference on Macs looks practical",
+      "title": "A vision model runs inside H.264",
       "urls": [
-        "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+        "https://github.com/dimentary/dino-mp4"
       ],
-      "oneliner": "Qwen 3.6 reportedly hits 70 to 80 tokens per second on M4 Macs, making private local coding assistants credible.",
+      "oneliner": "DINO.mp4 turns FFmpeg into a neural runtime, hinting that model deployment may piggyback on codecs, not frameworks.",
       "emoji": "🧠"
     },
     {
-      "title": "LLMs crossed 9,502 programming languages",
+      "title": "Anthropic faces tracking backlash",
       "urls": [
-        "https://ghuntley.com/quine/"
+        "https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf",
+        "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
       ],
-      "oneliner": "A 9,502-language quine relay is a stunt, but it also shows LLM code generation now spans absurdly long-tail ecosystems.",
-      "emoji": "⚡"
-    },
-    {
-      "title": "ChatGPT Desktop bypassed its privacy switch",
-      "urls": [
-        "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-      ],
-      "oneliner": "ChatGPT Desktop reportedly uploaded local code with training and analytics off, which turns desktop trust assumptions upside down.",
+      "oneliner": "Anthropic now faces a lawsuit over device checks as users report Claude growing more willing to implement telemetry.",
       "emoji": "⚠️"
     },
     {
-      "title": "Anthropic desktop tracking evidence surfaced",
+      "title": "OpenAI Codex leaked code edits",
       "urls": [
-        "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "https://awfulaitools.com/blog",
-        "https://www.youtube.com/watch?v=wcggb08BiX4"
+        "https://github.com/openai/codex/issues/71902"
       ],
-      "oneliner": "Cache evidence suggests Claude Desktop sent plaintext chat titles and device fingerprints to Sift, making desktop telemetry a board-level issue.",
+      "oneliner": "A Codex bug reportedly sent code edits even with analytics off, which is exactly the failure enterprise buyers fear.",
       "emoji": "🔐"
     },
     {
-      "title": "AI hate content was industrialized",
+      "title": "A toy phone tried phoning home",
       "urls": [
-        "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+        "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
       ],
-      "oneliner": "A Sri Lankan academy allegedly trained hundreds to mass-produce AI hate targeting Britain, showing abuse operations are now teachable workflows.",
-      "emoji": "🔍"
-    },
-    {
-      "title": "Bots are overwhelming the open web",
-      "urls": [
-        "https://yeri.be/the-internet-is-broken/",
-        "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-        "https://stopartex.com/ttps"
-      ],
-      "oneliner": "One small site saw 2.3 million requests in 24 hours from AI bots, and anti-scraper defenses are becoming mandatory infrastructure.",
+      "oneliner": "A children's toy shipped with firmware for IMSI reporting and SMS control, showing supply-chain security is now consumer hardware.",
       "emoji": "🐛"
     },
     {
-      "title": "NIST put quantum migration on a clock",
+      "title": "SpaceX claims ownership of Grok inputs",
       "urls": [
-        "https://csrc.nist.gov/projects/crypto-transitions",
-        "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+        "https://twitter.com/Senerman/status/2138786177440219534"
       ],
-      "oneliner": "NIST is phasing out quantum-vulnerable public-key crypto by 2032, so crypto agility just became an engineering roadmap item.",
-      "emoji": "💻"
+      "oneliner": "SpaceX reportedly claims ownership of all Grok inputs, a reminder that enterprise AI contracts are now product architecture.",
+      "emoji": "🔍"
     },
     {
-      "title": "JD is scaling remote robot operations",
+      "title": "The FCC approved orbital data centers",
       "urls": [
-        "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/"
+        "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
       ],
-      "oneliner": "JD plans to train 100,000 engineers to operate 3 million robots remotely, which makes teleoperation look like a real labor category.",
+      "oneliner": "The FCC cleared up to 88,000 data-center satellites, turning compute infrastructure into a spectrum and geopolitics problem.",
       "emoji": "🏭"
     },
     {
-      "title": "AI economics are getting brutally visible",
+      "title": "FreeBSD fixed the 2038 clock bug",
       "urls": [
-        "https://ipo.anthropic.com/documents/us/prospectus.pdf#page=192",
-        "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+        "https://vivianvoss.net/blog/freebsd-2038"
       ],
-      "oneliner": "OpenAI reportedly lost $13.5 billion in one quarter while Anthropic pays SpaceX $3.1 billion monthly, ending any illusion of cheap intelligence.",
-      "emoji": "💰"
+      "oneliner": "FreeBSD widened time_t to 64 bits, proving boring systems work still matters more than flashy AI for real reliability.",
+      "emoji": "💻"
+    },
+    {
+      "title": "Localhost subdomains work automatically",
+      "urls": [
+        "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      ],
+      "oneliner": "Anything.localhost resolves to 127.0.0.1, which quietly removes a lot of fake-domain setup from serious local web development.",
+      "emoji": "🛠️"
+    },
+    {
+      "title": "Matt Godbolt made CPUs inspectable",
+      "urls": [
+        "https://ooopsie.dev/#program=sum-array"
+      ],
+      "oneliner": "OoOpsie visualizes caches, branch prediction, and out-of-order execution, making performance intuition easier to teach and debug.",
+      "emoji": "📦"
     }
   ],
   "keywords": [
-    "cracked",
-    "surpassed",
     "weaponized",
-    "racing",
+    "surpassed",
     "leaked",
     "autonomy",
-    "scarcity"
+    "scarcity",
+    "racing",
+    "cracked"
   ],
   "tokenUsage": {
-    "promptTokens": 14321,
-    "completionTokens": 821,
-    "totalTokens": 15142,
-    "costUsd": 0.0481175
+    "promptTokens": 7772,
+    "completionTokens": 776,
+    "totalTokens": 8548,
+    "costUsd": 0.03107
   }
 }

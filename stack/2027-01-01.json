@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:08:08.638815+00:00",
+  "mode": "daily",
+  "model": "gpt-5.4",
+  "totalItemsConsidered": 38,
+  "items": [
+    {
+      "title": "Vision model inside H.264",
+      "urls": [
+        "https://github.com/dimentary/dino-mp4"
+      ],
+      "oneliner": "Tiny vision model runs through FFmpeg and H.264 instructions for tracking, segmentation, and depth with almost no dependencies."
+    },
+    {
+      "title": "Self-hosted AI dungeon master",
+      "urls": [
+        "https://opengamemaster.com/"
+      ],
+      "oneliner": "Run a local DnD 5E server with AI or human game masters, multiplayer voice, and rules enforcement."
+    },
+    {
+      "title": "Disposable email blocklist repo",
+      "urls": [
+        "https://github.com/disposable-email-domains/disposable-email-domains"
+      ],
+      "oneliner": "CC0 domain list helps block throwaway email signups and abuse, with active updates and validation scripts."
+    },
+    {
+      "title": "Muon-detecting ornament build files",
+      "urls": [
+        "https://github.com/idlehandsdev/the-bell"
+      ],
+      "oneliner": "Clone the hardware repo for a scintillator ornament that rings when cosmic-ray muons pass through it."
+    },
+    {
+      "title": "Interactive CPU execution simulator",
+      "urls": [
+        "https://ooopsie.dev/#program=sum-array"
+      ],
+      "oneliner": "Step through modern CPU execution visually, including caches, registers, branch prediction, and out-of-order behavior."
+    },
+    {
+      "title": "Hands-on monad learning path",
+      "urls": [
+        "https://vitez.me/functor-applicative-monad"
+      ],
+      "oneliner": "Practical functional programming tutorial teaches functors, applicatives, and monads through exercises instead of passive explanations."
+    },
+    {
+      "title": "Localhost subdomains without hosts edits",
+      "urls": [
+        "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      ],
+      "oneliner": "Use any nested localhost subdomain for local multi-domain testing without touching /etc/hosts or local DNS."
+    },
+    {
+      "title": "Toy firmware reverse engineering walkthrough",
+      "urls": [
+        "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      ],
+      "oneliner": "Detailed teardown shows how hidden firmware checked in remotely and sent texts, with practical analysis steps."
+    },
+    {
+      "title": "Exhaustive 3x3 2048 analysis",
+      "urls": [
+        "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/"
+      ],
+      "oneliner": "Interactive analysis explores every 3x3 2048 game state to show what perfect play can actually achieve."
+    },
+    {
+      "title": "Apple II disk preservation guide",
+      "urls": [
+        "https://norsewanderer.com/blog/BlogDSK9.html"
+      ],
+      "oneliner": "Useful archival guide explains why protected Apple II floppies look corrupt and when to use NIB versus WOZ."
+    }
+  ],
+  "keywords": [
+    "shipped",
+    "instant",
+    "offline",
+    "blazing",
+    "open",
+    "local",
+    "unlocked"
+  ],
+  "tokenUsage": {
+    "promptTokens": 7597,
+    "completionTokens": 648,
+    "totalTokens": 8245,
+    "costUsd": 0.028712500000000002
+  }
+}
